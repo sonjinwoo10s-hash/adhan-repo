@@ -1,1027 +1,5 @@
 [
   {
-    "id": "a54",
-    "name": "محمد رمضان سعد",
-    "region": "الحرمين",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/e9bb86af0d30.mp3"
-  },
-  {
-    "id": "a119",
-    "name": "علي بن أحمد ملا",
-    "region": "الحرمين",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/54944191e2e2.mp3"
-  },
-  {
-    "id": "a126",
-    "name": "محمد خليل رمل",
-    "region": "الحرمين",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/c7ba5fb672b3.mp3"
-  },
-  {
-    "id": "a127",
-    "name": "نايف صالح فيده",
-    "region": "الحرمين",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/7f701468a8dc.mp3"
-  },
-  {
-    "id": "a128",
-    "name": "فاروق عبد الرحمن حضراوي",
-    "region": "الحرمين",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/1aadb2df7d5c.mp3"
-  },
-  {
-    "id": "a129",
-    "name": "عصام بخاري",
-    "region": "الحرمين",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/7487fa449eeb.mp3"
-  },
-  {
-    "id": "a150",
-    "name": "نور الدين حمزة المغربي",
-    "region": "الشام",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/768559b47c2e.mp3"
-  },
-  {
-    "id": "a151",
-    "name": "ناجي قزاز",
-    "region": "الشام",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/c888cbd50d15.mp3"
-  },
-  {
-    "id": "a230",
-    "name": "الحرم المدني، المدينة النبوية، السعودية",
-    "region": "الحرمين",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/b30ca9a3e115.mp3"
-  },
-  {
-    "id": "a232",
-    "name": "المسجد الأقصى، القدس، فلسطين",
-    "region": "الشام",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/03fb23407291.mp3"
-  },
-  {
-    "id": "a256",
-    "name": "الحرم المكي، مكة المكرمة، السعودية",
-    "region": "الحرمين",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/518b4e081437.mp3"
-  },
-  {
-    "id": "a3",
-    "name": "رابح بن دراح الجزائري",
-    "region": "المغرب العربي",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/0bf83c80b583.mp3"
-  },
-  {
-    "id": "a4",
-    "name": "أحمد الكوردي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/8c052a5edec1.mp3"
-  },
-  {
-    "id": "a5",
-    "name": "أدهم الشرقاوى",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/cbcd8d249dcc.mp3"
-  },
-  {
-    "id": "a6",
-    "name": "حمزة المجالي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/495dea4f4ea5.mp3"
-  },
-  {
-    "id": "a7",
-    "name": "محمد الدمرداش",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/cd17c7200df5.mp3"
-  },
-  {
-    "id": "a8",
-    "name": "إسماعيل الشيخ",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/6734c28f3a2d.mp3"
-  },
-  {
-    "id": "a9",
-    "name": "محمد أبو المكارم",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/d4f3a1736f99.mp3"
-  },
-  {
-    "id": "a10",
-    "name": "الدوكالي محمد العالم",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/c5c12e0cdba9.mp3"
-  },
-  {
-    "id": "a11",
-    "name": "أبو ياسر الجزائري",
-    "region": "المغرب العربي",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/3959e8c5f5d2.mp3"
-  },
-  {
-    "id": "a12",
-    "name": "محمد صلاح الدين كبارة",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/6a992c01763d.mp3"
-  },
-  {
-    "id": "a14",
-    "name": "عبد المنعم عبد المبدئ",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/c3460e1ab635.mp3"
-  },
-  {
-    "id": "a15",
-    "name": "عبدالله المكنوي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/af79859edca6.mp3"
-  },
-  {
-    "id": "a16",
-    "name": "اخدام بن المداني",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/3d8ef25160a8.mp3"
-  },
-  {
-    "id": "a17",
-    "name": "ناصر العبيد",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/c81e4e141865.mp3"
-  },
-  {
-    "id": "a20",
-    "name": "طارق فتحى أحمد",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/290f81d9a73b.mp3"
-  },
-  {
-    "id": "a21",
-    "name": "هشام خليل",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/bb9f1f375a27.mp3"
-  },
-  {
-    "id": "a22",
-    "name": "حسن صلاح بعلول",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/a031983fa2b6.mp3"
-  },
-  {
-    "id": "a23",
-    "name": "أحمد الحداد",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/f30b7631d625.mp3"
-  },
-  {
-    "id": "a24",
-    "name": "محمود مصطفى النجار",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/8e9025f379f2.mp3"
-  },
-  {
-    "id": "a25",
-    "name": "سامر الصغير",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/8ea93508d061.mp3"
-  },
-  {
-    "id": "a26",
-    "name": "بلبشير عبد القادر",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/edc62005fb50.mp3"
-  },
-  {
-    "id": "a27",
-    "name": "محمد إبراهيم إسماعيل عبد الله",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/6df79edd050f.mp3"
-  },
-  {
-    "id": "a28",
-    "name": "بن سونة",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/0dbbe429d7d2.mp3"
-  },
-  {
-    "id": "a30",
-    "name": "عبدالرحمن كساب",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/2cb233a7a776.mp3"
-  },
-  {
-    "id": "a32",
-    "name": "فارس عبدالغني",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/82e70e435a79.mp3"
-  },
-  {
-    "id": "a33",
-    "name": "حسن محمود بري",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/ddc60a4c3bc6.mp3"
-  },
-  {
-    "id": "a34",
-    "name": "عز الدين عمارنة",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/651e00a18442.mp3"
-  },
-  {
-    "id": "a35",
-    "name": "أحمد العاني",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/766e61f1a137.mp3"
-  },
-  {
-    "id": "a36",
-    "name": "بديع جادو",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/525b55254e29.mp3"
-  },
-  {
-    "id": "a39",
-    "name": "الأمين محمد قنيوه",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/591080dd2e06.mp3"
-  },
-  {
-    "id": "a40",
-    "name": "زايد آل عطية",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/097fd8491db6.mp3"
-  },
-  {
-    "id": "a41",
-    "name": "جمال عبد الحميد الجعفرى",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/83a95150c12f.mp3"
-  },
-  {
-    "id": "a42",
-    "name": "إسلام ياسين",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/12cd996ece7f.mp3"
-  },
-  {
-    "id": "a43",
-    "name": "عيسى الحجلاوي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/a56ded8b4a29.mp3"
-  },
-  {
-    "id": "a44",
-    "name": "عبدالرحمن مجدي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/ca451594384d.mp3"
-  },
-  {
-    "id": "a45",
-    "name": "حمد الدغريري",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/08008b8fec6c.mp3"
-  },
-  {
-    "id": "a46",
-    "name": "إحسان حميد الدليمي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/79a61f53cdbe.mp3"
-  },
-  {
-    "id": "a47",
-    "name": "محمد عبدالباعث الفقى",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/83e17f5db5a7.mp3"
-  },
-  {
-    "id": "a48",
-    "name": "عبدالملك عبدالله المصرى",
-    "region": "مصر",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/acf3223cf1a5.mp3"
-  },
-  {
-    "id": "a49",
-    "name": "محمد بن موسى",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/da87d1a24164.mp3"
-  },
-  {
-    "id": "a50",
-    "name": "محمد عبد الحكيم",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/7a837173da2c.mp3"
-  },
-  {
-    "id": "a51",
-    "name": "منصور الزهراني",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/cb51ad2c0c7e.mp3"
-  },
-  {
-    "id": "a52",
-    "name": "وديع حمادي اليمني",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/091fa01b11f4.mp3"
-  },
-  {
-    "id": "a53",
-    "name": "طالب القنوبي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/731011a5ee48.mp3"
-  },
-  {
-    "id": "a55",
-    "name": "أحمد عامر محمد",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/1994d371bfc1.mp3"
-  },
-  {
-    "id": "a56",
-    "name": "فايز عبد السلام",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/d55c09c3357c.mp3"
-  },
-  {
-    "id": "a57",
-    "name": "محمد فتحى حنتور",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/f068e9a33c4e.mp3"
-  },
-  {
-    "id": "a58",
-    "name": "عمرو صبحي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/3a06c2aa464d.mp3"
-  },
-  {
-    "id": "a59",
-    "name": "السيد مسلم",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/9d5456d06e1e.mp3"
-  },
-  {
-    "id": "a60",
-    "name": "حسام الدين عبادي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/c5c9053ff919.mp3"
-  },
-  {
-    "id": "a61",
-    "name": "محمد أشرف عوض",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/0c7103f3a045.mp3"
-  },
-  {
-    "id": "a62",
-    "name": "عبدالله السبعاوي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/45bf762b4f22.mp3"
-  },
-  {
-    "id": "a63",
-    "name": "محمد الكريني الملوكي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/229d65e40fdf.mp3"
-  },
-  {
-    "id": "a65",
-    "name": "فواز فرحان الدوماني",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/7864560c8f5e.mp3"
-  },
-  {
-    "id": "a66",
-    "name": "سالم حمدي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/b991587a0047.mp3"
-  },
-  {
-    "id": "a67",
-    "name": "عمران منصور",
-    "region": "مصر",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/68b0e4999e85.mp3"
-  },
-  {
-    "id": "a68",
-    "name": "أنور دومان",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/4da17588fe1b.mp3"
-  },
-  {
-    "id": "a69",
-    "name": "عبدالرحمن الأركي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/ee104f375ae5.mp3"
-  },
-  {
-    "id": "a72",
-    "name": "محمد حسين الشهاوي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/3018380066dd.mp3"
-  },
-  {
-    "id": "a73",
-    "name": "عبد الله الذهبي",
-    "region": "مصر",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/c2f802f38c47.mp3"
-  },
-  {
-    "id": "a74",
-    "name": "إبراهيم جبر أبو رحيق",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/dcc77fd7b6a1.mp3"
-  },
-  {
-    "id": "a76",
-    "name": "تامر إسلام",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/060a426e8644.mp3"
-  },
-  {
-    "id": "a77",
-    "name": "ياسر عبد الله الحوري",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/1e21d991e100.mp3"
-  },
-  {
-    "id": "a78",
-    "name": "وليد مهساس",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/a07ffd1ae7fe.mp3"
-  },
-  {
-    "id": "a80",
-    "name": "أحمد فخرو",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/ac58ff63de71.mp3"
-  },
-  {
-    "id": "a81",
-    "name": "أحمد الطرابلسي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/69dbed4439df.mp3"
-  },
-  {
-    "id": "a87",
-    "name": "أحمد البطل",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/e675b3b07c97.mp3"
-  },
-  {
-    "id": "a88",
-    "name": "رياض الجزائري",
-    "region": "المغرب العربي",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/c1e523eb696f.mp3"
-  },
-  {
-    "id": "a89",
-    "name": "ياسين العساف",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/e46d891b0acd.mp3"
-  },
-  {
-    "id": "a91",
-    "name": "عثمان المسيمي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/7b64c1f6986a.mp3"
-  },
-  {
-    "id": "a92",
-    "name": "إبراهيم الجميلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/a3194e614319.mp3"
-  },
-  {
-    "id": "a93",
-    "name": "محمد ناصرالدين الالباني",
-    "region": "الشام",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/affead740cb6.mp3"
-  },
-  {
-    "id": "a94",
-    "name": "ياسر الدوسري",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/f5370aa1a7e2.mp3"
-  },
-  {
-    "id": "a96",
-    "name": "محمد حمود",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/f579c205b4b7.mp3"
-  },
-  {
-    "id": "a98",
-    "name": "محمد ناجى",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/1d989d7b7507.mp3"
-  },
-  {
-    "id": "a101",
-    "name": "مختار عبد الحميد حافظ",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/61f9b6863789.mp3"
-  },
-  {
-    "id": "a102",
-    "name": "أحمد الحراسيس",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/23bbed4ace14.mp3"
-  },
-  {
-    "id": "a103",
-    "name": "عمر القزابري",
-    "region": "المغرب العربي",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/f77bff859f61.mp3"
-  },
-  {
-    "id": "a104",
-    "name": "محمد السعيد ماهر",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/0e5fd7cf0c28.mp3"
-  },
-  {
-    "id": "a105",
-    "name": "إبراهيم جبر",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/f477362a775e.mp3"
-  },
-  {
-    "id": "a107",
-    "name": "مصطفى وليد",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/11ecc060171f.mp3"
-  },
-  {
-    "id": "a108",
-    "name": "محمود الطوخي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/8cac04ba4137.mp3"
-  },
-  {
-    "id": "a110",
-    "name": "كمال محمد المروش",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/faf99a86e98d.mp3"
-  },
-  {
-    "id": "a112",
-    "name": "آدم أبوصخرة",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/d9f8f948565c.mp3"
-  },
-  {
-    "id": "a113",
-    "name": "أحمد علي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/a0d6a4e20bc9.mp3"
-  },
-  {
-    "id": "a115",
-    "name": "ربيع عبد الرحيم عيسى",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/64775bf3b434.mp3"
-  },
-  {
-    "id": "a116",
-    "name": "أحمد علي مرتضى",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/356f39051866.mp3"
-  },
-  {
-    "id": "a117",
-    "name": "ناصر القطامي",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/6f509ec934a4.mp3"
-  },
-  {
-    "id": "a130",
-    "name": "مشاري بن راشد العفاسي",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/b45e93f1efb3.mp3"
-  },
-  {
-    "id": "a134",
-    "name": "عبد الباسط عبد الصمد",
-    "region": "مصر",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/1a014366658c.mp3"
-  },
-  {
-    "id": "a141",
-    "name": "مصطفى إسماعيل",
-    "region": "مصر",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/dd5f42239b71.mp3"
-  },
-  {
-    "id": "a142",
-    "name": "محمود خليل الحصري",
-    "region": "مصر",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/cdb24a4bd658.mp3"
-  },
-  {
-    "id": "a145",
-    "name": "ابو العينين شعيشع",
-    "region": "مصر",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/414827669391.mp3"
-  },
-  {
-    "id": "a146",
-    "name": "أحمد نعينع",
-    "region": "مصر",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/97ff79250506.mp3"
-  },
-  {
-    "id": "a148",
-    "name": "محمود علي البنا",
-    "region": "مصر",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/48f9d6984758.mp3"
-  },
-  {
-    "id": "a149",
-    "name": "محمد رفعت",
-    "region": "مصر",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/d8a3a72860e8.mp3"
-  },
-  {
-    "id": "a152",
-    "name": "أحمد العمادي",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/232673ccf543.mp3"
-  },
-  {
-    "id": "a155",
-    "name": "السيد متولي العال",
-    "region": "الشام",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/152f81cfd66c.mp3"
-  },
-  {
-    "id": "a156",
-    "name": "حمدان المالكي",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/2bdf5fda46cf.mp3"
-  },
-  {
-    "id": "a157",
-    "name": "مهدي البيشي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/9847153e75b3.mp3"
-  },
-  {
-    "id": "a158",
-    "name": "زهير محمد طارش",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/7ab8c2883671.mp3"
-  },
-  {
-    "id": "a159",
-    "name": "عبد الرزاق صالح",
-    "region": "الشام",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/83d71480327a.mp3"
-  },
-  {
-    "id": "a160",
-    "name": "حمزة الحلبية",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/4fa42504da3b.mp3"
-  },
-  {
-    "id": "a161",
-    "name": "عبد الكريم جباري",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/e659e9128faf.mp3"
-  },
-  {
-    "id": "a162",
-    "name": "البهلول أبوعرقوب",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/d319fff24477.mp3"
-  },
-  {
-    "id": "a164",
-    "name": "صهيب هاني خطبا",
-    "region": "الشام",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/7879228bc194.mp3"
-  },
-  {
-    "id": "a165",
-    "name": "أحمد نواف المجلاد",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/e5ed59196ed9.mp3"
-  },
-  {
-    "id": "a167",
-    "name": "حاج سليمان مختار",
-    "region": "المغرب العربي",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/251cb703bcad.mp3"
-  },
-  {
-    "id": "a168",
-    "name": "حسن خلفان",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/ebdaa88540dd.mp3"
-  },
-  {
-    "id": "a169",
-    "name": "صالح النابت",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/ac16894fd536.mp3"
-  },
-  {
-    "id": "a170",
-    "name": "علي حسن عبد الخالق",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/27662a08c410.mp3"
-  },
-  {
-    "id": "a171",
-    "name": "معاذ القاسمي",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/492b38278518.mp3"
-  },
-  {
-    "id": "a172",
-    "name": "ناصر العبد الجبار",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/f0c25ce57633.mp3"
-  },
-  {
-    "id": "a173",
-    "name": "حافظ حسين إرك",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/aeab77ef8810.mp3"
-  },
-  {
-    "id": "a175",
-    "name": "الأذان",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/0836cadb51c8.mp3"
-  },
-  {
-    "id": "a233",
-    "name": "ماليزيا",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/9024ca483958.mp3"
-  },
-  {
-    "id": "a235",
-    "name": "جورجيا",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/cb6f68b97ea0.mp3"
-  },
-  {
-    "id": "a236",
-    "name": "باكستان",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/fec1f7e9250e.mp3"
-  },
-  {
-    "id": "a237",
-    "name": "تونس",
-    "region": "المغرب العربي",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/09215c77c5f0.mp3"
-  },
-  {
-    "id": "a238",
-    "name": "الهند",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/a0bb07fedee7.mp3"
-  },
-  {
-    "id": "a239",
-    "name": "مسقط، عمان",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/062d856eb556.mp3"
-  },
-  {
-    "id": "a240",
-    "name": "جزر المالديف",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/1a8c8b301ac8.mp3"
-  },
-  {
-    "id": "a241",
-    "name": "سوريا",
-    "region": "الشام",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/a5a348cb518f.mp3"
-  },
-  {
-    "id": "a242",
-    "name": "دار السلام، بروناي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/9118dfdd28be.mp3"
-  },
-  {
-    "id": "a245",
-    "name": "عجمان، الإمارات",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/19de39ba56eb.mp3"
-  },
-  {
-    "id": "a246",
-    "name": "دبي، الإمارات",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/c1dea6614fdb.mp3"
-  },
-  {
-    "id": "a247",
-    "name": "تركيا",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/3073e5ff27a5.mp3"
-  },
-  {
-    "id": "a249",
-    "name": "جامع الراجحي، السعودية",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/81c22585afb5.mp3"
-  },
-  {
-    "id": "a252",
-    "name": "الكويت",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/a4af4ff71c86.mp3"
-  },
-  {
-    "id": "a253",
-    "name": "أندونيسيا",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/426b72f6444f.mp3"
-  },
-  {
-    "id": "a254",
-    "name": "الرياض، السعودية",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/5a91acdece6e.mp3"
-  },
-  {
-    "id": "a255",
-    "name": "كينيا",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/7d55981e66d4.mp3"
-  },
-  {
-    "id": "a258",
-    "name": "الجزائر",
-    "region": "المغرب العربي",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/5e35645d76b2.mp3"
-  },
-  {
-    "id": "a259",
-    "name": "أم القيوين، الإمارات",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/bb596a0f509b.mp3"
-  },
-  {
-    "id": "a260",
-    "name": "القاهرة، مصر",
-    "region": "مصر",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/b97727c9dffc.mp3"
-  },
-  {
     "id": "fajr_1",
     "name": "أذان الفجر - عام",
     "region": "أذان الفجر",
@@ -1064,27 +42,6 @@
     "url": "https://archive.org/download/31813MadinahFajrAdhanSheikhSunbul/31-8-13%20Madinah%20Fajr%20Adhan%20Sheikh%20Sunbul.mp3"
   },
   {
-    "id": "fajr_7",
-    "name": "أذان الفجر - تسجيل 2",
-    "region": "أذان الفجر",
-    "isFajr": true,
-    "url": "https://archive.org/download/February42012FajrAdhanAudios/SheikhAfeefi_Fajr_2-4-12.mp3"
-  },
-  {
-    "id": "fajr_8",
-    "name": "أذان الفجر - تسجيل 3",
-    "region": "أذان الفجر",
-    "isFajr": true,
-    "url": "https://archive.org/download/AlharamAlmakki_20150602_0628/AdhanAlFajr15-8-1436.mp3"
-  },
-  {
-    "id": "fajr_9",
-    "name": "أذان الفجر - تسجيل 4",
-    "region": "أذان الفجر",
-    "isFajr": true,
-    "url": "https://archive.org/download/AlharamAlmakki_20150608/AdhanAlFajr21-8-1436.mp3"
-  },
-  {
     "id": "fajr_10",
     "name": "أذان الفجر - منصور الزهراني",
     "region": "أذان الفجر",
@@ -1092,17 +49,225 @@
     "url": "https://archive.org/download/adhan_fajr_mansour_zahrani/adhan_fajr_mansour_zahrani.mp3"
   },
   {
-    "id": "fajr_11",
-    "name": "أذان الفجر - المسجد الحرام (الشيخ علي ملا)",
-    "region": "أذان الفجر",
-    "isFajr": true,
-    "url": "https://archive.org/download/MakkahFajrAdhan6913SheikhAliMullah/Makkah%20Fajr%20Adhan%206-9-13%20Sheikh%20Ali%20Mullah.mp3"
-  },
-  {
     "id": "fajr_12",
     "name": "أذان الفجر - مشاري راشد العفاسي",
     "region": "أذان الفجر",
     "isFajr": true,
     "url": "https://archive.org/download/adhan-call-to-prayer-mishary-rashid-alafasy-fajr-maqam-hijaz-hd-320-kbps-1/Adhan%20%28Call%20to%20prayer%29%20_%20Mishary%20Rashid%20Alafasy%20_%20Fajr%20_%20Maqam%20Hijaz%20%E1%B4%B4%E1%B4%B0%20%28320%20kbps%29%20%281%29.mp3"
+  },
+  {
+    "name": "Azan 10",
+    "url": "https://www.islamcan.com/audio/adhan/azan10.mp3",
+    "id": "mz_1"
+  },
+  {
+    "name": "Azan 11",
+    "url": "https://www.islamcan.com/audio/adhan/azan11.mp3",
+    "id": "mz_2"
+  },
+  {
+    "name": "Azan 12",
+    "url": "https://www.islamcan.com/audio/adhan/azan12.mp3",
+    "id": "mz_3"
+  },
+  {
+    "name": "Azan 13",
+    "url": "https://www.islamcan.com/audio/adhan/azan13.mp3",
+    "id": "mz_4"
+  },
+  {
+    "name": "Azan 14",
+    "url": "https://www.islamcan.com/audio/adhan/azan14.mp3",
+    "id": "mz_5"
+  },
+  {
+    "name": "Azan 15",
+    "url": "https://www.islamcan.com/audio/adhan/azan15.mp3",
+    "id": "mz_6"
+  },
+  {
+    "name": "Azan 16",
+    "url": "https://www.islamcan.com/audio/adhan/azan16.mp3",
+    "id": "mz_7"
+  },
+  {
+    "name": "Azan 17",
+    "url": "https://www.islamcan.com/audio/adhan/azan17.mp3",
+    "id": "mz_8"
+  },
+  {
+    "name": "Azan 18",
+    "url": "https://www.islamcan.com/audio/adhan/azan18.mp3",
+    "id": "mz_9"
+  },
+  {
+    "name": "Azan 19",
+    "url": "https://www.islamcan.com/audio/adhan/azan19.mp3",
+    "id": "mz_10"
+  },
+  {
+    "name": "Azan 20",
+    "url": "https://www.islamcan.com/audio/adhan/azan20.mp3",
+    "id": "mz_11"
+  },
+  {
+    "name": "Azan 21",
+    "url": "https://www.islamcan.com/audio/adhan/azan21.mp3",
+    "id": "mz_12"
+  },
+  {
+    "name": "D. abdullah omari 14 ramadhan 1442",
+    "url": "https://archive.org/download/d.-abdullah-omari-14-ramadhan-1442/D.%20abdullah%20omari%2014%20ramadhan%201442.mp3",
+    "id": "mz_13"
+  },
+  {
+    "name": "y2mate.com أذان المغرب للمؤذن عماد بقري الخميس 2 محرم 1445هـ",
+    "url": "https://archive.org/download/y-2mate.com-2-1445_20230722_0313/y2mate.com%20-%20%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%20%D9%84%D9%84%D9%85%D8%A4%D8%B0%D9%86%20%D8%B9%D9%85%D8%A7%D8%AF%20%D8%A8%D9%82%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3%202%20%D9%85%D8%AD%D8%B1%D9%85%201445%D9%87%D9%80.mp3",
+    "id": "mz_14"
+  },
+  {
+    "name": "yt5s.com █◄الإصدار الصوتي الرابع قديـم►█ أذان تاريخي قمة في الروعة للشيخ حسان زبيدي (128 kbps)",
+    "url": "https://archive.org/download/Makkah-Azan/yt5s.com%20-%20%E2%96%88%E2%97%84%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B5%D9%88%D8%AA%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%82%D8%AF%D9%8A%D9%80%D9%85%E2%96%BA%E2%96%88%20%D8%A3%D8%B0%D8%A7%D9%86%20%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%20%D9%82%D9%85%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B1%D9%88%D8%B9%D8%A9%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D8%AD%D8%B3%D8%A7%D9%86%20%D8%B2%D8%A8%D9%8A%D8%AF%D9%8A%20%28128%20kbps%29.mp3",
+    "id": "mz_15"
+  },
+  {
+    "name": "أذان الظهر للقارئ عبد الله الجزائري بمسجد قرية آيت علوان",
+    "url": "https://archive.org/download/adan06/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B8%D9%87%D8%B1%20%D9%84%D9%84%D9%82%D8%A7%D8%B1%D8%A6%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%20%D8%A8%D9%85%D8%B3%D8%AC%D8%AF%20%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A2%D9%8A%D8%AA%20%D8%B9%D9%84%D9%88%D8%A7%D9%86.mp3",
+    "id": "mz_16"
+  },
+  {
+    "name": "أذان العصر 14 8 1435",
+    "url": "https://archive.org/download/1481435/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B9%D8%B5%D8%B1%2014-8-1435.mp3",
+    "id": "mz_17"
+  },
+  {
+    "name": "أذان العشاء 15 8 1435",
+    "url": "https://archive.org/download/1581435_201411/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%A1%2015-8-1435.mp3",
+    "id": "mz_18"
+  },
+  {
+    "name": "yt5s io أذان العشاء للمؤذن محمد ماجد حكيم الأحد 8 شعبان 1445هـ 1080p",
+    "url": "https://archive.org/download/yt5s_io________8__1445_1080p/yt5s_io_%D8%A3%D8%B0%D8%A7%D9%86_%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%A1_%D9%84%D9%84%D9%85%D8%A4%D8%B0%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D9%85%D8%A7%D8%AC%D8%AF_%D8%AD%D9%83%D9%8A%D9%85_%D8%A7%D9%84%D8%A3%D8%AD%D8%AF_8_%D8%B4%D8%B9%D8%A8%D8%A7%D9%86_1445%D9%87%D9%80_1080p.mp3",
+    "id": "mz_19"
+  },
+  {
+    "name": "%D8%A3%D8%B0%D8%A7%D9%86 %D8%A8%D8%B5%D9%88%D8%AA %D8%AD%D9%85%D8%AF %D8%A7%D9%84%D8%AF%D8%BA%D8%B1%D9%8A%D8%B1%D9%8A",
+    "url": "https://archive.org/download/tomuuh_gmail/%25D8%25A3%25D8%25B0%25D8%25A7%25D9%2586%20%25D8%25A8%25D8%25B5%25D9%2588%25D8%25AA%20%25D8%25AD%25D9%2585%25D8%25AF%20%25D8%25A7%25D9%2584%25D8%25AF%25D8%25BA%25D8%25B1%25D9%258A%25D8%25B1%25D9%258A.mp3",
+    "id": "mz_20"
+  },
+  {
+    "name": "أذان الشيخ رشاد الحبيشي",
+    "url": "https://archive.org/download/ali_zeyed_yahoo_201409/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B1%D8%B4%D8%A7%D8%AF%20%D8%A7%D9%84%D8%AD%D8%A8%D9%8A%D8%B4%D9%8A.mp3",
+    "id": "mz_21"
+  },
+  {
+    "name": "أذان بصوت أحمد العمادي .قطر 3",
+    "url": "https://archive.org/download/AdanByAhmadAlemadiQatar/Adan%20by%20Ahmad%20Alemadi%20Qatar-%20%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A8%D8%B5%D9%88%D8%AA%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%AF%D9%8A%20%D9%82%D8%B7%D8%B1.mp3",
+    "id": "mz_22"
+  },
+  {
+    "name": "أذان محمد زيدان",
+    "url": "https://archive.org/download/yousef_elsisy2512_yahoo_201603/%D8%A3%D8%B0%D8%A7%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B2%D9%8A%D8%AF%D8%A7%D9%86.mp3",
+    "id": "mz_23"
+  },
+  {
+    "name": "www.TvQuran.com تكبير العيد",
+    "url": "https://archive.org/download/alfirdwsiy1433_gm35856583568358356356858ail/%D8%B9%D9%84%D9%8A%20%D8%A3%D8%AD%D9%85%D8%AF%20%D9%85%D9%84%D8%A7%20-%20%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B9%20%D9%88%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20-%20%D8%AA%D9%8A%20%D9%81%D9%8A%20%D9%82%D8%B1%D8%A2%D9%86.MP3",
+    "id": "mz_24"
+  },
+  {
+    "name": "أذان وخطبتي وصلاة الجمعة من بيت الله الحرام 01 صفر 1442 هـ الشيخ د. أسامة بن عبد الله خياط",
+    "url": "https://archive.org/download/01-1442-./%D8%A3%D8%B0%D8%A7%D9%86%20%D9%88%D8%AE%D8%B7%D8%A8%D8%AA%D9%8A%20%D9%88%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20%D9%85%D9%86%20%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85%20-%2001%20%D8%B5%D9%81%D8%B1%201442%20%D9%87%D9%80%20_%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%AF.%20%D8%A3%D8%B3%D8%A7%D9%85%D8%A9%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%AE%D9%8A%D8%A7%D8%B7.mp3",
+    "id": "mz_25"
+  },
+  {
+    "name": "Adhan P02",
+    "url": "https://archive.org/download/adhan-p-02/Adhan-P02.mp3",
+    "id": "mz_26"
+  },
+  {
+    "name": "ssstik.io 1768862688567",
+    "url": "https://archive.org/download/guantanamo_adhan/ssstik.io_1768862688567.mp3",
+    "id": "mz_27"
+  },
+  {
+    "name": "Carpet Factory Rooftop Call to Prayer (Dhuhr) / 240617 0122 Fes Rooftop Adhan",
+    "url": "https://archive.org/download/aporee_65048_75137/2406170122FesRooftopAdhan.mp3",
+    "id": "mz_28"
+  },
+  {
+    "name": "AL QAMAR 49 55 & AR RAHMAN 01 27",
+    "url": "https://archive.org/download/Al-qamarAr-rahmanAl-adhan/10-4927-1980.mp3",
+    "id": "mz_29"
+  },
+  {
+    "name": "AdhanAlduhor14 8 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_201506/AdhanAlduhor14-8-1436.mp3",
+    "id": "mz_30"
+  },
+  {
+    "name": "AdhanAldhur15 8 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_20150602_0956/AdhanAldhur15-8-1436.mp3",
+    "id": "mz_31"
+  },
+  {
+    "name": "AdhanAlmaghrip15 8 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_20150602_1648/AdhanAlmaghrip15-8-1436.mp3",
+    "id": "mz_32"
+  },
+  {
+    "name": "AdhanAlasr10 9 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_20150627_1348/AdhanAlasr10-9-1436.mp3",
+    "id": "mz_33"
+  },
+  {
+    "name": "AdhanAldhour10 9 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_20150627_1348/AdhanAldhour10-9-1436.mp3",
+    "id": "mz_34"
+  },
+  {
+    "name": "AdhanAlmaghrip14 9 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_20150701_1806/AdhanAlmaghrip14-9-1436.mp3",
+    "id": "mz_35"
+  },
+  {
+    "name": "Maghrip14 9 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_20150701_1806/Maghrip14-9-1436.mp3",
+    "id": "mz_36"
+  },
+  {
+    "name": "AdhanAlmaghrip21 9 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_20150708_1758/AdhanAlmaghrip21-9-1436.mp3",
+    "id": "mz_37"
+  },
+  {
+    "name": "AdhanAldhour22 9 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_20150709_1352/AdhanAldhour22-9-1436.mp3",
+    "id": "mz_38"
+  },
+  {
+    "name": "0000",
+    "url": "https://archive.org/download/AlharamAlmakki_20150815_1309/AdhanAlasr30-10-1436.mp3",
+    "id": "mz_39"
+  },
+  {
+    "name": "ICR Friday Prayer 1st Adhan (Jumu'ah Azan Al Awwal) May 17th 2024(9th Dhul Qadah, 1445)",
+    "url": "https://archive.org/download/icr-friday-prayer-1st-adhan-17th-may-2024-9th-dhul-qadah-1445-by-asim-javed/ICR_Friday_Prayer_1st_Adhan_17th_May_2024_9th_Dhul_Qadah_1445_by_Asim_Javed.mp3",
+    "id": "mz_40"
+  },
+  {
+    "name": "08.12.22 80 fejl i adhan iqamah",
+    "url": "https://archive.org/download/08.12.22-80-fejl-i-adhan-iqamah/08.12.22-80-fejl-i-adhan-iqamah.mp3",
+    "id": "mz_41"
+  },
+  {
+    "name": "AdhanAlfajr8121435",
+    "url": "https://archive.org/download/AdhanAlfajrOfAlharam_almakki8-12-1435/AdhanAlfajr8121435.mp3",
+    "id": "mz_42"
+  },
+  {
+    "name": "AdhanAlduohur23 8 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_20150610_1127/AdhanAlduohur23-8-1436.mp3",
+    "id": "mz_43"
   }
 ]
