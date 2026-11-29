@@ -1,45 +1,13 @@
 [
   {
-    "id": "fajr_1",
-    "name": "أذان الفجر - عام",
-    "region": "أذان الفجر",
-    "isFajr": true,
-    "url": "https://archive.org/download/adhan-fajr-afasy/Adhan-Fajr-Afasy.mp3"
+    "name": "Maghrip14 9 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_20150701_1806/Maghrip14-9-1436.mp3",
+    "id": "mz_36"
   },
   {
-    "id": "fajr_2",
-    "name": "أذان الفجر - الشيخ محمد بن ماجد حكيم",
-    "region": "أذان الفجر",
-    "isFajr": true,
-    "url": "https://archive.org/download/adhan_by_sheikh_muhammad_bin_majid_hakim_fajr/adhan_by_sheikh_muhammad_bin_majid_hakim_fajr.mp3"
-  },
-  {
-    "id": "fajr_3",
-    "name": "أذان الفجر - الدوحة (قطر)",
-    "region": "أذان الفجر",
-    "isFajr": true,
-    "url": "https://archive.org/download/adhan-doha-qatar-01-fajr-adhan-1/Adhan_Doha_Qatar_01_Fajr_Adhan%20%281%29.mp3"
-  },
-  {
-    "id": "fajr_4",
-    "name": "أذان الفجر - المسجد الحرام (الشيخ يونس خوج)",
-    "region": "أذان الفجر",
-    "isFajr": true,
-    "url": "https://archive.org/download/MakkahAdhanAl-fajr5-9-13SheikhYunusKhoja/MakkahAdhanAl-fajr5-9-13SheikhYunusKhoja.mp3"
-  },
-  {
-    "id": "fajr_5",
-    "name": "أذان الفجر - تسجيل 1",
-    "region": "أذان الفجر",
-    "isFajr": true,
-    "url": "https://archive.org/download/AlharamAlmakki_20150607/AdhanAlFajr20-8-1436.mp3"
-  },
-  {
-    "id": "fajr_6",
-    "name": "أذان الفجر - المسجد النبوي (الشيخ عصام سنبل)",
-    "region": "أذان الفجر",
-    "isFajr": true,
-    "url": "https://archive.org/download/31813MadinahFajrAdhanSheikhSunbul/31-8-13%20Madinah%20Fajr%20Adhan%20Sheikh%20Sunbul.mp3"
+    "name": "AdhanAldhur15 8 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_20150602_0956/AdhanAldhur15-8-1436.mp3",
+    "id": "mz_31"
   },
   {
     "id": "fajr_10",
@@ -49,136 +17,25 @@
     "url": "https://archive.org/download/adhan_fajr_mansour_zahrani/adhan_fajr_mansour_zahrani.mp3"
   },
   {
-    "id": "fajr_12",
-    "name": "أذان الفجر - مشاري راشد العفاسي",
+    "id": "fajr_6",
+    "name": "أذان الفجر - المسجد النبوي (الشيخ عصام سنبل)",
     "region": "أذان الفجر",
     "isFajr": true,
-    "url": "https://archive.org/download/adhan-call-to-prayer-mishary-rashid-alafasy-fajr-maqam-hijaz-hd-320-kbps-1/Adhan%20%28Call%20to%20prayer%29%20_%20Mishary%20Rashid%20Alafasy%20_%20Fajr%20_%20Maqam%20Hijaz%20%E1%B4%B4%E1%B4%B0%20%28320%20kbps%29%20%281%29.mp3"
+    "url": "https://archive.org/download/31813MadinahFajrAdhanSheikhSunbul/31-8-13%20Madinah%20Fajr%20Adhan%20Sheikh%20Sunbul.mp3"
   },
   {
-    "name": "Azan 10",
-    "url": "https://www.islamcan.com/audio/adhan/azan10.mp3",
-    "id": "mz_1"
+    "id": "fajr_5",
+    "name": "أذان الفجر - تسجيل 1",
+    "region": "أذان الفجر",
+    "isFajr": true,
+    "url": "https://archive.org/download/AlharamAlmakki_20150607/AdhanAlFajr20-8-1436.mp3"
   },
   {
-    "name": "Azan 11",
-    "url": "https://www.islamcan.com/audio/adhan/azan11.mp3",
-    "id": "mz_2"
-  },
-  {
-    "name": "Azan 12",
-    "url": "https://www.islamcan.com/audio/adhan/azan12.mp3",
-    "id": "mz_3"
-  },
-  {
-    "name": "Azan 13",
-    "url": "https://www.islamcan.com/audio/adhan/azan13.mp3",
-    "id": "mz_4"
-  },
-  {
-    "name": "Azan 14",
-    "url": "https://www.islamcan.com/audio/adhan/azan14.mp3",
-    "id": "mz_5"
-  },
-  {
-    "name": "Azan 15",
-    "url": "https://www.islamcan.com/audio/adhan/azan15.mp3",
-    "id": "mz_6"
-  },
-  {
-    "name": "Azan 16",
-    "url": "https://www.islamcan.com/audio/adhan/azan16.mp3",
-    "id": "mz_7"
-  },
-  {
-    "name": "Azan 17",
-    "url": "https://www.islamcan.com/audio/adhan/azan17.mp3",
-    "id": "mz_8"
-  },
-  {
-    "name": "Azan 18",
-    "url": "https://www.islamcan.com/audio/adhan/azan18.mp3",
-    "id": "mz_9"
-  },
-  {
-    "name": "Azan 19",
-    "url": "https://www.islamcan.com/audio/adhan/azan19.mp3",
-    "id": "mz_10"
-  },
-  {
-    "name": "Azan 20",
-    "url": "https://www.islamcan.com/audio/adhan/azan20.mp3",
-    "id": "mz_11"
-  },
-  {
-    "name": "Azan 21",
-    "url": "https://www.islamcan.com/audio/adhan/azan21.mp3",
-    "id": "mz_12"
-  },
-  {
-    "name": "D. abdullah omari 14 ramadhan 1442",
-    "url": "https://archive.org/download/d.-abdullah-omari-14-ramadhan-1442/D.%20abdullah%20omari%2014%20ramadhan%201442.mp3",
-    "id": "mz_13"
-  },
-  {
-    "name": "y2mate.com أذان المغرب للمؤذن عماد بقري الخميس 2 محرم 1445هـ",
-    "url": "https://archive.org/download/y-2mate.com-2-1445_20230722_0313/y2mate.com%20-%20%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%20%D9%84%D9%84%D9%85%D8%A4%D8%B0%D9%86%20%D8%B9%D9%85%D8%A7%D8%AF%20%D8%A8%D9%82%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3%202%20%D9%85%D8%AD%D8%B1%D9%85%201445%D9%87%D9%80.mp3",
-    "id": "mz_14"
-  },
-  {
-    "name": "yt5s.com █◄الإصدار الصوتي الرابع قديـم►█ أذان تاريخي قمة في الروعة للشيخ حسان زبيدي (128 kbps)",
-    "url": "https://archive.org/download/Makkah-Azan/yt5s.com%20-%20%E2%96%88%E2%97%84%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B5%D9%88%D8%AA%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%82%D8%AF%D9%8A%D9%80%D9%85%E2%96%BA%E2%96%88%20%D8%A3%D8%B0%D8%A7%D9%86%20%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%20%D9%82%D9%85%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B1%D9%88%D8%B9%D8%A9%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D8%AD%D8%B3%D8%A7%D9%86%20%D8%B2%D8%A8%D9%8A%D8%AF%D9%8A%20%28128%20kbps%29.mp3",
-    "id": "mz_15"
-  },
-  {
-    "name": "أذان الظهر للقارئ عبد الله الجزائري بمسجد قرية آيت علوان",
-    "url": "https://archive.org/download/adan06/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B8%D9%87%D8%B1%20%D9%84%D9%84%D9%82%D8%A7%D8%B1%D8%A6%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%20%D8%A8%D9%85%D8%B3%D8%AC%D8%AF%20%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A2%D9%8A%D8%AA%20%D8%B9%D9%84%D9%88%D8%A7%D9%86.mp3",
-    "id": "mz_16"
-  },
-  {
-    "name": "أذان العصر 14 8 1435",
-    "url": "https://archive.org/download/1481435/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B9%D8%B5%D8%B1%2014-8-1435.mp3",
-    "id": "mz_17"
-  },
-  {
-    "name": "أذان العشاء 15 8 1435",
-    "url": "https://archive.org/download/1581435_201411/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%A1%2015-8-1435.mp3",
-    "id": "mz_18"
-  },
-  {
-    "name": "yt5s io أذان العشاء للمؤذن محمد ماجد حكيم الأحد 8 شعبان 1445هـ 1080p",
-    "url": "https://archive.org/download/yt5s_io________8__1445_1080p/yt5s_io_%D8%A3%D8%B0%D8%A7%D9%86_%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%A1_%D9%84%D9%84%D9%85%D8%A4%D8%B0%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D9%85%D8%A7%D8%AC%D8%AF_%D8%AD%D9%83%D9%8A%D9%85_%D8%A7%D9%84%D8%A3%D8%AD%D8%AF_8_%D8%B4%D8%B9%D8%A8%D8%A7%D9%86_1445%D9%87%D9%80_1080p.mp3",
-    "id": "mz_19"
-  },
-  {
-    "name": "%D8%A3%D8%B0%D8%A7%D9%86 %D8%A8%D8%B5%D9%88%D8%AA %D8%AD%D9%85%D8%AF %D8%A7%D9%84%D8%AF%D8%BA%D8%B1%D9%8A%D8%B1%D9%8A",
-    "url": "https://archive.org/download/tomuuh_gmail/%25D8%25A3%25D8%25B0%25D8%25A7%25D9%2586%20%25D8%25A8%25D8%25B5%25D9%2588%25D8%25AA%20%25D8%25AD%25D9%2585%25D8%25AF%20%25D8%25A7%25D9%2584%25D8%25AF%25D8%25BA%25D8%25B1%25D9%258A%25D8%25B1%25D9%258A.mp3",
-    "id": "mz_20"
-  },
-  {
-    "name": "أذان الشيخ رشاد الحبيشي",
-    "url": "https://archive.org/download/ali_zeyed_yahoo_201409/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B1%D8%B4%D8%A7%D8%AF%20%D8%A7%D9%84%D8%AD%D8%A8%D9%8A%D8%B4%D9%8A.mp3",
-    "id": "mz_21"
-  },
-  {
-    "name": "أذان بصوت أحمد العمادي .قطر 3",
-    "url": "https://archive.org/download/AdanByAhmadAlemadiQatar/Adan%20by%20Ahmad%20Alemadi%20Qatar-%20%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A8%D8%B5%D9%88%D8%AA%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%AF%D9%8A%20%D9%82%D8%B7%D8%B1.mp3",
-    "id": "mz_22"
-  },
-  {
-    "name": "أذان محمد زيدان",
-    "url": "https://archive.org/download/yousef_elsisy2512_yahoo_201603/%D8%A3%D8%B0%D8%A7%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B2%D9%8A%D8%AF%D8%A7%D9%86.mp3",
-    "id": "mz_23"
-  },
-  {
-    "name": "www.TvQuran.com تكبير العيد",
-    "url": "https://archive.org/download/alfirdwsiy1433_gm35856583568358356356858ail/%D8%B9%D9%84%D9%8A%20%D8%A3%D8%AD%D9%85%D8%AF%20%D9%85%D9%84%D8%A7%20-%20%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B9%20%D9%88%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20-%20%D8%AA%D9%8A%20%D9%81%D9%8A%20%D9%82%D8%B1%D8%A2%D9%86.MP3",
-    "id": "mz_24"
-  },
-  {
-    "name": "أذان وخطبتي وصلاة الجمعة من بيت الله الحرام 01 صفر 1442 هـ الشيخ د. أسامة بن عبد الله خياط",
-    "url": "https://archive.org/download/01-1442-./%D8%A3%D8%B0%D8%A7%D9%86%20%D9%88%D8%AE%D8%B7%D8%A8%D8%AA%D9%8A%20%D9%88%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20%D9%85%D9%86%20%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85%20-%2001%20%D8%B5%D9%81%D8%B1%201442%20%D9%87%D9%80%20_%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%AF.%20%D8%A3%D8%B3%D8%A7%D9%85%D8%A9%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%AE%D9%8A%D8%A7%D8%B7.mp3",
-    "id": "mz_25"
+    "id": "fajr_2",
+    "name": "أذان الفجر - الشيخ محمد بن ماجد حكيم",
+    "region": "أذان الفجر",
+    "isFajr": true,
+    "url": "https://archive.org/download/adhan_by_sheikh_muhammad_bin_majid_hakim_fajr/adhan_by_sheikh_muhammad_bin_majid_hakim_fajr.mp3"
   },
   {
     "name": "Adhan P02",
@@ -186,9 +43,60 @@
     "id": "mz_26"
   },
   {
-    "name": "ssstik.io 1768862688567",
-    "url": "https://archive.org/download/guantanamo_adhan/ssstik.io_1768862688567.mp3",
-    "id": "mz_27"
+    "name": "D. abdullah omari 14 ramadhan 1442",
+    "url": "https://archive.org/download/d.-abdullah-omari-14-ramadhan-1442/D.%20abdullah%20omari%2014%20ramadhan%201442.mp3",
+    "id": "mz_13"
+  },
+  {
+    "name": "yt5s.com █◄الإصدار الصوتي الرابع قديـم►█ أذان تاريخي قمة في الروعة للشيخ حسان زبيدي (128 kbps)",
+    "url": "https://archive.org/download/Makkah-Azan/yt5s.com%20-%20%E2%96%88%E2%97%84%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B5%D9%88%D8%AA%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%82%D8%AF%D9%8A%D9%80%D9%85%E2%96%BA%E2%96%88%20%D8%A3%D8%B0%D8%A7%D9%86%20%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%20%D9%82%D9%85%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B1%D9%88%D8%B9%D8%A9%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D8%AD%D8%B3%D8%A7%D9%86%20%D8%B2%D8%A8%D9%8A%D8%AF%D9%8A%20%28128%20kbps%29.mp3",
+    "id": "mz_15"
+  },
+  {
+    "name": "AdhanAlduohur23 8 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_20150610_1127/AdhanAlduohur23-8-1436.mp3",
+    "id": "mz_43"
+  },
+  {
+    "id": "fajr_12",
+    "name": "أذان الفجر - مشاري راشد العفاسي",
+    "region": "أذان الفجر",
+    "isFajr": true,
+    "url": "https://archive.org/download/adhan-call-to-prayer-mishary-rashid-alafasy-fajr-maqam-hijaz-hd-320-kbps-1/Adhan%20%28Call%20to%20prayer%29%20_%20Mishary%20Rashid%20Alafasy%20_%20Fajr%20_%20Maqam%20Hijaz%20%E1%B4%B4%E1%B4%B0%20%28320%20kbps%29%20%281%29.mp3"
+  },
+  {
+    "id": "fajr_4",
+    "name": "أذان الفجر - المسجد الحرام (الشيخ يونس خوج)",
+    "region": "أذان الفجر",
+    "isFajr": true,
+    "url": "https://archive.org/download/MakkahAdhanAl-fajr5-9-13SheikhYunusKhoja/MakkahAdhanAl-fajr5-9-13SheikhYunusKhoja.mp3"
+  },
+  {
+    "name": "أذان العشاء 15 8 1435",
+    "url": "https://archive.org/download/1581435_201411/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%A1%2015-8-1435.mp3",
+    "id": "mz_18"
+  },
+  {
+    "id": "fajr_1",
+    "name": "أذان الفجر - عام",
+    "region": "أذان الفجر",
+    "isFajr": true,
+    "url": "https://archive.org/download/adhan-fajr-afasy/Adhan-Fajr-Afasy.mp3"
+  },
+  {
+    "name": "08.12.22 80 fejl i adhan iqamah",
+    "url": "https://archive.org/download/08.12.22-80-fejl-i-adhan-iqamah/08.12.22-80-fejl-i-adhan-iqamah.mp3",
+    "id": "mz_41"
+  },
+  {
+    "name": "%D8%A3%D8%B0%D8%A7%D9%86 %D8%A8%D8%B5%D9%88%D8%AA %D8%AD%D9%85%D8%AF %D8%A7%D9%84%D8%AF%D8%BA%D8%B1%D9%8A%D8%B1%D9%8A",
+    "url": "https://archive.org/download/tomuuh_gmail/%25D8%25A3%25D8%25B0%25D8%25A7%25D9%2586%20%25D8%25A8%25D8%25B5%25D9%2588%25D8%25AA%20%25D8%25AD%25D9%2585%25D8%25AF%20%25D8%25A7%25D9%2584%25D8%25AF%25D8%25BA%25D8%25B1%25D9%258A%25D8%25B1%25D9%258A.mp3",
+    "id": "mz_20"
+  },
+  {
+    "name": "ICR Friday Prayer 1st Adhan (Jumu'ah Azan Al Awwal) May 17th 2024(9th Dhul Qadah, 1445)",
+    "url": "https://archive.org/download/icr-friday-prayer-1st-adhan-17th-may-2024-9th-dhul-qadah-1445-by-asim-javed/ICR_Friday_Prayer_1st_Adhan_17th_May_2024_9th_Dhul_Qadah_1445_by_Asim_Javed.mp3",
+    "id": "mz_40"
   },
   {
     "name": "Carpet Factory Rooftop Call to Prayer (Dhuhr) / 240617 0122 Fes Rooftop Adhan",
@@ -196,44 +104,19 @@
     "id": "mz_28"
   },
   {
-    "name": "AL QAMAR 49 55 & AR RAHMAN 01 27",
-    "url": "https://archive.org/download/Al-qamarAr-rahmanAl-adhan/10-4927-1980.mp3",
-    "id": "mz_29"
+    "name": "أذان وخطبتي وصلاة الجمعة من بيت الله الحرام 01 صفر 1442 هـ الشيخ د. أسامة بن عبد الله خياط",
+    "url": "https://archive.org/download/01-1442-./%D8%A3%D8%B0%D8%A7%D9%86%20%D9%88%D8%AE%D8%B7%D8%A8%D8%AA%D9%8A%20%D9%88%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20%D9%85%D9%86%20%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85%20-%2001%20%D8%B5%D9%81%D8%B1%201442%20%D9%87%D9%80%20_%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%AF.%20%D8%A3%D8%B3%D8%A7%D9%85%D8%A9%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%AE%D9%8A%D8%A7%D8%B7.mp3",
+    "id": "mz_25"
   },
   {
-    "name": "AdhanAlduhor14 8 1436",
-    "url": "https://archive.org/download/AlharamAlmakki_201506/AdhanAlduhor14-8-1436.mp3",
-    "id": "mz_30"
+    "name": "AdhanAlfajr8121435",
+    "url": "https://archive.org/download/AdhanAlfajrOfAlharam_almakki8-12-1435/AdhanAlfajr8121435.mp3",
+    "id": "mz_42"
   },
   {
-    "name": "AdhanAldhur15 8 1436",
-    "url": "https://archive.org/download/AlharamAlmakki_20150602_0956/AdhanAldhur15-8-1436.mp3",
-    "id": "mz_31"
-  },
-  {
-    "name": "AdhanAlmaghrip15 8 1436",
-    "url": "https://archive.org/download/AlharamAlmakki_20150602_1648/AdhanAlmaghrip15-8-1436.mp3",
-    "id": "mz_32"
-  },
-  {
-    "name": "AdhanAlasr10 9 1436",
-    "url": "https://archive.org/download/AlharamAlmakki_20150627_1348/AdhanAlasr10-9-1436.mp3",
-    "id": "mz_33"
-  },
-  {
-    "name": "AdhanAldhour10 9 1436",
-    "url": "https://archive.org/download/AlharamAlmakki_20150627_1348/AdhanAldhour10-9-1436.mp3",
-    "id": "mz_34"
-  },
-  {
-    "name": "AdhanAlmaghrip14 9 1436",
-    "url": "https://archive.org/download/AlharamAlmakki_20150701_1806/AdhanAlmaghrip14-9-1436.mp3",
-    "id": "mz_35"
-  },
-  {
-    "name": "Maghrip14 9 1436",
-    "url": "https://archive.org/download/AlharamAlmakki_20150701_1806/Maghrip14-9-1436.mp3",
-    "id": "mz_36"
+    "name": "0000",
+    "url": "https://archive.org/download/AlharamAlmakki_20150815_1309/AdhanAlasr30-10-1436.mp3",
+    "id": "mz_39"
   },
   {
     "name": "AdhanAlmaghrip21 9 1436",
@@ -246,28 +129,160 @@
     "id": "mz_38"
   },
   {
-    "name": "0000",
-    "url": "https://archive.org/download/AlharamAlmakki_20150815_1309/AdhanAlasr30-10-1436.mp3",
-    "id": "mz_39"
+    "name": "yt5s io أذان العشاء للمؤذن محمد ماجد حكيم الأحد 8 شعبان 1445هـ 1080p",
+    "url": "https://archive.org/download/yt5s_io________8__1445_1080p/yt5s_io_%D8%A3%D8%B0%D8%A7%D9%86_%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%A1_%D9%84%D9%84%D9%85%D8%A4%D8%B0%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D9%85%D8%A7%D8%AC%D8%AF_%D8%AD%D9%83%D9%8A%D9%85_%D8%A7%D9%84%D8%A3%D8%AD%D8%AF_8_%D8%B4%D8%B9%D8%A8%D8%A7%D9%86_1445%D9%87%D9%80_1080p.mp3",
+    "id": "mz_19"
   },
   {
-    "name": "ICR Friday Prayer 1st Adhan (Jumu'ah Azan Al Awwal) May 17th 2024(9th Dhul Qadah, 1445)",
-    "url": "https://archive.org/download/icr-friday-prayer-1st-adhan-17th-may-2024-9th-dhul-qadah-1445-by-asim-javed/ICR_Friday_Prayer_1st_Adhan_17th_May_2024_9th_Dhul_Qadah_1445_by_Asim_Javed.mp3",
-    "id": "mz_40"
+    "name": "أذان محمد زيدان",
+    "url": "https://archive.org/download/yousef_elsisy2512_yahoo_201603/%D8%A3%D8%B0%D8%A7%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B2%D9%8A%D8%AF%D8%A7%D9%86.mp3",
+    "id": "mz_23"
   },
   {
-    "name": "08.12.22 80 fejl i adhan iqamah",
-    "url": "https://archive.org/download/08.12.22-80-fejl-i-adhan-iqamah/08.12.22-80-fejl-i-adhan-iqamah.mp3",
-    "id": "mz_41"
+    "name": "AdhanAlduhor14 8 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_201506/AdhanAlduhor14-8-1436.mp3",
+    "id": "mz_30"
   },
   {
-    "name": "AdhanAlfajr8121435",
-    "url": "https://archive.org/download/AdhanAlfajrOfAlharam_almakki8-12-1435/AdhanAlfajr8121435.mp3",
-    "id": "mz_42"
+    "name": "AdhanAlasr10 9 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_20150627_1348/AdhanAlasr10-9-1436.mp3",
+    "id": "mz_33"
   },
   {
-    "name": "AdhanAlduohur23 8 1436",
-    "url": "https://archive.org/download/AlharamAlmakki_20150610_1127/AdhanAlduohur23-8-1436.mp3",
-    "id": "mz_43"
+    "name": "أذان العصر 14 8 1435",
+    "url": "https://archive.org/download/1481435/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B9%D8%B5%D8%B1%2014-8-1435.mp3",
+    "id": "mz_17"
+  },
+  {
+    "name": "أذان بصوت أحمد العمادي .قطر 3",
+    "url": "https://archive.org/download/AdanByAhmadAlemadiQatar/Adan%20by%20Ahmad%20Alemadi%20Qatar-%20%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A8%D8%B5%D9%88%D8%AA%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%AF%D9%8A%20%D9%82%D8%B7%D8%B1.mp3",
+    "id": "mz_22"
+  },
+  {
+    "id": "fajr_3",
+    "name": "أذان الفجر - الدوحة (قطر)",
+    "region": "أذان الفجر",
+    "isFajr": true,
+    "url": "https://archive.org/download/adhan-doha-qatar-01-fajr-adhan-1/Adhan_Doha_Qatar_01_Fajr_Adhan%20%281%29.mp3"
+  },
+  {
+    "name": "أذان الظهر للقارئ عبد الله الجزائري بمسجد قرية آيت علوان",
+    "url": "https://archive.org/download/adan06/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B8%D9%87%D8%B1%20%D9%84%D9%84%D9%82%D8%A7%D8%B1%D8%A6%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%20%D8%A8%D9%85%D8%B3%D8%AC%D8%AF%20%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A2%D9%8A%D8%AA%20%D8%B9%D9%84%D9%88%D8%A7%D9%86.mp3",
+    "id": "mz_16"
+  },
+  {
+    "name": "AL QAMAR 49 55 & AR RAHMAN 01 27",
+    "url": "https://archive.org/download/Al-qamarAr-rahmanAl-adhan/10-4927-1980.mp3",
+    "id": "mz_29"
+  },
+  {
+    "name": "أذان الشيخ رشاد الحبيشي",
+    "url": "https://archive.org/download/ali_zeyed_yahoo_201409/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B1%D8%B4%D8%A7%D8%AF%20%D8%A7%D9%84%D8%AD%D8%A8%D9%8A%D8%B4%D9%8A.mp3",
+    "id": "mz_21"
+  },
+  {
+    "name": "www.TvQuran.com تكبير العيد",
+    "url": "https://archive.org/download/alfirdwsiy1433_gm35856583568358356356858ail/%D8%B9%D9%84%D9%8A%20%D8%A3%D8%AD%D9%85%D8%AF%20%D9%85%D9%84%D8%A7%20-%20%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B9%20%D9%88%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20-%20%D8%AA%D9%8A%20%D9%81%D9%8A%20%D9%82%D8%B1%D8%A2%D9%86.MP3",
+    "id": "mz_24"
+  },
+  {
+    "name": "y2mate.com أذان المغرب للمؤذن عماد بقري الخميس 2 محرم 1445هـ",
+    "url": "https://archive.org/download/y-2mate.com-2-1445_20230722_0313/y2mate.com%20-%20%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%20%D9%84%D9%84%D9%85%D8%A4%D8%B0%D9%86%20%D8%B9%D9%85%D8%A7%D8%AF%20%D8%A8%D9%82%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3%202%20%D9%85%D8%AD%D8%B1%D9%85%201445%D9%87%D9%80.mp3",
+    "id": "mz_14"
+  },
+  {
+    "name": "ssstik.io 1768862688567",
+    "url": "https://archive.org/download/guantanamo_adhan/ssstik.io_1768862688567.mp3",
+    "id": "mz_27"
+  },
+  {
+    "name": "'AdhanMaghrip7 - 4 - 1436'",
+    "url": "https://archive.org/download/AlharamAlmakki_20150127/AdhanMaghrip7-4-1436.mp3",
+    "id": "mz_1"
+  },
+  {
+    "name": "أذان المدينة المنورة",
+    "url": "https://archive.org/download/hanyelbaik1971_hotmail_20130804/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9.mp3",
+    "id": "mz_2"
+  },
+  {
+    "name": "AdhanAldouhur4 - 9 - 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_20150621_1511/AdhanAldouhur4-9-1436.mp3",
+    "id": "mz_3"
+  },
+  {
+    "name": "'||~ AdhanIsha ( 10 - 4 - 1436 )'",
+    "url": "https://archive.org/download/AlharamAlmakki_20150130_1839/%7C%7C~%20AdhanIsha%20%28%2010-4-1436%20%29.mp3",
+    "id": "mz_4"
+  },
+  {
+    "name": "أذان العشاء للمؤذن #عبدالمجيد السريحي - الاثنين ٢ شوال ١٤٤٦هـ",
+    "url": "https://archive.org/download/20250408_20250408_1002/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%A1%20%D9%84%D9%84%D9%85%D8%A4%D8%B0%D9%86%20%23%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%85%D8%AC%D9%8A%D8%AF_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%AD%D9%8A%20%20-%20%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86%20%D9%A2%20%D8%B4%D9%88%D8%A7%D9%84%20%D9%A1%D9%A4%D9%A4%D9%A6%D9%87%D9%80.mp3",
+    "id": "mz_5"
+  },
+  {
+    "name": "Al Adhan 1 - morning",
+    "url": "https://archive.org/download/AlAdhan1-Morning.mp3/AlAdhan1-Morning.mp3",
+    "id": "mz_6"
+  },
+  {
+    "name": "عبدالمجيد السريحي ( حي على الصلاة ) مقطع أذان رائع",
+    "url": "https://archive.org/download/abdulmajid-al-suraihi-hayya-ala-salah-adhan-clip/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%85%D8%AC%D9%8A%D8%AF_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%AD%D9%8A_%D8%AD%D9%8A_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9_%D9%85%D9%82%D8%B7%D8%B9_%D8%A3%D8%B0%D8%A7%D9%86_%D8%B1%D8%A7%D8%A6%D8%B9.mp3",
+    "id": "mz_7"
+  },
+  {
+    "name": "أذان المغرب يرفعه عادل القضماني من المسجد الأقصى المبارك الأحد 23 ربيع الأول 1445 هجري 8 10 2023م",
+    "url": "https://archive.org/download/23-1445-8-10-2023_202310/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%20%D9%8A%D8%B1%D9%81%D8%B9%D9%87%20%D8%B9%D8%A7%D8%AF%D9%84%20%D8%A7%D9%84%D9%82%D8%B6%D9%85%D8%A7%D9%86%D9%8A%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D9%89%20%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83%20%20%D8%A7%D9%84%D8%A3%D8%AD%D8%AF%2023%20%D8%B1%D8%A8%D9%8A%D8%B9%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%201445%20%D9%87%D8%AC%D8%B1%D9%8A%208%2010%202023%D9%85.mp3",
+    "id": "mz_8"
+  },
+  {
+    "name": "صوتي أذان كاتب 21 - 4",
+    "url": "https://archive.org/download/21-4_20231106_202311/%D8%B5%D9%88%D8%AA%D9%8A%20%D8%A3%D8%B0%D8%A7%D9%86%20%D9%83%D8%A7%D8%AA%D8%A8%2021-4.mp3",
+    "id": "mz_9"
+  },
+  {
+    "name": "AdhanAlmaghrip18 - 12 - 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_20151002_1553/AdhanAlmaghrip18-12-1436.mp3",
+    "id": "mz_10"
+  },
+  {
+    "name": "AdhanAlisha9 - 9 - 1436",
+    "url": "https://archive.org/download/AlharamAlmakki_20150626_2048/AdhanAlisha9-9-1436.mp3",
+    "id": "mz_11"
+  },
+  {
+    "name": "أذان بمقام الكرد بصوتي",
+    "url": "https://archive.org/download/mostafa49rezq_gmail/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A8%D9%85%D9%82%D8%A7%D9%85%20%D8%A7%D9%84%D9%83%D8%B1%D8%AF%20%D8%A8%D8%B5%D9%88%D8%AA%D9%8A.mp3",
+    "id": "mz_12"
+  },
+  {
+    "name": "أذان المغرب يرفعه ناجي القزاز من المسجد الأقصى المبارك الإثنين 24 ربيع الأول 1445هجري 9 10 2023م",
+    "url": "https://archive.org/download/24-1445-9-10-2023/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%20%D9%8A%D8%B1%D9%81%D8%B9%D9%87%20%D9%86%D8%A7%D8%AC%D9%8A%20%D8%A7%D9%84%D9%82%D8%B2%D8%A7%D8%B2%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D9%89%20%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83%20%20%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86%2024%20%D8%B1%D8%A8%D9%8A%D8%B9%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%201445%D9%87%D8%AC%D8%B1%D9%8A%209%2010%202023%D9%85.mp3",
+    "id": "mz_13"
+  },
+  {
+    "name": "أذان الإمساك",
+    "url": "https://archive.org/download/20230930_20230930_0716/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%A5%D9%85%D8%B3%D8%A7%D9%83.mp3",
+    "id": "mz_14"
+  },
+  {
+    "name": "أذان جامع المحمدي دمشق سوريا عبد الباسط عبد الصمد",
+    "url": "https://archive.org/download/20230930_20230930_0716/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%AC%D8%A7%D9%85%D8%B9%20%D8%A7%D9%84%D9%85%D8%AD%D9%85%D8%AF%D9%8A%20%D8%AF%D9%85%D8%B4%D9%82%20%D8%B3%D9%88%D8%B1%D9%8A%D8%A7%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B3%D8%B7%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B5%D9%85%D8%AF%20.mp3",
+    "id": "mz_15"
+  },
+  {
+    "name": "أذان الحرم",
+    "url": "https://archive.org/download/20230930_20230930_0716/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%AD%D8%B1%D9%85.mp3",
+    "id": "mz_16"
+  },
+  {
+    "name": "athan2",
+    "url": "https://archive.org/download/athan2_202301/athan2.mp3",
+    "id": "mz_17"
+  },
+  {
+    "name": "أذان أنس السيد",
+    "url": "https://archive.org/download/20230930_20230930_0716/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A3%D9%86%D8%B3%20%D8%A7%D9%84%D8%B3%D9%8A%D8%AF.mp3",
+    "id": "mz_18"
   }
 ]
