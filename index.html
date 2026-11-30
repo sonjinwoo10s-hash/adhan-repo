@@ -484,6 +484,117 @@
   <link rel="icon" href="app-icon.jpg">
   <link rel="apple-touch-icon" href="app-icon.jpg">
   <meta property="og:image" content="app-icon.jpg">
+<!-- DARB_PRO_HEAD_START -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
+<style id="darb-pro-styles">
+  /* 1. خلفية زخرفية إسلامية خفيفة وإضاءة ذهبية */
+  body {
+    position: relative;
+    background-image:
+      radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.14), transparent 55%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23d4af37' stroke-opacity='0.06' stroke-width='1'%3E%3Cpath d='M40 0L80 40L40 80L0 40Z'/%3E%3Ccircle cx='40' cy='40' r='16'/%3E%3C/g%3E%3C/svg%3E");
+  }
+  /* خط زخرفي ذهبي للعنوان الرئيسي */
+  h1, .brand-name {
+    font-family: 'Aref Ruqaa', serif !important;
+    background: linear-gradient(135deg, #f9e596 0%, #d4af37 50%, #b8860b 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 2px 10px rgba(212, 175, 55, 0.25));
+  }
+  /* 2. أيقونات المميزات SVG ذهبية داخل دوائر زجاجية */
+  .b-icon {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 16px;
+    background: rgba(212, 175, 55, 0.1) !important;
+    border: 1px solid rgba(212, 175, 55, 0.28);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    color: #e6c35c;
+    margin-bottom: 12px;
+  }
+  .b-icon svg { width: 26px; height: 26px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  /* 3. برواز موبايل احترافي للسكرين شوتس */
+  .rm-shot-card {
+    position: relative;
+    padding: 10px 8px 12px !important;
+    background: linear-gradient(145deg, #1b2420, #0d1310) !important;
+    border: 2px solid rgba(212, 175, 55, 0.3) !important;
+    border-radius: 26px !important;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), inset 0 0 0 2px #050807 !important;
+    transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease !important;
+  }
+  .rm-shot-card::before {
+    content: "";
+    display: block;
+    width: 44px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.16);
+    border-radius: 99px;
+    margin: 0 auto 8px;
+  }
+  .rm-shot-card img {
+    border-radius: 18px !important;
+    display: block;
+  }
+  .rm-shot-card:hover {
+    transform: translateY(-8px) scale(1.02) !important;
+    border-color: rgba(212, 175, 55, 0.75) !important;
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.55), 0 0 24px rgba(212, 175, 55, 0.18) !important;
+  }
+  /* 4. شريط الثقة والخصوصية + البادج الحية + التاريخ الهجري */
+  .darb-meta-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin: 18px auto 6px;
+    max-width: 680px;
+  }
+  .darb-live-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+  .darb-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    background: rgba(16, 46, 35, 0.75);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    color: #f3e2a9;
+    backdrop-filter: blur(8px);
+  }
+  .darb-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: #22c55e;
+    box-shadow: 0 0 8px #22c55e;
+  }
+  .darb-trust-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 18px;
+    font-size: 0.84rem;
+    color: rgba(240, 245, 242, 0.85);
+  }
+  .darb-trust-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .darb-trust-item svg { width: 15px; height: 15px; stroke: #d4af37; fill: none; stroke-width: 2; }
+</style>
+<!-- DARB_PRO_HEAD_END -->
 </head>
 <body>
   <div class="aurora">
@@ -1047,5 +1158,63 @@ document.querySelectorAll('.dl-trigger').forEach(btn => {
 </script>
 <!-- End Smart Download Modals -->
 
+<!-- DARB_PRO_BODY_START -->
+<script id="darb-pro-script">
+document.addEventListener("DOMContentLoaded", function () {
+  // 1. استبدال إيموجي المميزات بأيقونات SVG ذهبية احترافية
+  const svgs = [
+    '<svg viewBox="0 0 24 24"><path d="M12 2c-1.5 2-4 3.5-4 6v12h8V8c0-2.5-2.5-4-4-6z"/><path d="M4 20h16"/><path d="M8 14h8"/></svg>',
+    '<svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
+    '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>',
+    '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>',
+    '<svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>'
+  ];
+  document.querySelectorAll(".b-icon").forEach((el, idx) => {
+    el.innerHTML = svgs[idx % svgs.length];
+  });
+
+  // 2. إضافة شريط الثقة + بادج الإصدار التلقائي + التاريخ الهجري تحت زرار التحميل الرئيسي
+  const dlBtn = document.querySelector(".btn-primary.dl-trigger") || document.querySelector(".btn-primary");
+  if (dlBtn && dlBtn.parentElement) {
+    let hijri = "";
+    try {
+      hijri = new Intl.DateTimeFormat("ar-EG-u-ca-islamic", { day: "numeric", month: "long", year: "numeric" }).format(new Date());
+    } catch (e) {}
+
+    const wrap = document.createElement("div");
+    wrap.className = "darb-meta-wrap";
+    wrap.innerHTML = `
+      <div class="darb-live-row">
+        <span class="darb-pill" id="darb-ver-pill"><span class="darb-dot"></span> جاري فحص أحدث إصدار...</span>
+        ${hijri ? `<span class="darb-pill">🌙 ${hijri}</span>` : ""}
+      </div>
+      <div class="darb-trust-bar">
+        <span class="darb-trust-item"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> بدون إعلانات 100%</span>
+        <span class="darb-trust-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> يعمل بدون إنترنت</span>
+        <span class="darb-trust-item"><svg viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg> تحديثات تلقائية</span>
+        <span class="darb-trust-item"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg> أندرويد وويندوز</span>
+      </div>
+    `;
+    dlBtn.parentElement.insertAdjacentElement("afterend", wrap);
+
+    // 3. سحب رقم الإصدار وحجم الـ APK تلقائياً من GitHub
+    fetch("https://api.github.com/repos/sonjinwoo10s-hash/-/releases/latest")
+      .then(r => r.ok ? r.json() : Promise.reject())
+      .then(data => {
+        const pill = document.getElementById("darb-ver-pill");
+        if (!pill) return;
+        const ver = data.tag_name || "الأحدث";
+        const apk = (data.assets || []).find(a => a.name && a.name.endsWith(".apk"));
+        const sizeMb = apk && apk.size ? ` • ${(apk.size / (1024 * 1024)).toFixed(1)} MB` : "";
+        pill.innerHTML = `<span class="darb-dot"></span> الإصدار ${ver}${sizeMb}`;
+      })
+      .catch(() => {
+        const pill = document.getElementById("darb-ver-pill");
+        if (pill) pill.innerHTML = `<span class="darb-dot"></span> أحدث إصدار جاهز للتحميل`;
+      });
+  }
+});
+</script>
+<!-- DARB_PRO_BODY_END -->
 </body>
 </html>
