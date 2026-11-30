@@ -595,6 +595,63 @@
   .darb-trust-item svg { width: 15px; height: 15px; stroke: #d4af37; fill: none; stroke-width: 2; }
 </style>
 <!-- DARB_PRO_HEAD_END -->
+<!-- DARB_RAMADAN_HEAD_START -->
+<style id="darb-ramadan-styles">
+  .darb-ramadan-card {
+    margin: 20px auto 10px;
+    max-width: 520px;
+    padding: 18px 20px;
+    border-radius: 22px;
+    background: linear-gradient(145deg, rgba(14, 48, 36, 0.85), rgba(8, 26, 20, 0.92));
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35), inset 0 0 24px rgba(212, 175, 55, 0.06);
+    backdrop-filter: blur(10px);
+    text-align: center;
+  }
+  .darb-ramadan-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f3d986;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .darb-ramadan-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    direction: rtl;
+  }
+  .darb-ramadan-box {
+    background: rgba(212, 175, 55, 0.08);
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    border-radius: 14px;
+    padding: 10px 6px;
+  }
+  .darb-ramadan-num {
+    font-size: 1.55rem;
+    font-weight: 800;
+    line-height: 1.1;
+    background: linear-gradient(180deg, #fff1b8, #d4af37);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-variant-numeric: tabular-nums;
+  }
+  .darb-ramadan-lbl {
+    font-size: 0.78rem;
+    color: rgba(240, 245, 242, 0.8);
+    margin-top: 4px;
+  }
+  .darb-ramadan-msg {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #f9e596;
+    padding: 8px 0;
+  }
+</style>
+<!-- DARB_RAMADAN_HEAD_END -->
 </head>
 <body>
   <div class="aurora">
@@ -1216,5 +1273,54 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 <!-- DARB_PRO_BODY_END -->
+<!-- DARB_RAMADAN_BODY_START -->
+<script id="darb-ramadan-script">
+document.addEventListener("DOMContentLoaded", function () {
+  const anchor = document.querySelector(".darb-meta-wrap") || document.querySelector(".btn-primary.dl-trigger")?.parentElement || document.querySelector(".btn-primary")?.parentElement;
+  if (!anchor) return;
+
+  const card = document.createElement("div");
+  card.className = "darb-ramadan-card";
+  card.innerHTML = `
+    <div class="darb-ramadan-title">🌙 المتبقي على شهر رمضان المبارك 1448 هـ</div>
+    <div class="darb-ramadan-grid" id="darb-ramadan-grid">
+      <div class="darb-ramadan-box"><div class="darb-ramadan-num" id="rm-d">--</div><div class="darb-ramadan-lbl">يوم</div></div>
+      <div class="darb-ramadan-box"><div class="darb-ramadan-num" id="rm-h">--</div><div class="darb-ramadan-lbl">ساعة</div></div>
+      <div class="darb-ramadan-box"><div class="darb-ramadan-num" id="rm-m">--</div><div class="darb-ramadan-lbl">دقيقة</div></div>
+      <div class="darb-ramadan-box"><div class="darb-ramadan-num" id="rm-s">--</div><div class="darb-ramadan-lbl">ثانية</div></div>
+    </div>
+  `;
+  anchor.insertAdjacentElement("afterend", card);
+
+  // بداية رمضان 1448 هـ فلكياً: 8 فبراير 2027
+  const target = new Date(2027, 1, 8, 0, 0, 0).getTime();
+  const ramadanEnd = new Date(2027, 2, 10, 0, 0, 0).getTime();
+
+  function tick() {
+    const now = Date.now();
+    const diff = target - now;
+    if (diff <= 0) {
+      const grid = document.getElementById("darb-ramadan-grid");
+      if (grid) {
+        grid.outerHTML = now < ramadanEnd
+          ? '<div class="darb-ramadan-msg">🌙 رمضان كريم! تقبّل الله صيامكم وقيامكم</div>'
+          : '<div class="darb-ramadan-msg">✨ كل عام وأنتم بخير</div>';
+      }
+      return;
+    }
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor((diff % 86400000) / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const sec = Math.floor((diff % 60000) / 1000);
+    document.getElementById("rm-d").textContent = String(d).padStart(2, "0");
+    document.getElementById("rm-h").textContent = String(h).padStart(2, "0");
+    document.getElementById("rm-m").textContent = String(m).padStart(2, "0");
+    document.getElementById("rm-s").textContent = String(sec).padStart(2, "0");
+  }
+  tick();
+  setInterval(tick, 1000);
+});
+</script>
+<!-- DARB_RAMADAN_BODY_END -->
 </body>
 </html>
