@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "ara-bukhari",
+    "title": "صحيح البخاري",
+    "author": "الإمام محمد بن إسماعيل البخاري",
+    "sizeLabel": "9.0 MB",
+    "url": "https://raw.githubusercontent.com/sonjinwoo10s-hash/adhan-repo/main/hadith/ara-bukhari.min.json"
+  },
+  {
+    "slug": "ara-muslim",
+    "title": "صحيح مسلم",
+    "author": "الإمام مسلم بن الحجاج النيسابوري",
+    "sizeLabel": "7.9 MB",
+    "url": "https://raw.githubusercontent.com/sonjinwoo10s-hash/adhan-repo/main/hadith/ara-muslim.min.json"
+  },
+  {
+    "slug": "ara-nasai",
+    "title": "سنن النسائي",
+    "author": "الإمام أحمد بن شعيب النسائي",
+    "sizeLabel": "6.1 MB",
+    "url": "https://raw.githubusercontent.com/sonjinwoo10s-hash/adhan-repo/main/hadith/ara-nasai.min.json"
+  },
+  {
+    "slug": "ara-ibnmajah",
+    "title": "سنن ابن ماجه",
+    "author": "الإمام محمد بن يزيد ابن ماجه",
+    "sizeLabel": "4.7 MB",
+    "url": "https://raw.githubusercontent.com/sonjinwoo10s-hash/adhan-repo/main/hadith/ara-ibnmajah.min.json"
+  },
+  {
+    "slug": "ara-abudawud",
+    "title": "سنن أبي داود",
+    "author": "الإمام سليمان بن الأشعث السجستاني",
+    "sizeLabel": "6.3 MB",
+    "url": "https://raw.githubusercontent.com/sonjinwoo10s-hash/adhan-repo/main/hadith/ara-abudawud.min.json"
+  },
+  {
+    "slug": "ara-tirmidhi",
+    "title": "جامع الترمذي",
+    "author": "الإمام محمد بن عيسى الترمذي",
+    "sizeLabel": "6.3 MB",
+    "url": "https://raw.githubusercontent.com/sonjinwoo10s-hash/adhan-repo/main/hadith/ara-tirmidhi.min.json"
+  }
+]
