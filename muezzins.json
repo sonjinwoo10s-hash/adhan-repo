@@ -1,45 +1,10 @@
 [
   {
-    "id": "a12",
-    "name": "محمد صلاح الدين كبارة",
+    "id": "a24",
+    "name": "محمود مصطفى النجار",
     "region": "أخرى",
     "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/6a992c01763d.mp3"
-  },
-  {
-    "id": "a14",
-    "name": "عبد المنعم عبد المبدئ",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/c3460e1ab635.mp3"
-  },
-  {
-    "id": "a15",
-    "name": "عبدالله المكنوي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/af79859edca6.mp3"
-  },
-  {
-    "id": "a16",
-    "name": "اخدام بن المداني",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/3d8ef25160a8.mp3"
-  },
-  {
-    "id": "a17",
-    "name": "ناصر العبيد",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/c81e4e141865.mp3"
-  },
-  {
-    "id": "a20",
-    "name": "طارق فتحى أحمد",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/290f81d9a73b.mp3"
+    "url": "https://media.assabile.com/assabile/adhan_3435370/8e9025f379f2.mp3"
   },
   {
     "id": "a21",
@@ -49,11 +14,25 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/bb9f1f375a27.mp3"
   },
   {
+    "id": "a16",
+    "name": "اخدام بن المداني",
+    "region": "أخرى",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/3d8ef25160a8.mp3"
+  },
+  {
     "id": "a22",
     "name": "حسن صلاح بعلول",
     "region": "الخليج",
     "isFajr": false,
     "url": "https://media.assabile.com/assabile/adhan_3435370/a031983fa2b6.mp3"
+  },
+  {
+    "id": "a14",
+    "name": "عبد المنعم عبد المبدئ",
+    "region": "أخرى",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/c3460e1ab635.mp3"
   },
   {
     "id": "a23",
@@ -63,11 +42,32 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/f30b7631d625.mp3"
   },
   {
-    "id": "a24",
-    "name": "محمود مصطفى النجار",
+    "id": "a17",
+    "name": "ناصر العبيد",
     "region": "أخرى",
     "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/8e9025f379f2.mp3"
+    "url": "https://media.assabile.com/assabile/adhan_3435370/c81e4e141865.mp3"
+  },
+  {
+    "id": "a12",
+    "name": "محمد صلاح الدين كبارة",
+    "region": "أخرى",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/6a992c01763d.mp3"
+  },
+  {
+    "id": "a15",
+    "name": "عبدالله المكنوي",
+    "region": "أخرى",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/af79859edca6.mp3"
+  },
+  {
+    "id": "a20",
+    "name": "طارق فتحى أحمد",
+    "region": "أخرى",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/290f81d9a73b.mp3"
   },
   {
     "id": "a25",
@@ -77,18 +77,18 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/8ea93508d061.mp3"
   },
   {
-    "id": "a26",
-    "name": "بلبشير عبد القادر",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/edc62005fb50.mp3"
-  },
-  {
     "id": "a27",
     "name": "محمد إبراهيم إسماعيل عبد الله",
     "region": "أخرى",
     "isFajr": false,
     "url": "https://media.assabile.com/assabile/adhan_3435370/6df79edd050f.mp3"
+  },
+  {
+    "id": "a26",
+    "name": "بلبشير عبد القادر",
+    "region": "أخرى",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/edc62005fb50.mp3"
   },
   {
     "id": "a28",
@@ -105,32 +105,11 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/2cb233a7a776.mp3"
   },
   {
-    "id": "a32",
-    "name": "فارس عبدالغني",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/82e70e435a79.mp3"
-  },
-  {
-    "id": "a33",
-    "name": "حسن محمود بري",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/ddc60a4c3bc6.mp3"
-  },
-  {
     "id": "a34",
     "name": "عز الدين عمارنة",
     "region": "أخرى",
     "isFajr": false,
     "url": "https://media.assabile.com/assabile/adhan_3435370/651e00a18442.mp3"
-  },
-  {
-    "id": "a35",
-    "name": "أحمد العاني",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/766e61f1a137.mp3"
   },
   {
     "id": "a39",
@@ -140,11 +119,25 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/591080dd2e06.mp3"
   },
   {
-    "id": "a40",
-    "name": "زايد آل عطية",
+    "id": "a33",
+    "name": "حسن محمود بري",
     "region": "أخرى",
     "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/097fd8491db6.mp3"
+    "url": "https://media.assabile.com/assabile/adhan_3435370/ddc60a4c3bc6.mp3"
+  },
+  {
+    "id": "a32",
+    "name": "فارس عبدالغني",
+    "region": "أخرى",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/82e70e435a79.mp3"
+  },
+  {
+    "id": "a35",
+    "name": "أحمد العاني",
+    "region": "أخرى",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/766e61f1a137.mp3"
   },
   {
     "id": "a41",
@@ -159,6 +152,13 @@
     "region": "أخرى",
     "isFajr": false,
     "url": "https://media.assabile.com/assabile/adhan_3435370/12cd996ece7f.mp3"
+  },
+  {
+    "id": "a40",
+    "name": "زايد آل عطية",
+    "region": "أخرى",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/097fd8491db6.mp3"
   },
   {
     "id": "a43",
@@ -217,18 +217,18 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/cb51ad2c0c7e.mp3"
   },
   {
-    "id": "a52",
-    "name": "وديع حمادي اليمني",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/091fa01b11f4.mp3"
-  },
-  {
     "id": "a53",
     "name": "طالب القنوبي",
     "region": "أخرى",
     "isFajr": false,
     "url": "https://media.assabile.com/assabile/adhan_3435370/731011a5ee48.mp3"
+  },
+  {
+    "id": "a52",
+    "name": "وديع حمادي اليمني",
+    "region": "الخليج",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/091fa01b11f4.mp3"
   },
   {
     "id": "a55",
@@ -259,13 +259,6 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/3a06c2aa464d.mp3"
   },
   {
-    "id": "a59",
-    "name": "السيد مسلم",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/9d5456d06e1e.mp3"
-  },
-  {
     "id": "a60",
     "name": "حسام الدين عبادي",
     "region": "أخرى",
@@ -273,11 +266,11 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/c5c9053ff919.mp3"
   },
   {
-    "id": "a61",
-    "name": "محمد أشرف عوض",
+    "id": "a59",
+    "name": "السيد مسلم",
     "region": "أخرى",
     "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/0c7103f3a045.mp3"
+    "url": "https://media.assabile.com/assabile/adhan_3435370/9d5456d06e1e.mp3"
   },
   {
     "id": "a62",
@@ -294,11 +287,25 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/229d65e40fdf.mp3"
   },
   {
+    "id": "a61",
+    "name": "محمد أشرف عوض",
+    "region": "أخرى",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/0c7103f3a045.mp3"
+  },
+  {
     "id": "a65",
     "name": "فواز فرحان الدوماني",
     "region": "أخرى",
     "isFajr": false,
     "url": "https://media.assabile.com/assabile/adhan_3435370/7864560c8f5e.mp3"
+  },
+  {
+    "id": "a68",
+    "name": "أنور دومان",
+    "region": "أخرى",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/4da17588fe1b.mp3"
   },
   {
     "id": "a66",
@@ -315,13 +322,6 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/68b0e4999e85.mp3"
   },
   {
-    "id": "a68",
-    "name": "أنور دومان",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/4da17588fe1b.mp3"
-  },
-  {
     "id": "a69",
     "name": "عبدالرحمن الأركي",
     "region": "أخرى",
@@ -334,6 +334,13 @@
     "region": "أخرى",
     "isFajr": false,
     "url": "https://media.assabile.com/assabile/adhan_3435370/3018380066dd.mp3"
+  },
+  {
+    "id": "a76",
+    "name": "تامر إسلام",
+    "region": "أخرى",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/060a426e8644.mp3"
   },
   {
     "id": "a73",
@@ -350,13 +357,6 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/dcc77fd7b6a1.mp3"
   },
   {
-    "id": "a76",
-    "name": "تامر إسلام",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/060a426e8644.mp3"
-  },
-  {
     "id": "a77",
     "name": "ياسر عبد الله الحوري",
     "region": "الخليج",
@@ -371,18 +371,18 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/a07ffd1ae7fe.mp3"
   },
   {
-    "id": "a80",
-    "name": "أحمد فخرو",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/ac58ff63de71.mp3"
-  },
-  {
     "id": "a81",
     "name": "أحمد الطرابلسي",
     "region": "أخرى",
     "isFajr": false,
     "url": "https://media.assabile.com/assabile/adhan_3435370/69dbed4439df.mp3"
+  },
+  {
+    "id": "a80",
+    "name": "أحمد فخرو",
+    "region": "الخليج",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/ac58ff63de71.mp3"
   },
   {
     "id": "a87",
@@ -413,11 +413,11 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/7b64c1f6986a.mp3"
   },
   {
-    "id": "a92",
-    "name": "إبراهيم الجميلى",
-    "region": "أخرى",
+    "id": "a94",
+    "name": "ياسر الدوسري",
+    "region": "الخليج",
     "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/a3194e614319.mp3"
+    "url": "https://media.assabile.com/assabile/adhan_3435370/f5370aa1a7e2.mp3"
   },
   {
     "id": "a93",
@@ -427,11 +427,11 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/affead740cb6.mp3"
   },
   {
-    "id": "a94",
-    "name": "ياسر الدوسري",
-    "region": "الخليج",
+    "id": "a92",
+    "name": "إبراهيم الجميلى",
+    "region": "أخرى",
     "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/f5370aa1a7e2.mp3"
+    "url": "https://media.assabile.com/assabile/adhan_3435370/a3194e614319.mp3"
   },
   {
     "id": "a96",
@@ -448,11 +448,11 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/1d989d7b7507.mp3"
   },
   {
-    "id": "a101",
-    "name": "مختار عبد الحميد حافظ",
-    "region": "أخرى",
+    "id": "a103",
+    "name": "عمر القزابري",
+    "region": "المغرب العربي",
     "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/61f9b6863789.mp3"
+    "url": "https://media.assabile.com/assabile/adhan_3435370/f77bff859f61.mp3"
   },
   {
     "id": "a102",
@@ -462,11 +462,11 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/23bbed4ace14.mp3"
   },
   {
-    "id": "a103",
-    "name": "عمر القزابري",
-    "region": "المغرب العربي",
+    "id": "a101",
+    "name": "مختار عبد الحميد حافظ",
+    "region": "أخرى",
     "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/f77bff859f61.mp3"
+    "url": "https://media.assabile.com/assabile/adhan_3435370/61f9b6863789.mp3"
   },
   {
     "id": "a104",
@@ -476,18 +476,18 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/0e5fd7cf0c28.mp3"
   },
   {
-    "id": "a105",
-    "name": "إبراهيم جبر",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/f477362a775e.mp3"
-  },
-  {
     "id": "a107",
     "name": "مصطفى وليد",
     "region": "أخرى",
     "isFajr": false,
     "url": "https://media.assabile.com/assabile/adhan_3435370/11ecc060171f.mp3"
+  },
+  {
+    "id": "a105",
+    "name": "إبراهيم جبر",
+    "region": "أخرى",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/f477362a775e.mp3"
   },
   {
     "id": "a108",
@@ -511,13 +511,6 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/d9f8f948565c.mp3"
   },
   {
-    "id": "a113",
-    "name": "أحمد علي",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/a0d6a4e20bc9.mp3"
-  },
-  {
     "id": "a115",
     "name": "ربيع عبد الرحيم عيسى",
     "region": "أخرى",
@@ -525,11 +518,11 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/64775bf3b434.mp3"
   },
   {
-    "id": "a116",
-    "name": "أحمد علي مرتضى",
+    "id": "a113",
+    "name": "أحمد علي",
     "region": "أخرى",
     "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/356f39051866.mp3"
+    "url": "https://media.assabile.com/assabile/adhan_3435370/a0d6a4e20bc9.mp3"
   },
   {
     "id": "a117",
@@ -537,6 +530,13 @@
     "region": "الخليج",
     "isFajr": false,
     "url": "https://media.assabile.com/assabile/adhan_3435370/6f509ec934a4.mp3"
+  },
+  {
+    "id": "a116",
+    "name": "أحمد علي مرتضى",
+    "region": "أخرى",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/356f39051866.mp3"
   },
   {
     "id": "a130",
@@ -574,18 +574,18 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/414827669391.mp3"
   },
   {
-    "id": "a146",
-    "name": "أحمد نعينع",
-    "region": "مصر",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/97ff79250506.mp3"
-  },
-  {
     "id": "a148",
     "name": "محمود علي البنا",
     "region": "مصر",
     "isFajr": false,
     "url": "https://media.assabile.com/assabile/adhan_3435370/48f9d6984758.mp3"
+  },
+  {
+    "id": "a146",
+    "name": "أحمد نعينع",
+    "region": "مصر",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/97ff79250506.mp3"
   },
   {
     "id": "a149",
@@ -644,11 +644,11 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/4fa42504da3b.mp3"
   },
   {
-    "id": "a161",
-    "name": "عبد الكريم جباري",
-    "region": "أخرى",
+    "id": "a164",
+    "name": "صهيب هاني خطبا",
+    "region": "الشام",
     "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/e659e9128faf.mp3"
+    "url": "https://media.assabile.com/assabile/adhan_3435370/7879228bc194.mp3"
   },
   {
     "id": "a162",
@@ -658,11 +658,11 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/d319fff24477.mp3"
   },
   {
-    "id": "a164",
-    "name": "صهيب هاني خطبا",
-    "region": "الشام",
+    "id": "a161",
+    "name": "عبد الكريم جباري",
+    "region": "أخرى",
     "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/7879228bc194.mp3"
+    "url": "https://media.assabile.com/assabile/adhan_3435370/e659e9128faf.mp3"
   },
   {
     "id": "a165",
@@ -693,18 +693,18 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/ac16894fd536.mp3"
   },
   {
-    "id": "a170",
-    "name": "علي حسن عبد الخالق",
-    "region": "الخليج",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/27662a08c410.mp3"
-  },
-  {
     "id": "a171",
     "name": "معاذ القاسمي",
     "region": "الخليج",
     "isFajr": false,
     "url": "https://media.assabile.com/assabile/adhan_3435370/492b38278518.mp3"
+  },
+  {
+    "id": "a170",
+    "name": "علي حسن عبد الخالق",
+    "region": "الخليج",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/27662a08c410.mp3"
   },
   {
     "id": "a172",
@@ -742,13 +742,6 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/cb6f68b97ea0.mp3"
   },
   {
-    "id": "a236",
-    "name": "باكستان",
-    "region": "أخرى",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/fec1f7e9250e.mp3"
-  },
-  {
     "id": "a237",
     "name": "تونس",
     "region": "المغرب العربي",
@@ -756,11 +749,11 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/09215c77c5f0.mp3"
   },
   {
-    "id": "a238",
-    "name": "الهند",
+    "id": "a236",
+    "name": "باكستان",
     "region": "أخرى",
     "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/a0bb07fedee7.mp3"
+    "url": "https://media.assabile.com/assabile/adhan_3435370/fec1f7e9250e.mp3"
   },
   {
     "id": "a239",
@@ -777,11 +770,11 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/1a8c8b301ac8.mp3"
   },
   {
-    "id": "a241",
-    "name": "سوريا",
-    "region": "الشام",
+    "id": "a238",
+    "name": "الهند",
+    "region": "أخرى",
     "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/a5a348cb518f.mp3"
+    "url": "https://media.assabile.com/assabile/adhan_3435370/a0bb07fedee7.mp3"
   },
   {
     "id": "a242",
@@ -789,6 +782,13 @@
     "region": "أخرى",
     "isFajr": false,
     "url": "https://media.assabile.com/assabile/adhan_3435370/9118dfdd28be.mp3"
+  },
+  {
+    "id": "a241",
+    "name": "سوريا",
+    "region": "الشام",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/a5a348cb518f.mp3"
   },
   {
     "id": "a245",
@@ -805,11 +805,11 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/c1dea6614fdb.mp3"
   },
   {
-    "id": "a247",
-    "name": "تركيا",
+    "id": "a253",
+    "name": "أندونيسيا",
     "region": "أخرى",
     "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/3073e5ff27a5.mp3"
+    "url": "https://media.assabile.com/assabile/adhan_3435370/426b72f6444f.mp3"
   },
   {
     "id": "a249",
@@ -826,11 +826,18 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/a4af4ff71c86.mp3"
   },
   {
-    "id": "a253",
-    "name": "أندونيسيا",
+    "id": "a247",
+    "name": "تركيا",
     "region": "أخرى",
     "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/426b72f6444f.mp3"
+    "url": "https://media.assabile.com/assabile/adhan_3435370/3073e5ff27a5.mp3"
+  },
+  {
+    "id": "a258",
+    "name": "الجزائر",
+    "region": "المغرب العربي",
+    "isFajr": false,
+    "url": "https://media.assabile.com/assabile/adhan_3435370/5e35645d76b2.mp3"
   },
   {
     "id": "a254",
@@ -847,13 +854,6 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/7d55981e66d4.mp3"
   },
   {
-    "id": "a258",
-    "name": "الجزائر",
-    "region": "المغرب العربي",
-    "isFajr": false,
-    "url": "https://media.assabile.com/assabile/adhan_3435370/5e35645d76b2.mp3"
-  },
-  {
     "id": "a259",
     "name": "أم القيوين، الإمارات",
     "region": "الخليج",
@@ -868,11 +868,11 @@
     "url": "https://media.assabile.com/assabile/adhan_3435370/b97727c9dffc.mp3"
   },
   {
-    "id": "fajr_1",
-    "name": "أذان الفجر - عام",
+    "id": "fajr_4",
+    "name": "أذان الفجر - المسجد الحرام (الشيخ يونس خوج)",
     "region": "أذان الفجر",
     "isFajr": true,
-    "url": "https://archive.org/download/adhan-fajr-afasy/Adhan-Fajr-Afasy.mp3"
+    "url": "https://archive.org/download/MakkahAdhanAl-fajr5-9-13SheikhYunusKhoja/MakkahAdhanAl-fajr5-9-13SheikhYunusKhoja.mp3"
   },
   {
     "id": "fajr_2",
@@ -882,11 +882,11 @@
     "url": "https://archive.org/download/adhan_by_sheikh_muhammad_bin_majid_hakim_fajr/adhan_by_sheikh_muhammad_bin_majid_hakim_fajr.mp3"
   },
   {
-    "id": "fajr_4",
-    "name": "أذان الفجر - المسجد الحرام (الشيخ يونس خوج)",
+    "id": "fajr_12",
+    "name": "أذان الفجر - مشاري راشد العفاسي",
     "region": "أذان الفجر",
     "isFajr": true,
-    "url": "https://archive.org/download/MakkahAdhanAl-fajr5-9-13SheikhYunusKhoja/MakkahAdhanAl-fajr5-9-13SheikhYunusKhoja.mp3"
+    "url": "https://archive.org/download/adhan-call-to-prayer-mishary-rashid-alafasy-fajr-maqam-hijaz-hd-320-kbps-1/Adhan%20%28Call%20to%20prayer%29%20_%20Mishary%20Rashid%20Alafasy%20_%20Fajr%20_%20Maqam%20Hijaz%20%E1%B4%B4%E1%B4%B0%20%28320%20kbps%29%20%281%29.mp3"
   },
   {
     "id": "fajr_11",
@@ -896,10 +896,1305 @@
     "url": "https://archive.org/download/MakkahFajrAdhan6913SheikhAliMullah/Makkah%20Fajr%20Adhan%206-9-13%20Sheikh%20Ali%20Mullah.mp3"
   },
   {
-    "id": "fajr_12",
-    "name": "أذان الفجر - مشاري راشد العفاسي",
+    "id": "fajr_1",
+    "name": "أذان الفجر - عام",
     "region": "أذان الفجر",
     "isFajr": true,
-    "url": "https://archive.org/download/adhan-call-to-prayer-mishary-rashid-alafasy-fajr-maqam-hijaz-hd-320-kbps-1/Adhan%20%28Call%20to%20prayer%29%20_%20Mishary%20Rashid%20Alafasy%20_%20Fajr%20_%20Maqam%20Hijaz%20%E1%B4%B4%E1%B4%B0%20%28320%20kbps%29%20%281%29.mp3"
+    "url": "https://archive.org/download/adhan-fajr-afasy/Adhan-Fajr-Afasy.mp3"
+  },
+  {
+    "id": "001AlFaatiha_201403_001_al_faatiha_mp3",
+    "muezzin": "Alzuridin",
+    "title": "001 Al Faatiha",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/001AlFaatiha_201403/001-Al-faatiha.mp3"
+  },
+  {
+    "id": "001AlFaatiha_20140318_001_al_faatiha_mp3",
+    "muezzin": "Alzuridin",
+    "title": "001 Al Faatiha",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/001AlFaatiha_20140318/001-Al-faatiha.mp3"
+  },
+  {
+    "id": "001AlFaatiha_20140310_001_al_faatiha_mp3",
+    "muezzin": "Alzuridin",
+    "title": "001 Al Faatiha",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/001AlFaatiha_20140310/001-Al-faatiha.mp3"
+  },
+  {
+    "id": "001AlFaatiha_201602_001_al_faatiha_mp3",
+    "muezzin": "Alzuridin",
+    "title": "001 Al Faatiha",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/001AlFaatiha_201602/001-Al-faatiha.mp3"
+  },
+  {
+    "id": "002AlBaqarah_201403_001_al_fatiha_mp3",
+    "muezzin": "Alzuridin",
+    "title": "001 Al Fatiha",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/002AlBaqarah_201403/001-Al-fatiha.mp3"
+  },
+  {
+    "id": "001AlFaatiha_201403_002_al_baqarah_mp3",
+    "muezzin": "Alzuridin",
+    "title": "002 Al Baqarah",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/001AlFaatiha_201403/002-Al-baqarah.mp3"
+  },
+  {
+    "id": "001AlFaatiha_20140318_002_al_baqarah_mp3",
+    "muezzin": "Alzuridin",
+    "title": "002 Al Baqarah",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/001AlFaatiha_20140318/002-Al-baqarah.mp3"
+  },
+  {
+    "id": "002AlBaqarah_201403_002_al_baqarah_mp3",
+    "muezzin": "Alzuridin",
+    "title": "002 Al Baqarah",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/002AlBaqarah_201403/002-Al-baqarah.mp3"
+  },
+  {
+    "id": "001AlFaatiha_20140310_002_al_baqarah_mp3",
+    "muezzin": "Alzuridin",
+    "title": "002 Al Baqarah",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/001AlFaatiha_20140310/002-Al-baqarah.mp3"
+  },
+  {
+    "id": "001AlFaatiha_201602_002_al_baqarah_mp3",
+    "muezzin": "Alzuridin",
+    "title": "002 Al Baqarah",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/001AlFaatiha_201602/002-Al-baqarah.mp3"
+  },
+  {
+    "id": "001AlFaatiha_201403_003_aal_e_imraan_mp3",
+    "muezzin": "Alzuridin",
+    "title": "003 Aal e 'Imraan",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/001AlFaatiha_201403/003-Aal-e-imraan.mp3"
+  },
+  {
+    "id": "001AlFaatiha_20140318_003_aal_e_imraan_mp3",
+    "muezzin": "Alzuridin",
+    "title": "003 Aal e 'Imraan",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/001AlFaatiha_20140318/003-Aal-e-imraan.mp3"
+  },
+  {
+    "id": "002AlBaqarah_201403_003_aal_e_imraan_mp3",
+    "muezzin": "Alzuridin",
+    "title": "003 Aal e 'Imraan",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/002AlBaqarah_201403/003-Aal-e-imraan.mp3"
+  },
+  {
+    "id": "001AlFaatiha_20140310_003_aal_e_imraan_mp3",
+    "muezzin": "Alzuridin",
+    "title": "003 Aal e 'Imraan",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/001AlFaatiha_20140310/003-Aal-e-imraan.mp3"
+  },
+  {
+    "id": "001AlFaatiha_201602_003_aal_e_imraan_mp3",
+    "muezzin": "Alzuridin",
+    "title": "003 Aal e 'Imraan",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/001AlFaatiha_201602/003-Aal-e-imraan.mp3"
+  },
+  {
+    "id": "ImamSirajWahaj_astrongbelieverisbetterthantheweakbeliever_mp",
+    "muezzin": "Alzuridin",
+    "title": "A Strong Believer is Better than the Weak Believer",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/ImamSirajWahaj/AStrongBelieverIsBetterThanTheWeakBeliever.mp3"
+  },
+  {
+    "id": "SheikhFeizMuhammad_actionsspeaklouderthanwords_hussainyeefei",
+    "muezzin": "Alzuridin",
+    "title": "Actions Speak Louder than Words Hussain Yee & Feiz Muhammad",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/SheikhFeizMuhammad/ActionsSpeakLouderThanWords-HussainYeeFeizMuhammad.mp3"
+  },
+  {
+    "id": "ImamSirajWahaj_affairsoftheheart_mp3",
+    "muezzin": "Alzuridin",
+    "title": "Affairs of the Heart",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/ImamSirajWahaj/AffairsOfTheHeart.mp3"
+  },
+  {
+    "id": "ImamSirajWahaj_allaahdoesntlookatyourbodies_mp3",
+    "muezzin": "Alzuridin",
+    "title": "Allaah doesn't look at your bodies",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/ImamSirajWahaj/AllaahDoesntLookAtYourBodies.mp3"
+  },
+  {
+    "id": "SheikhFeizMuhammad_allaahsmercy_mp3",
+    "muezzin": "Alzuridin",
+    "title": "Allaah's Mercy",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/SheikhFeizMuhammad/AllaahsMercy.mp3"
+  },
+  {
+    "id": "SheikhFeizMuhammad_andtheysayitsonlysunnah_mp3",
+    "muezzin": "Alzuridin",
+    "title": "And they say, 'Its Only Sunnah!'",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/SheikhFeizMuhammad/AndTheySayitsOnlySunnah.mp3"
+  },
+  {
+    "id": "AyatulKursiPic01_ayatul_kursi_abdul_baasitabdus_samad_mp3",
+    "muezzin": "Alzuridin",
+    "title": "Ayatul Kursi Abdul Baasit Abdus Samad",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AyatulKursiPic01/Ayatul-kursi-Abdul-baasitAbdus-samad.mp3"
+  },
+  {
+    "id": "AyatulKursiPic01_ayatul_kursi_abdul_kareem_mp3",
+    "muezzin": "Alzuridin",
+    "title": "Ayatul Kursi Abdul Kareem",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AyatulKursiPic01/Ayatul-kursi-Abdul-kareem.mp3"
+  },
+  {
+    "id": "AyatulKursiPic01_ayatul_kursi_abdul_khaaliqali_mp3",
+    "muezzin": "Alzuridin",
+    "title": "Ayatul Kursi Abdul Khaaliq Ali",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AyatulKursiPic01/Ayatul-kursi-Abdul-khaaliqAli.mp3"
+  },
+  {
+    "id": "DawahWorkshopSeriesEP01_da_wah_workshop_series_ep01_mp3",
+    "muezzin": "Alzuridin",
+    "title": "Da'wah Workshop Series EP01",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/DawahWorkshopSeriesEP01/Da%27wah%20Workshop%20Series%20-%20EP01.mp3"
+  },
+  {
+    "id": "DawahWorkshopSeriesEP01_dawahworkshopseries_ep02_mp3",
+    "muezzin": "Alzuridin",
+    "title": "Da'wah Workshop Series EP02",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/DawahWorkshopSeriesEP01/DawahWorkshopSeries-Ep02.mp3"
+  },
+  {
+    "id": "DawahWorkshopSeriesEP01_dawahworkshopseries_ep03_mp3",
+    "muezzin": "Alzuridin",
+    "title": "Da'wah Workshop Series EP03",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/DawahWorkshopSeriesEP01/DawahWorkshopSeries-Ep03.mp3"
+  },
+  {
+    "id": "icr-friday-prayer-1st-adhan-17th-may-2024-9th-dhul-qadah-144",
+    "muezzin": "Asim Javed",
+    "title": "ICR Friday Prayer 1st Adhan (Jumu'ah Azan Al Awwal) May 17th 2024(9th Dhul Qadah, 1445)",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/icr-friday-prayer-1st-adhan-17th-may-2024-9th-dhul-qadah-1445-by-asim-javed/ICR_Friday_Prayer_1st_Adhan_17th_May_2024_9th_Dhul_Qadah_1445_by_Asim_Javed.mp3"
+  },
+  {
+    "id": "Best_Private_Christian_Univers-RobertGagnon_robertgagnon_mp3",
+    "muezzin": "Best Private Christian Universities in Tennessee | Baptist College | Union University",
+    "title": "RobertGagnon",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/Best_Private_Christian_Univers-RobertGagnon/RobertGagnon.mp3"
+  },
+  {
+    "id": "20250323_20250323_0213_mp3",
+    "muezzin": "Elsayed Zaki",
+    "title": "📻💦قطرات الندي🎧 أذان الله شعر محمود حسن إسماعيل 🎧الإذاعي المبدع عزت سعد الدين",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/20250323_20250323_0213/%F0%9F%93%BB%F0%9F%92%A6%D9%82%D8%B7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%86%D8%AF%D9%8A%F0%9F%8E%A7%20%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D9%84%D9%87_%20%D8%B4%D8%B9%D8%B1%20_%D9%85%D8%AD%D9%85%D9%88%D8%AF%20%D8%AD%D8%B3%D9%86%20%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%20%F0%9F%8E%A7%D8%A7%D9%84%D8%A5%D8%B0%D8%A7%D8%B9%D9%8A%20%D8%A7%D9%84%D9%85%D8%A8%D8%AF%D8%B9%20_%D8%B9%D8%B2%D8%AA%20%D8%B3%D8%B9%D8%AF%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86.mp3"
+  },
+  {
+    "id": "Adhan_821_01adhan_mp3",
+    "muezzin": "Hafiz Qari Umer Zaman Shah (13 years old )",
+    "title": "01 Adhan",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/Adhan_821/01Adhan.mp3"
+  },
+  {
+    "id": "Adhan_821_01adhan_vbr_mp3",
+    "muezzin": "Hafiz Qari Umer Zaman Shah (13 years old )",
+    "title": "01 Adhan",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/Adhan_821/01Adhan_vbr.mp3"
+  },
+  {
+    "id": "nuralidah_adhan_mp3",
+    "muezzin": "Hasan b. Ammar Al Shurunbulali",
+    "title": "adhan",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/nuralidah/adhan.mp3"
+  },
+  {
+    "id": "nuralidah_after_bathroom_mp3",
+    "muezzin": "Hasan b. Ammar Al Shurunbulali",
+    "title": "after bathroom",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/nuralidah/after_bathroom.mp3"
+  },
+  {
+    "id": "nuralidah_after_ibrahimyya_mp3",
+    "muezzin": "Hasan b. Ammar Al Shurunbulali",
+    "title": "after ibrahimyya",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/nuralidah/after_ibrahimyya.mp3"
+  },
+  {
+    "id": "AdhanCommentary_623_adhan_commentary_mp3",
+    "muezzin": "John W. Herbst",
+    "title": "adhan commentary",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AdhanCommentary_623/adhan-commentary.mp3"
+  },
+  {
+    "id": "TheAdhanAndIslam_adhan_commentary_mp3",
+    "muezzin": "John W. Herbst",
+    "title": "adhan commentary",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/TheAdhanAndIslam/adhan-commentary.mp3"
+  },
+  {
+    "id": "AdhanCommentary_adhan_commentary_mp3",
+    "muezzin": "John W. Herbst",
+    "title": "adhan commentary",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AdhanCommentary/adhan-commentary.mp3"
+  },
+  {
+    "id": "aporee_66815_77291_beduguladhanmotorky_mp3",
+    "muezzin": "Martin Lauer",
+    "title": "Beduguladhanmotorky",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/aporee_66815_77291/Beduguladhanmotorky.mp3"
+  },
+  {
+    "id": "syria_202008_01_unknown_artist_track_1_mp3",
+    "muezzin": "Odeon",
+    "title": "Track 1",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/syria_202008/01%20-%20Unknown%20Artist%20-%20Track%201.mp3"
+  },
+  {
+    "id": "SLHub.com_l-44280_000_ash_sheikh_mimfaris_bakri_the_signific",
+    "muezzin": "SLHub.com",
+    "title": "The Significance, Virtues, & Manners of Adhan (Call to Prayer)",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/SLHub.com_l-44280/000_ash-sheikh-mimfaris-bakri-_the-significance-virtues-manners-adhan-call-prayer_randenigama-jumuah-masjid-maho-_special_2020jan19_slhub%5Bdot%5Dcom.mp3"
+  },
+  {
+    "id": "aporee_65048_75137_2406170122fesrooftopadhan_mp3",
+    "muezzin": "SetField",
+    "title": "Carpet Factory Rooftop Call to Prayer (Dhuhr) / 240617 0122 Fes Rooftop Adhan",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/aporee_65048_75137/2406170122FesRooftopAdhan.mp3"
+  },
+  {
+    "id": "sraa-radio-sanaa-january-22-2016_radiosana_a_11_860mhz_22jan",
+    "muezzin": "Shortwave Radio Audio Archive",
+    "title": "RadioSana'a 11.860MHz 22January2016 1330UTC",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/sraa-radio-sanaa-january-22-2016/RadioSana%27a-11.860MHz-22January2016-1330UTC.mp3"
+  },
+  {
+    "id": "adhan-smallkhadem_adhan_from_masjid_al_haram_makka_mp3",
+    "muezzin": "Small Khadem",
+    "title": "Adhan",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/adhan-smallkhadem/Adhan%20from%20Masjid%20al-Haram%20Makka.mp3"
+  },
+  {
+    "id": "lp_islamic-liturgy-song-and-dance-at-a-meetin_unknown-artist",
+    "muezzin": "Unknown Artist",
+    "title": "Band 1. Suratu 'r Rha (Qoran Ch. LV, w 1 16)",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/lp_islamic-liturgy-song-and-dance-at-a-meetin_unknown-artist/disc1/01.01.%20Band%201.%20Suratu%20%27r-Rha%20%28Qoran%20Ch.%20LV%2C%20w%201-16%29.mp3"
+  },
+  {
+    "id": "lp_islamic-liturgy-song-and-dance-at-a-meetin_unknown-artist",
+    "muezzin": "Unknown Artist",
+    "title": "Band 2. Ode By Shu 'aib Abu Madyan (d. 1198)",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/lp_islamic-liturgy-song-and-dance-at-a-meetin_unknown-artist/disc1/01.02.%20Band%202.%20Ode%20By%20Shu%20%27aib%20Abu%20Madyan%20%28d.%201198%29.mp3"
+  },
+  {
+    "id": "lp_islamic-liturgy-song-and-dance-at-a-meetin_unknown-artist",
+    "muezzin": "Unknown Artist",
+    "title": "Band 3. Ode By Ghazali (d. 1111)",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/lp_islamic-liturgy-song-and-dance-at-a-meetin_unknown-artist/disc1/01.03.%20Band%203.%20Ode%20By%20Ghazali%20%28d.%201111%29.mp3"
+  },
+  {
+    "id": "2013.07.28FrameworkRadio_framework_2013_07_28_mp3",
+    "muezzin": "framework",
+    "title": "#431: 2013.07.28",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/2013.07.28FrameworkRadio/framework-2013.07.28.mp3"
+  },
+  {
+    "id": "aporee_42137_48032_tuweisavillageadhan_mp3",
+    "muezzin": "john grzinich",
+    "title": "Adhan from nearby mosque / At Tuweisa, Jordan",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/aporee_42137_48032/Tuweisavillageadhan.mp3"
+  },
+  {
+    "id": "aporee_55249_63142_wadirum444amadhan_mp3",
+    "muezzin": "john grzinich",
+    "title": "early morning Adhan call to prayer and animals / طريق وادي رم،، Wadi Rum Village, Jordan",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/aporee_55249_63142/WadiRum444amadhan.mp3"
+  },
+  {
+    "id": "peacefulmankind_Hisnul_Muslim_n1_mp3",
+    "muezzin": "www.peacefulmankind.com",
+    "title": "n1",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/peacefulmankind_Hisnul_Muslim/n1.mp3"
+  },
+  {
+    "id": "peacefulmankind_Hisnul_Muslim_n10_mp3",
+    "muezzin": "www.peacefulmankind.com",
+    "title": "n10",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/peacefulmankind_Hisnul_Muslim/n10.mp3"
+  },
+  {
+    "id": "peacefulmankind_Hisnul_Muslim_n100_mp3",
+    "muezzin": "www.peacefulmankind.com",
+    "title": "n100",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/peacefulmankind_Hisnul_Muslim/n100.mp3"
+  },
+  {
+    "id": "fouad-fadel_hotmail_20161229_1913_mp3",
+    "muezzin": "فؤاد اذان",
+    "title": "اللَّهَ",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/fouad-fadel_hotmail_20161229_1913/%C3%98%C2%A5%C3%99%C2%90%C3%99%E2%80%A0%C3%99%E2%80%98%C3%99%C5%BD%20-%20%C3%98%C2%A7%C3%99%E2%80%9E%C3%99%E2%80%9E%C3%99%E2%80%98%C3%99%C5%BD%C3%99%E2%80%A1%C3%99%C5%BD.mp3"
+  },
+  {
+    "id": "AlharamAlmakki_20150815_1013_adhanalfajr30_10_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "#ãßÉ ÃÐÇä ÇáÝÌÑ ÇáÓÈÊ 30 10 1436 ÜÜ #ÇáãÄÐä ÚãÇÏ Úáí HD",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AlharamAlmakki_20150815_1013/AdhanAlfajr30-10-1436.mp3"
+  },
+  {
+    "id": "ElMosleh_rocketmail_20130228_d8_a3_d8_a8_d9_88_d9_8a_d9_88_d",
+    "muezzin": "مؤذن",
+    "title": "%D8%A3%D8%A8%D9%88 %D9%8A%D9%88%D8%B3%D9%81 %D9%86%D8%B4%D9%8A%D8%AF",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/ElMosleh_rocketmail_20130228/%25D8%25A3%25D8%25A8%25D9%2588%20%25D9%258A%25D9%2588%25D8%25B3%25D9%2581%20-%20%25D9%2586%25D8%25B4%25D9%258A%25D8%25AF.mp3"
+  },
+  {
+    "id": "ElMosleh_rocketmail_20130228_d8_a3_d8_b0_d8_a7_d9_86_d8_a8_d",
+    "muezzin": "مؤذن",
+    "title": "%D8%A3%D8%B0%D8%A7%D9%86 %D8%A8%D8%AD%D8%B1 %D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/ElMosleh_rocketmail_20130228/%25D8%25A3%25D8%25B0%25D8%25A7%25D9%2586%20%25D8%25A8%25D8%25AD%25D8%25B1%20%25D8%25A7%25D9%2584%25D8%25B9%25D9%2584%25D9%2588%25D9%2585.mp3"
+  },
+  {
+    "id": "3525555555555555555555555555555555746_17_1437_mp3",
+    "muezzin": "مؤذن",
+    "title": ".أذان الجمعة الثاني المؤذن محمد سراج معروف رحمه الله 17 محرم 1437 من الحرم المكي",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/3525555555555555555555555555555555746/.%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%20-%20%D8%A7%D9%84%D9%85%D8%A4%D8%B0%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B3%D8%B1%D8%A7%D8%AC%20%D9%85%D8%B9%D8%B1%D9%88%D9%81%20-%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87%20-%2017%20%D9%85%D8%AD%D8%B1%D9%85%201437%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AD%D8%B1%D9%85%20%D8%A7%D9%84%D9%85%D9%83%D9%8A.mp3"
+  },
+  {
+    "id": "HisnUl-muslimMinAthkarIl-kitaabWaSunnah_000_mp3",
+    "muezzin": "مؤذن",
+    "title": "000",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/HisnUl-muslimMinAthkarIl-kitaabWaSunnah/000.mp3"
+  },
+  {
+    "id": "AlharamAlmakki_20150916_0926_adhanaldhour2_12_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "0000",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AlharamAlmakki_20150916_0926/AdhanAldhour2-12-1436.mp3"
+  },
+  {
+    "id": "rabieaaa161234612346341634164364_001_mp3",
+    "muezzin": "مؤذن",
+    "title": "001",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa161234612346341634164364/001.mp3"
+  },
+  {
+    "id": "rabieaa2437423724372437427_001_mp3",
+    "muezzin": "مؤذن",
+    "title": "001",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaa2437423724372437427/001.mp3"
+  },
+  {
+    "id": "HisnUl-muslimMinAthkarIl-kitaabWaSunnah_001_mp3",
+    "muezzin": "مؤذن",
+    "title": "001",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/HisnUl-muslimMinAthkarIl-kitaabWaSunnah/001.mp3"
+  },
+  {
+    "id": "rabieaaa243572347243742724377_001_mp3",
+    "muezzin": "مؤذن",
+    "title": "001 Al Fatiha",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa243572347243742724377/001.mp3"
+  },
+  {
+    "id": "rabieaaa2015_yahoo_004346_001_mp3",
+    "muezzin": "مؤذن",
+    "title": "001 Al Fatihah ( The Opening ) سورة الفاتحة",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2015_yahoo_004346/001.mp3"
+  },
+  {
+    "id": "rabieaaa2015_yahoo_0028888_001_mp3",
+    "muezzin": "مؤذن",
+    "title": "001 Al FatihaÇáÝÇÊÍÉ",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2015_yahoo_0028888/001.mp3"
+  },
+  {
+    "id": "rabieaaa23457243724357234723457275_001_mp3",
+    "muezzin": "مؤذن",
+    "title": "001Surat AlFatihah سورة الفاتحة",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa23457243724357234723457275/001.mp3"
+  },
+  {
+    "id": "rabieaaa161234612346341634164364_002_mp3",
+    "muezzin": "مؤذن",
+    "title": "002",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa161234612346341634164364/002.mp3"
+  },
+  {
+    "id": "HisnUl-muslimMinAthkarIl-kitaabWaSunnah_002_mp3",
+    "muezzin": "مؤذن",
+    "title": "002",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/HisnUl-muslimMinAthkarIl-kitaabWaSunnah/002.mp3"
+  },
+  {
+    "id": "rabieaaa243572347243742724377_002_mp3",
+    "muezzin": "مؤذن",
+    "title": "002 Al Baqara",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa243572347243742724377/002.mp3"
+  },
+  {
+    "id": "rabieaaa2015_yahoo_0028888_002_mp3",
+    "muezzin": "مؤذن",
+    "title": "002 Al BaqaraÇáÈÞÑÉ",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2015_yahoo_0028888/002.mp3"
+  },
+  {
+    "id": "rabieaaa161234612346341634164364_003_mp3",
+    "muezzin": "مؤذن",
+    "title": "003",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa161234612346341634164364/003.mp3"
+  },
+  {
+    "id": "rabieaa2437423724372437427_003_mp3",
+    "muezzin": "مؤذن",
+    "title": "003",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaa2437423724372437427/003.mp3"
+  },
+  {
+    "id": "rabieaaa243572347243742724377_003_mp3",
+    "muezzin": "مؤذن",
+    "title": "003 Aal E Imran",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa243572347243742724377/003.mp3"
+  },
+  {
+    "id": "rabieaaa2015_yahoo_0028888_003_mp3",
+    "muezzin": "مؤذن",
+    "title": "003 Aal e Imran ( The Famiy of 'Imran )Âá ÚãÑÇä",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2015_yahoo_0028888/003.mp3"
+  },
+  {
+    "id": "rabieaaa23457243724357234723457275_003_mp3",
+    "muezzin": "مؤذن",
+    "title": "003Surat AlImran سورة آل عمران",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa23457243724357234723457275/003.mp3"
+  },
+  {
+    "id": "rabieaa2437423724372437427_004_mp3",
+    "muezzin": "مؤذن",
+    "title": "004",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaa2437423724372437427/004.mp3"
+  },
+  {
+    "id": "rabieaaa2015_yahoo_004346_004_mp3",
+    "muezzin": "مؤذن",
+    "title": "004 An Nisa ( The Women ) سورة النساء",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2015_yahoo_004346/004.mp3"
+  },
+  {
+    "id": "rabieaaa2015_yahoo_004346_005_mp3",
+    "muezzin": "مؤذن",
+    "title": "005 Al Maidah ( The Table spread with Food ) سورة المائدة",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2015_yahoo_004346/005.mp3"
+  },
+  {
+    "id": "rabieaaa2016_y2365234652346ahoo_07_01_mp3",
+    "muezzin": "مؤذن",
+    "title": "01",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_y2365234652346ahoo_07/01.mp3"
+  },
+  {
+    "id": "rabieaaa2016_y3246ahoo_02314632623467343246_01_mp3",
+    "muezzin": "مؤذن",
+    "title": "01",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_y3246ahoo_02314632623467343246/01.mp3"
+  },
+  {
+    "id": "rabieaaa2015_yahoo_026555_013_mp3",
+    "muezzin": "مؤذن",
+    "title": "013",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2015_yahoo_026555/013--.mp3"
+  },
+  {
+    "id": "rabieaaa2015_yahoo_026555_014_mp3",
+    "muezzin": "مؤذن",
+    "title": "014",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2015_yahoo_026555/014--.mp3"
+  },
+  {
+    "id": "rabieaaa2015_yahoo_026555_015_mp3",
+    "muezzin": "مؤذن",
+    "title": "015",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2015_yahoo_026555/015--.mp3"
+  },
+  {
+    "id": "rabieaa12351251251251235215_01_1432_mp3",
+    "muezzin": "مؤذن",
+    "title": "01آخر سورة البقرة لعبدالعزيز التركي 1432 إذاعة بريدة",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaa12351251251251235215/01%D8%A2%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D9%82%D8%B1%D8%A9%20%D9%84%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%201432%20-%20%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9%20%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9.mp3"
+  },
+  {
+    "id": "rabieaaa2016_y2365234652346ahoo_07_02_mp3",
+    "muezzin": "مؤذن",
+    "title": "02",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_y2365234652346ahoo_07/02.mp3"
+  },
+  {
+    "id": "rabieaaa2016_y3246ahoo_02314632623467343246_02_mp3",
+    "muezzin": "مؤذن",
+    "title": "02",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_y3246ahoo_02314632623467343246/02.mp3"
+  },
+  {
+    "id": "rabieaa12351251251251235215_02_mp3",
+    "muezzin": "مؤذن",
+    "title": "02تلاوة من سورة إبراهيم بصوت القارئ عبدالعزيز التركي إذاعة بريدة",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaa12351251251251235215/02%D8%AA%D9%84%D8%A7%D9%88%D8%A9%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20%D8%A8%D8%B5%D9%88%D8%AA%20%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A6%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%20-%20%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9%20%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9.mp3"
+  },
+  {
+    "id": "rabieaaa2016_y2365234652346ahoo_07_03_mp3",
+    "muezzin": "مؤذن",
+    "title": "03",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_y2365234652346ahoo_07/03.mp3"
+  },
+  {
+    "id": "rabieaaa2016_y3246ahoo_02314632623467343246_03_mp3",
+    "muezzin": "مؤذن",
+    "title": "03",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_y3246ahoo_02314632623467343246/03.mp3"
+  },
+  {
+    "id": "rabieaa12351251251251235215_03_mp3",
+    "muezzin": "مؤذن",
+    "title": "03تلاوة من سورة الأنعام بصوت القارئ عبدالعزيز التركي إذاعة بريدة",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaa12351251251251235215/03%D8%AA%D9%84%D8%A7%D9%88%D8%A9%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%B9%D8%A7%D9%85%20%D8%A8%D8%B5%D9%88%D8%AA%20%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A6%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%20-%20%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9%20%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9.mp3"
+  },
+  {
+    "id": "rabieaaa2017_yahoo_06788888888787_067_mp3",
+    "muezzin": "مؤذن",
+    "title": "067 Al Mulk ( Dominion ) سورة الملك",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2017_yahoo_06788888888787/067.mp3"
+  },
+  {
+    "id": "rabieaaa2017_yahoo_06834863468_067_mp3",
+    "muezzin": "مؤذن",
+    "title": "067SuratAlMulk ÓæÑÉ Çáãáß",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2017_yahoo_06834863468/067.mp3"
+  },
+  {
+    "id": "rabieaaa2017_yahoo_06788888888787_068_mp3",
+    "muezzin": "مؤذن",
+    "title": "068 Al Qalam ( The Pen ) سورة القلم",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2017_yahoo_06788888888787/068.mp3"
+  },
+  {
+    "id": "rabieaaa2017_yahoo_06834863468_068_mp3",
+    "muezzin": "مؤذن",
+    "title": "068SuratAlQalam ÓæÑÉ ÇáÞáã",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2017_yahoo_06834863468/068.mp3"
+  },
+  {
+    "id": "rabieaaa2017_yahoo_06788888888787_069_mp3",
+    "muezzin": "مؤذن",
+    "title": "069 Al Haaqqah ( The Inevitable ) سورة الحاقة",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2017_yahoo_06788888888787/069.mp3"
+  },
+  {
+    "id": "rabieaaa2017_yahoo_06834863468_069_mp3",
+    "muezzin": "مؤذن",
+    "title": "069SuratAlHaaqqah ÓæÑÉ ÇáÍÇÞÉ",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2017_yahoo_06834863468/069.mp3"
+  },
+  {
+    "id": "rabi1324612346321461342612463_078_mp3",
+    "muezzin": "مؤذن",
+    "title": "078",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabi1324612346321461342612463/078.mp3"
+  },
+  {
+    "id": "rabi1324612346321461342612463_079_mp3",
+    "muezzin": "مؤذن",
+    "title": "079",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabi1324612346321461342612463/079.mp3"
+  },
+  {
+    "id": "rabi1324612346321461342612463_080_mp3",
+    "muezzin": "مؤذن",
+    "title": "080",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabi1324612346321461342612463/080.mp3"
+  },
+  {
+    "id": "rabi3245732473425732457_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "1436",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabi3245732473425732457/1436.mp3"
+  },
+  {
+    "id": "2913MakkahMaghribAdhanSheikhKhoja_2_9_13_makkah_maghrib_adha",
+    "muezzin": "مؤذن",
+    "title": "2 9 13 Makkah Maghrib Adhan Sheikh Khoja",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/2913MakkahMaghribAdhanSheikhKhoja/2-9-13%20Makkah%20Maghrib%20Adhan%20Sheikh%20Khoja.mp3"
+  },
+  {
+    "id": "AlharamAlmakki_20150403_1348_adhanalasr14_6_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "AdhanAlasr14 6 1436",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AlharamAlmakki_20150403_1348/AdhanAlasr14-6-1436.mp3"
+  },
+  {
+    "id": "AlharamAlmakki_20150406_adhanalasr17_6_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "AdhanAlasr17 6 1436",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AlharamAlmakki_20150406/AdhanAlasr17-6-1436.mp3"
+  },
+  {
+    "id": "AlharamAlmakki_20150713_0307_adhanalfajr26_9_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "AdhanAlfajr26 9 1436",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AlharamAlmakki_20150713_0307/AdhanAlfajr26-9-1436.mp3"
+  },
+  {
+    "id": "AlharamAlmakki_20150715_1957_adhanalisha28_9_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "AdhanAlisha28 9 1436",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AlharamAlmakki_20150715_1957/AdhanAlisha28-9-1436.mp3"
+  },
+  {
+    "id": "AlharamAlmakki_20150605_1017_adhanaljumaa_1_18_8_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "AdhanAljumaa 1)18 8 1436",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AlharamAlmakki_20150605_1017/AdhanAljumaa-1%2918-8-1436.mp3"
+  },
+  {
+    "id": "AlharamAlmakki_20150605_1036_adhanaljumaa_18_8_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "AdhanAljumaa 18 8 1436",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AlharamAlmakki_20150605_1036/AdhanAljumaa-18-8-1436.mp3"
+  },
+  {
+    "id": "AlharamAlmakki_20150603_2126_adhanalmaghrip16_8_146_mp3",
+    "muezzin": "مؤذن",
+    "title": "AdhanAlmaghrip16 8 146",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AlharamAlmakki_20150603_2126/AdhanAlmaghrip16-8-146.mp3"
+  },
+  {
+    "id": "AlharamAlmakki_20150609_1742_adhanalmaghrip22_8_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "AdhanAlmaghrip22 8 1436",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AlharamAlmakki_20150609_1742/AdhanAlmaghrip22-8-1436.mp3"
+  },
+  {
+    "id": "AlharamAlmakki_20150622_1657_adhanalmaghrip5_9_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "AdhanAlmaghrip5 9 1436",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AlharamAlmakki_20150622_1657/AdhanAlmaghrip5-9-1436.mp3"
+  },
+  {
+    "id": "rabieaaa23457243724357234723457275_002_mp3",
+    "muezzin": "مؤذن",
+    "title": "Al Baqarah ( The Cow ) [2] ÓæÑÉ ÇáÈÞÑÉ",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa23457243724357234723457275/002.mp3"
+  },
+  {
+    "id": "best-adhan-in-the-world-muslim-call-to-prayer_202609_best_ad",
+    "muezzin": "مؤذن",
+    "title": "Best Adhan in the world Muslim Call to Prayer",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/best-adhan-in-the-world-muslim-call-to-prayer_202609/Best%20Adhan%20in%20the%20world%20-%20Muslim%20Call%20to%20Prayer.mp3"
+  },
+  {
+    "id": "best-adhan-in-the-world-muslim-call-to-prayer_best_adhan_in_",
+    "muezzin": "مؤذن",
+    "title": "Best Adhan in the world Muslim Call to Prayer",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/best-adhan-in-the-world-muslim-call-to-prayer/Best%20Adhan%20in%20the%20world%20-%20Muslim%20Call%20to%20Prayer.mp3"
+  },
+  {
+    "id": "mhrk205_bedouindrone_the_border_02_mishmishan_mp3",
+    "muezzin": "مؤذن",
+    "title": "Mishmishan",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/mhrk205/BedouinDrone%20-%20The%20Border%20-%2002%20Mishmishan.mp3"
+  },
+  {
+    "id": "mhrk205_bedouindrone_the_border_01_the_border_mp3",
+    "muezzin": "مؤذن",
+    "title": "The Border",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/mhrk205/BedouinDrone%20-%20The%20Border%20-%2001%20The%20Border.mp3"
+  },
+  {
+    "id": "mhrk205_bedouindrone_the_border_03_tulkarm_mp3",
+    "muezzin": "مؤذن",
+    "title": "Tulkarm",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/mhrk205/BedouinDrone%20-%20The%20Border%20-%2003%20Tulkarm.mp3"
+  },
+  {
+    "id": "VOA_Global_English_20200225_040000_voa_global_english_202002",
+    "muezzin": "مؤذن",
+    "title": "VOA Global English 20200225 040000",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/VOA_Global_English_20200225_040000/VOA_Global_English_20200225_040000.mp3"
+  },
+  {
+    "id": "VeryBeautifulAdhaanByMisharyAlAfasy_very_beautiful_adhaan_by",
+    "muezzin": "مؤذن",
+    "title": "Very Beautiful Adhaan by Mishary Al Afasy",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/VeryBeautifulAdhaanByMisharyAlAfasy/Very%20Beautiful%20Adhaan%20by%20Mishary%20Al-Afasy.mp3"
+  },
+  {
+    "id": "AdhanAlharamAlmakki_adhanalfajr22101435_mp3",
+    "muezzin": "مؤذن",
+    "title": "adhanalfajr22101435",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/AdhanAlharamAlmakki/adhanalfajr22101435.mp3"
+  },
+  {
+    "id": "rabieaaa2015_yahoo_S001777_mehanny_1_mp3",
+    "muezzin": "مؤذن",
+    "title": "mehanny (1)",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2015_yahoo_S001777/mehanny__%20%281%29.mp3"
+  },
+  {
+    "id": "rabieaaa2015_yahoo_S001777_mehanny_10_mp3",
+    "muezzin": "مؤذن",
+    "title": "mehanny (10)",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2015_yahoo_S001777/mehanny__%20%2810%29.mp3"
+  },
+  {
+    "id": "rabieaaa2015_yahoo_S001777_mehanny_11_mp3",
+    "muezzin": "مؤذن",
+    "title": "mehanny (11)",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2015_yahoo_S001777/mehanny__%20%2811%29.mp3"
+  },
+  {
+    "id": "y-2mate.com-2-1445_20230722_0313_y2mate_com_2_1445_mp3",
+    "muezzin": "مؤذن",
+    "title": "y2mate.com أذان المغرب للمؤذن عماد بقري الخميس 2 محرم 1445هـ",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/y-2mate.com-2-1445_20230722_0313/y2mate.com%20-%20%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%20%D9%84%D9%84%D9%85%D8%A4%D8%B0%D9%86%20%D8%B9%D9%85%D8%A7%D8%AF%20%D8%A8%D9%82%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3%202%20%D9%85%D8%AD%D8%B1%D9%85%201445%D9%87%D9%80.mp3"
+  },
+  {
+    "id": "rabi123465123651413241324613246_1433_mp3",
+    "muezzin": "مؤذن",
+    "title": "ÅÐÇÚÉ ÈÑíÏÉ",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabi123465123651413241324613246/%D8%AA%D9%84%D8%A7%D9%88%D8%A9%20%D9%85%D9%86%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%B7%D9%87%20%D8%A8%D8%B5%D9%88%D8%AA%20%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A6%20%D8%A8%D8%AF%D8%B1%20%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%20%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD%201433%20-%20%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9%20%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9.mp3"
+  },
+  {
+    "id": "rabi123465123651413241324613246_1433_mp3",
+    "muezzin": "مؤذن",
+    "title": "ÅÐÇÚÉ ÈÑíÏÉ",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabi123465123651413241324613246/%D8%AF%D8%B9%D8%A7%D8%A1%20%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%AA%20%D8%A8%D8%B5%D9%88%D8%AA%20%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A6%20%D8%A8%D8%AF%D8%B1%20%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%20%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD%201433%20-%20%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9%20%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_M90_m9_mp3",
+    "muezzin": "مؤذن",
+    "title": "ãÇ ÊíÓÑ ãä ÓæÑÉ ÇáÊæÈÉ",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_M90/m9.mp3"
+  },
+  {
+    "id": "161436_201504_1_6_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "أذان الجمعة الأول الشيخ الفقيهي 1 6 1436",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/161436_201504/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%A7%D9%84%D9%81%D9%82%D9%8A%D9%87%D9%8A%201-6-1436.mp3"
+  },
+  {
+    "id": "28-1445-13-10-2023_28_1445_13_10_2023_mp3",
+    "muezzin": "مؤذن",
+    "title": "أذان الفجر يرفعه ناجي القزاز من المسجد الأقصى المبارك الجمعة 28 ربيع الأول 1445هجري 13 10 2023م",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/28-1445-13-10-2023/-%20%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%AC%D8%B1%20%D9%8A%D8%B1%D9%81%D8%B9%D9%87%20%D9%86%D8%A7%D8%AC%D9%8A%20%D8%A7%D9%84%D9%82%D8%B2%D8%A7%D8%B2%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D9%89%20%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83%20%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2028%20%D8%B1%D8%A8%D9%8A%D8%B9%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%201445%D9%87%D8%AC%D8%B1%D9%8A%2013%2010%202023%D9%85.mp3"
+  },
+  {
+    "id": "1970-1390_4_4_1390_1970_256_kbps_mp3",
+    "muezzin": "مؤذن",
+    "title": "أذان جميل لـ4مؤذنين من المآذن لـ4والمكبرية منذ أربعين عاماً من الحرم النبوي الشريف 1390هـ 1970هـ (256 kbps)",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/1970-1390/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%AC%D9%85%D9%8A%D9%84%20%D9%84%D9%804%D9%85%D8%A4%D8%B0%D9%86%D9%8A%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D8%A2%D8%B0%D9%86%20%D9%84%D9%804%D9%88%D8%A7%D9%84%D9%85%D9%83%D8%A8%D8%B1%D9%8A%D8%A9%20%D9%85%D9%86%D8%B0%20%D8%A3%D8%B1%D8%A8%D8%B9%D9%8A%D9%86%20%D8%B9%D8%A7%D9%85%D8%A7%D9%8B%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AD%D8%B1%D9%85%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81%201390%D9%87%D9%80%201970%D9%87%D9%80%20%28256%20kbps%29.mp3"
+  },
+  {
+    "id": "wail_771_mp3",
+    "muezzin": "مؤذن",
+    "title": "أذان عمي الطيب",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/wail_771/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%B9%D9%85%D9%8A%20%D8%A7%D9%84%D8%B7%D9%8A%D8%A8.mp3"
+  },
+  {
+    "id": "17171436146_17_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "اذان 17 محرم1436 الشيخ عمر سنبل",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/17171436146/%D8%A7%D8%B0%D8%A7%D9%86%2017%20%D9%85%D8%AD%D8%B1%D9%851436%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D9%85%D8%B1%20%D8%B3%D9%86%D8%A8%D9%84.mp3"
+  },
+  {
+    "id": "a3mh71_hotmail_20161118_mp3",
+    "muezzin": "مؤذن",
+    "title": "اذان ابو علي",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/a3mh71_hotmail_20161118/%D8%A7%D8%B0%D8%A7%D9%86%20%D8%A7%D8%A8%D9%88%20%D8%B9%D9%84%D9%8A.mp3"
+  },
+  {
+    "id": "2981435_29_8_1435_mp3",
+    "muezzin": "مؤذن",
+    "title": "اذان الجمعة الثاني 29 8 1435 بصنوي",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/2981435/%D8%A7%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%2029-8-1435%20%D8%A8%D8%B5%D9%86%D9%88%D9%8A.mp3"
+  },
+  {
+    "id": "12314362314_12_3_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "اذان الظهر 12 3 1436 ش نايف",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/12314362314/%D8%A7%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B8%D9%87%D8%B1%2012-3-1436%20%D8%B4%20%D9%86%D8%A7%D9%8A%D9%81.mp3"
+  },
+  {
+    "id": "20231015_20231015_1540_mp3",
+    "muezzin": "مؤذن",
+    "title": "اذان العصر لِيوم الاحد ٣٠ ربيع الاول ١٤٤٥هـ من #المسجد النبوي للمؤذن حسن خاشقجي",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/20231015_20231015_1540/%D8%A7%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B9%D8%B5%D8%B1%20%D9%84%D9%90%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D8%A7%D8%AD%D8%AF%20%D9%A3%D9%A0%20%D8%B1%D8%A8%D9%8A%D8%B9%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%20%D9%A1%D9%A4%D9%A4%D9%A5%D9%87%D9%80%20%D9%85%D9%86%20%23%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%20%D9%84%D9%84%D9%85%D8%A4%D8%B0%D9%86%20%D8%AD%D8%B3%D9%86%20%D8%AE%D8%A7%D8%B4%D9%82%D8%AC%D9%8A.mp3"
+  },
+  {
+    "id": "41441_20191101_4_1441_mp3",
+    "muezzin": "مؤذن",
+    "title": "اذان المغرب 4 ربيع الاول 1441 هـ المؤذن علي احمد نحاس",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/41441_20191101/%D8%A7%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%204%20%D8%B1%D8%A8%D9%8A%D8%B9%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%201441%20%D9%87%D9%80%20%D8%A7%D9%84%D9%85%D8%A4%D8%B0%D9%86%20%D8%B9%D9%84%D9%8A%20%D8%A7%D8%AD%D9%85%D8%AF%20%D9%86%D8%AD%D8%A7%D8%B3.mp3"
+  },
+  {
+    "id": "1831436_20150109_2038_18_3_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "اذان عشاء 18 3 1436",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/1831436_20150109_2038/%D8%A7%D8%B0%D8%A7%D9%86%20%D8%B9%D8%B4%D8%A7%D8%A1%2018-3-1436.mp3"
+  },
+  {
+    "id": "2514365136_2_5_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "اذان عشاء 2 5 1436 سامي ديولي",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/2514365136/%D8%A7%D8%B0%D8%A7%D9%86%20%D8%B9%D8%B4%D8%A7%D8%A1%202-5-1436%20%D8%B3%D8%A7%D9%85%D9%8A%20%D8%AF%D9%8A%D9%88%D9%84%D9%8A.mp3"
+  },
+  {
+    "id": "2241436_201502_22_4_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "اذان عشاء 22 4 1436",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/2241436_201502/%D8%A7%D8%B0%D8%A7%D9%86%20%D8%B9%D8%B4%D8%A7%D8%A1%2022-4-1436.mp3"
+  },
+  {
+    "id": "29814358145_29_8_1435_mp3",
+    "muezzin": "مؤذن",
+    "title": "اذان عشاء 29 8 1435 الشيخ نايف",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/29814358145/%D8%A7%D8%B0%D8%A7%D9%86%20%D8%B9%D8%B4%D8%A7%D8%A1%2029-8-1435%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%86%D8%A7%D9%8A%D9%81.mp3"
+  },
+  {
+    "id": "304143641436_30_4_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "اذان عشاء 30 4 1436 السريحي",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/304143641436/%D8%A7%D8%B0%D8%A7%D9%86%20%D8%B9%D8%B4%D8%A7%D8%A1%2030-4-1436%20%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%AD%D9%8A.mp3"
+  },
+  {
+    "id": "12314363146_12_3_1436_mp3",
+    "muezzin": "مؤذن",
+    "title": "اذان عصر 12 3 1436 سعود بخاري",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/12314363146/%D8%A7%D8%B0%D8%A7%D9%86%20%D8%B9%D8%B5%D8%B1%2012-3-1436%20%D8%B3%D8%B9%D9%88%D8%AF%20%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A.mp3"
+  },
+  {
+    "id": "rabieaa1432613426132461342664_069_mp3",
+    "muezzin": "مؤذن",
+    "title": "الشبل فيصل الجعيدي سورة الحاقة",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaa1432613426132461342664/069.mp3"
+  },
+  {
+    "id": "rabieaa1432613426132461342664_075_mp3",
+    "muezzin": "مؤذن",
+    "title": "الشبل/ فيصل الجعيدي سورة القيامة",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaa1432613426132461342664/075.mp3"
+  },
+  {
+    "id": "fouad-fadel_hotmail_20161229_mp3",
+    "muezzin": "مؤذن",
+    "title": "اية الكرسي mp3",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/fouad-fadel_hotmail_20161229/%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%83%D8%B1%D8%B3%D9%8A.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_S209758464568_s21_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الأنبياء",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_S209758464568/s21.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_076666_076_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الإنسان",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_076666/076.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_0842436_084_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الانشقاق.السوسي عن أبي عمرو القارئ: حسن إبراهيم القزاز",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_0842436/084_.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_090437_090_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة البلد.ابن وردان عن أبي جعفر القارئ: عثمان المسيمي",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_090437/090.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_0586_045_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الجاثية",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_0586/045.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_S209758464568_s22_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الحج",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_S209758464568/s22.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_10757_015_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الحجر.حفص عن عاصم القصر القارئ: محمد أحمد أيوب أبو مازن",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_10757/015.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_0443457_049_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الحجرات القارئ: علاء عبدالوهاب",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_0443457/049.mp3"
+  },
+  {
+    "id": "rabieaaa32146312463124613246346_059_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الحشر",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa32146312463124613246346/059.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_0443457_044_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الدخان القارئ: علاء عبدالوهاب",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_0443457/044.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_055678_051_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الذاريات القارئ: عبدالرحمن عبدالله الظاهري",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_055678/051.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_051_051_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الذاريات.خلف عن حمزة من طريق طيبة القارئ: عبد الملك بن عبدالله المصري",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_051/051.mp3"
+  },
+  {
+    "id": "fouad-fadel_hotmail_20161229_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الرحمان mp3",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/fouad-fadel_hotmail_20161229/%D8%B3%D9%88%D8%B1%D8%A9%20-%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D8%A7%D9%86.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_06720_042_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الشورى.ابن جماز عن أبي جعفر , مرتل القارئ: عبدالله يوسف إسماعيل",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_06720/042.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_078_20150399_001_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الفاتحة",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_078_20150399/001.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_047_001_2_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الفاتحة القارئ: محمود داود دسوقي خطابي",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_047/001_2.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_10757_001_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الفاتحة.حفص عن عاصم القصر القارئ: محمد أحمد أيوب أبو مازن",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_10757/001.mp3"
+  },
+  {
+    "id": "fouad-fadel_hotmail_20161229_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الفلق mp3",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/fouad-fadel_hotmail_20161229/%D8%B3%D9%88%D8%B1%D8%A9%20-%20%D8%A7%D9%84%D9%81%D9%84%D9%82.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_055678_054_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة القمر القارئ: عبدالرحمن عبدالله الظاهري",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_055678/054.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_090437_108_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الكوثر.ابن وردان عن أبي جعفر القارئ: عثمان المسيمي",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_090437/108.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_0586_058_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة المجادلة",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_0586/058.mp3"
+  },
+  {
+    "id": "rabieaaa32146312463124613246346_058_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة المجادلة",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa32146312463124613246346/058.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_076666_070_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة المعارج",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_076666/070.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_0586_060_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الممتحنة",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_0586/060.mp3"
+  },
+  {
+    "id": "rabieaaa32146312463124613246346_060_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة الممتحنة",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa32146312463124613246346/060.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_078_20150399_079_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة النازعات",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_078_20150399/079.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_078_20150399_078_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة النبأ",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_078_20150399/078.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_055678_053_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة النجم القارئ: عبدالرحمن عبدالله الظاهري",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_055678/053.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_S209758464568_s20_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة طه",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_S209758464568/s20.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_06720_031_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة لقمان.ابن جماز عن أبي جعفر القارئ: عبدالله يوسف إسماعيل",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_06720/031.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_0360_019_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة مريم .هشام عن ابن عامر القارئ: عبدالله يوسف إسماعيل",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_0360/019_.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_10757_019_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة مريم.حفص عن عاصم القصر القارئ: محمد أحمد أيوب أبو مازن",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_10757/019.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_076666_071_mp3",
+    "muezzin": "مؤذن",
+    "title": "سورة نوح",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_076666/071.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_0634576_012_mp3",
+    "muezzin": "مؤذن",
+    "title": "ماتيسر من سور ة يوسف القارئ تركي الرميح",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_0634576/012.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_0634576_063_mp3",
+    "muezzin": "مؤذن",
+    "title": "ماتيسر من سورة البقرة القارئ:مشحوت آل مخلوف",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_0634576/063_.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_04999_049_mp3",
+    "muezzin": "مؤذن",
+    "title": "ماتيسر من سورة الحجرات",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_04999/049--.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_4355_43_mp3",
+    "muezzin": "مؤذن",
+    "title": "ماتيسر من سورة الزخرف القارئ: عمرو الدماريسي المنياوي",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_4355/43-.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_4355_44_mp3",
+    "muezzin": "مؤذن",
+    "title": "ماتيسر من سورة دخان القارئ: عمرو الدماريسي المنياوي",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_4355/44-.mp3"
+  },
+  {
+    "id": "rabieaaa2016_yahoo_04999_020_mp3",
+    "muezzin": "مؤذن",
+    "title": "ماتيسر من سورة طه",
+    "source": "Archive.org",
+    "url": "https://archive.org/download/rabieaaa2016_yahoo_04999/020--.mp3"
   }
 ]
