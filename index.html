@@ -445,6 +445,43 @@
     .dots.light .dot.active {
       background: var(--light);
     }
+  
+    .tap-nav-btn {
+      padding: 7px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(42, 33, 24, 0.25);
+      background: rgba(250, 244, 236, 0.85);
+      color: var(--ink);
+      font-family: 'Cairo', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.25s ease, color 0.25s ease, opacity 0.25s ease, border-color 0.25s ease;
+    }
+    .tap-nav-btn.primary-step {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #1A130C;
+      font-weight: 700;
+    }
+    .tap-controls.light .tap-nav-btn {
+      background: rgba(246, 238, 226, 0.14);
+      border-color: rgba(246, 238, 226, 0.55);
+      color: var(--light);
+    }
+    .tap-controls.light .tap-nav-btn.primary-step {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #1A130C;
+    }
+    .tap-controls.light {
+      color: var(--light);
+    }
+    .tap-nav-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
   </style>
 </head>
 <body>
@@ -602,7 +639,11 @@
       </svg>
     </div>
 
-    <div class="hint" id="hint">اسحب لأعلى أو استخدم الأسهم للتنقل</div>
+    <div class="tap-controls" id="tapControls" style="position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:26;display:flex;align-items:center;gap:12px;">
+      <button type="button" id="prevSceneBtn" class="tap-nav-btn">السابق</button>
+      <span id="sceneCounter" style="font-size:12.5px;font-weight:600;opacity:0.85;min-width:56px;text-align:center;">1 / 4</span>
+      <button type="button" id="nextSceneBtn" class="tap-nav-btn primary-step">التالي</button>
+    </div>
   </div>
 
   <script>
@@ -882,34 +923,33 @@
         go(target);
       }
 
-      let wheelAcc = 0;
-      let lastWheel = 0;
-      window.addEventListener('wheel', e => {
-        e.preventDefault();
-        const now = performance.now();
-        if (now - lastWheel > 160) wheelAcc = 0;
-        lastWheel = now;
-        wheelAcc += e.deltaY;
-        if (Math.abs(wheelAcc) > 24) {
-          step(wheelAcc > 0 ? 1 : -1);
-          wheelAcc = 0;
-        }
-      }, { passive: false });
+      const tapControls = document.getElementById('tapControls');
+      const prevBtn = document.getElementById('prevSceneBtn');
+      const nextBtn = document.getElementById('nextSceneBtn');
+      const sceneCounter = document.getElementById('sceneCounter');
 
-      let touchStartY = null;
-      window.addEventListener('touchstart', e => {
-        if (e.touches.length === 1) touchStartY = e.touches[0].clientY;
-      }, { passive: true });
+      function syncTapUI(idx) {
+        if (sceneCounter) sceneCounter.textContent = (idx + 1) + ' / 4';
+        if (prevBtn) prevBtn.disabled = (idx <= 0);
+        if (nextBtn) nextBtn.disabled = (idx >= 3);
+        if (tapControls) tapControls.classList.toggle('light', idx === 3);
+      }
 
-      window.addEventListener('touchmove', e => {
-        e.preventDefault();
-        if (touchStartY === null || e.touches.length !== 1) return;
-        const dy = touchStartY - e.touches[0].clientY;
-        if (Math.abs(dy) > 38) {
-          step(dy > 0 ? 1 : -1);
-          touchStartY = null;
-        }
-      }, { passive: false });
+      if (prevBtn) prevBtn.addEventListener('click', (e) => { e.stopPropagation(); step(-1); });
+      if (nextBtn) nextBtn.addEventListener('click', (e) => { e.stopPropagation(); step(1); });
+
+      // الضغط على خلفية المرحلة ينتقل للمشهد التالي (مع استثناء الأزرار والروابط)
+      stage.addEventListener('click', (e) => {
+        if (e.target.closest('a, button, nav, .dots, .tap-controls')) return;
+        if (state < 3) step(1);
+      });
+
+      const origUpdateIndicators = updateIndicators;
+      updateIndicators = function(idx) {
+        origUpdateIndicators(idx);
+        syncTapUI(idx);
+      };
+      syncTapUI(state);
 
       window.addEventListener('keydown', e => {
         if (['ArrowDown', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); step(1); }
