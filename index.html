@@ -1,1326 +1,945 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" class="intro">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>درب المسلم — تطبيقك اليومي للعبادة والذكر</title>
-  <meta name="description" content="تطبيق درب المسلم للأندرويد: مواقيت الصلاة، الأذان، القرآن الكريم، الأذكار، والتنبيهات بدون إنترنت." />
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>درب المسلم — رفيقك اليومي للعبادة والعلم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #030807;
-      --card: rgba(12, 29, 25, 0.52);
-      --card-border: rgba(255, 255, 255, 0.08);
-      --gold: #f59e0b;
-      --gold-light: #fde047;
-      --emerald: #10b981;
-      --emerald-dark: #059669;
-      --text: #f8fafc;
-      --muted: #94a3b8;
+      --bg: #FAF4EC;
+      --hero-bg: #FBF4E9;
+      --bg3: #F2E6D3;
+      --accent: #C79A67;
+      --gold: #B8864B;
+      --ink: #2A2118;
+      --ink-soft: #4A3D30;
+      --mark: #EDE3D4;
+      --dark: #1E241E;
+      --light: #F6EEE2;
+      --hairline: rgba(42, 33, 24, 0.16);
+      --s: 1px;
+      --c: 1px;
+      --fl: 0px;
+      --ft: 0px;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
-    html { scroll-behavior: smooth; }
-    body {
-      background-color: var(--bg);
-      color: var(--text);
-      overflow-x: hidden;
-      min-height: 100vh;
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
     }
 
-    /* Aurora + Geometric Background */
-    .aurora {
-      position: fixed;
-      inset: 0;
-      z-index: -2;
+    html, body {
+      width: 100%;
+      height: 100%;
       overflow: hidden;
-      pointer-events: none;
-    }
-    .orb {
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(110px);
-      opacity: 0.28;
-      animation: floatOrb 14s infinite alternate ease-in-out;
-    }
-    .orb-1 { width: 520px; height: 520px; background: #10b981; top: -140px; right: -100px; }
-    .orb-2 { width: 420px; height: 420px; background: #eab308; bottom: 10%; left: -120px; animation-delay: -5s; opacity: 0.16; }
-    .orb-3 { width: 380px; height: 380px; background: #047857; top: 45%; right: 35%; animation-delay: -9s; opacity: 0.2; }
-    @keyframes floatOrb {
-      0% { transform: translate(0, 0) scale(1); }
-      100% { transform: translate(40px, -50px) scale(1.12); }
+      overscroll-behavior: none;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Cairo', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      user-select: none;
     }
 
-    .geo-pattern {
+    .stage {
       position: fixed;
       inset: 0;
-      z-index: -1;
-      opacity: 0.035;
-      pointer-events: none;
-      background-image: radial-gradient(#fde047 1px, transparent 1px), radial-gradient(#10b981 1px, transparent 1px);
-      background-size: 48px 48px;
-      background-position: 0 0, 24px 24px;
+      width: 100vw;
+      height: 100svh;
+      overflow: hidden;
     }
-    #stars { position: fixed; inset: 0; z-index: -1; pointer-events: none; }
 
-    .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
-
-    /* Glass Navbar */
-    header {
-      position: sticky;
-      top: 14px;
-      z-index: 100;
-      margin-bottom: 24px;
-    }
+    /* Navigation */
     nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 30;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 12px 22px;
-      border-radius: 20px;
-      background: rgba(6, 17, 15, 0.72);
-      border: 1px solid rgba(255,255,255,0.08);
-      backdrop-filter: blur(18px);
-      box-shadow: 0 12px 35px rgba(0,0,0,0.45);
+      padding: clamp(14px, calc(24 * var(--c)), 32px) clamp(18px, calc(40 * var(--c)), 54px);
+      font-size: clamp(12px, calc(16 * var(--c)), 18px);
+      font-weight: 600;
+      color: var(--ink);
+      transition: color 0.5s ease, opacity 0.45s ease;
     }
-    .brand {
+
+    nav.light {
+      color: var(--light);
+    }
+
+    html.intro nav {
+      opacity: 0;
+    }
+
+    .nav-links {
       display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 1.35rem;
-      font-weight: 900;
+      gap: clamp(12px, calc(26 * var(--c)), 36px);
+    }
+
+    nav a {
+      position: relative;
       text-decoration: none;
-      color: var(--text);
+      color: inherit;
+      padding: 6px 2px;
+      cursor: pointer;
     }
-    .brand-icon {
-      width: 38px; height: 38px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #10b981, #eab308);
-      display: grid; place-items: center;
-      font-size: 1.2rem;
-      box-shadow: 0 0 20px rgba(16,185,129,0.4);
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      bottom: 2px;
+      width: 100%;
+      height: 1.5px;
+      background: currentColor;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.35s cubic-bezier(.3, 0, .15, 1);
     }
-    .nav-links { display: flex; gap: 22px; align-items: center; }
-    .nav-links a {
-      color: var(--muted);
-      text-decoration: none;
+
+    nav a:hover::after,
+    nav a.active::after {
+      transform: scaleX(1);
+    }
+
+    /* Layers */
+    .layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      will-change: transform, opacity;
+    }
+
+    /* 1. Hero Layer */
+    .hero-layer {
+      background: radial-gradient(circle at 50% 38%, #FFFDF9 0%, var(--hero-bg) 58%, #EFE2CE 100%);
+      z-index: 1;
+    }
+
+    .hero-bg-pattern {
+      position: absolute;
+      inset: 0;
+      opacity: 0.35;
+      background-image: radial-gradient(var(--accent) 0.75px, transparent 0.75px);
+      background-size: 28px 28px;
+      pointer-events: none;
+    }
+
+    .wordmark {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: 'Amiri', serif;
       font-weight: 700;
-      font-size: 0.92rem;
-      transition: color 0.2s;
-    }
-    .nav-links a:hover { color: var(--gold-light); }
-    .nav-cta {
-      padding: 8px 18px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, var(--emerald), var(--emerald-dark));
-      color: #fff !important;
-      box-shadow: 0 6px 20px rgba(16,185,129,0.35);
+      color: var(--mark);
+      line-height: 1;
+      white-space: nowrap;
+      pointer-events: none;
+      z-index: 2;
+      transition: opacity 0.55s ease;
     }
 
-    /* Hero */
-    .hero {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 48px;
-      align-items: center;
-      padding: 36px 0 90px;
+    html.intro .wordmark {
+      opacity: 0;
     }
-    .live-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 7px 16px;
-      border-radius: 999px;
-      background: rgba(16, 185, 129, 0.12);
-      border: 1px solid rgba(16, 185, 129, 0.35);
-      color: #6ee7b7;
-      font-size: 0.85rem;
-      font-weight: 700;
-      margin-bottom: 22px;
-    }
-    .dot {
-      width: 8px; height: 8px;
-      border-radius: 50%;
-      background: #10b981;
-      box-shadow: 0 0 12px #10b981;
-      animation: pulse 1.8s infinite;
-    }
-    @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(1.4); } }
 
-    .hero h1 {
-      font-size: clamp(2.3rem, 5.2vw, 3.9rem);
-      font-weight: 900;
-      line-height: 1.2;
-      margin-bottom: 20px;
-    }
-    .hero h1 .shine {
-      background: linear-gradient(90deg, #fde047, #f59e0b, #10b981, #fde047);
-      background-size: 250% auto;
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      animation: shineText 6s linear infinite;
-    }
-    @keyframes shineText { to { background-position: 250% center; } }
-
-    .hero p {
-      font-size: 1.12rem;
-      color: var(--muted);
-      line-height: 1.85;
-      margin-bottom: 32px;
+    .hero-subtitle {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+      color: var(--ink-soft);
+      font-size: clamp(13px, calc(18 * var(--c)), 22px);
+      font-weight: 500;
+      z-index: 4;
+      width: 90%;
       max-width: 540px;
     }
 
-    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 28px; }
-    .btn-primary {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      padding: 17px 34px;
-      border-radius: 16px;
-      background: linear-gradient(135deg, #10b981, #047857);
-      color: #fff;
-      font-size: 1.12rem;
-      font-weight: 800;
-      text-decoration: none;
-      box-shadow: 0 15px 40px rgba(16, 185, 129, 0.42), inset 0 1px 0 rgba(255,255,255,0.3);
-      transition: transform 0.25s, box-shadow 0.25s;
-      overflow: hidden;
+    /* 2. Features Ring Layer (Ingredients equivalent) */
+    .ingr-layer {
+      z-index: 6;
+      pointer-events: none;
     }
-    .btn-primary::after {
-      content: "";
+
+    .chip {
       position: absolute;
-      top: 0; left: -120%;
-      width: 60%; height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.32), transparent);
-      transform: skewX(-25deg);
-      animation: btnSweep 3.8s infinite;
-    }
-    @keyframes btnSweep { 0%, 60% { left: -120%; } 100% { left: 160%; } }
-    .btn-primary:hover { transform: translateY(-4px) scale(1.02); box-shadow: 0 22px 50px rgba(16, 185, 129, 0.58); }
-
-    .btn-glass {
-      padding: 16px 26px;
-      border-radius: 16px;
-      background: rgba(255,255,255,0.04);
-      border: 1px solid rgba(255,255,255,0.12);
-      color: var(--text);
-      font-weight: 700;
-      text-decoration: none;
-      backdrop-filter: blur(12px);
-      transition: 0.25s;
-    }
-    .btn-glass:hover { border-color: var(--gold-light); color: var(--gold-light); background: rgba(234,179,8,0.08); }
-
-    .stats-strip {
-      display: flex;
-      gap: 28px;
-      flex-wrap: wrap;
-      padding-top: 14px;
-      border-top: 1px solid rgba(255,255,255,0.07);
-    }
-    .stat strong { display: block; font-size: 1.25rem; color: var(--gold-light); }
-    .stat span { font-size: 0.82rem; color: var(--muted); }
-
-    /* 3D Luxury Phone */
-    .phone-wrap { perspective: 1400px; display: flex; justify-content: center; }
-    .phone-3d {
-      width: 300px;
-      min-height: 575px;
-      border-radius: 46px;
-      background: linear-gradient(165deg, #102b24 0%, #061310 60%, #030908 100%);
-      border: 3px solid rgba(253, 224, 71, 0.35);
-      box-shadow: 0 35px 80px rgba(0,0,0,0.8), 0 0 60px rgba(16,185,129,0.22), inset 0 0 25px rgba(255,255,255,0.04);
-      padding: 18px;
-      transform-style: preserve-3d;
-      transition: transform 0.16s ease-out;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
-    }
-    .island {
-      width: 104px; height: 24px;
-      background: #020504;
-      border-radius: 20px;
-      margin: 0 auto 4px;
-      border: 1px solid rgba(255,255,255,0.06);
-    }
-    .p-widget {
-      background: rgba(255,255,255,0.045);
-      border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 22px;
-      padding: 14px;
+      align-items: center;
       text-align: center;
-      transform: translateZ(35px);
-    }
-    .p-clock { font-size: 2rem; font-weight: 900; color: var(--gold-light); letter-spacing: 1px; }
-    .p-hijri { font-size: 0.82rem; color: #6ee7b7; margin-top: 2px; }
-
-    /* Interactive Tasbih Ring */
-    .tasbih-panel {
-      transform: translateZ(55px);
-      background: linear-gradient(155deg, rgba(16,185,129,0.16), rgba(245,158,11,0.09));
-      border: 1px solid rgba(253,224,71,0.28);
-      border-radius: 26px;
-      padding: 18px 14px;
-      text-align: center;
-    }
-    .zekr-title { font-family: 'Amiri', serif; font-size: 1.35rem; color: var(--gold-light); margin-bottom: 10px; }
-    .ring-btn {
-      position: relative;
-      width: 112px; height: 112px;
-      margin: 0 auto 10px;
-      cursor: pointer;
-      user-select: none;
-      -webkit-tap-highlight-color: transparent;
-    }
-    .ring-btn svg { width: 112px; height: 112px; transform: rotate(-90deg); }
-    .ring-bg { fill: none; stroke: rgba(255,255,255,0.1); stroke-width: 7; }
-    .ring-fg {
-      fill: none; stroke: url(#goldGrad); stroke-width: 7;
-      stroke-linecap: round;
-      stroke-dasharray: 295;
-      stroke-dashoffset: 295;
-      transition: stroke-dashoffset 0.25s ease;
-    }
-    .ring-count {
-      position: absolute; inset: 0;
-      display: grid; place-items: center;
-      font-size: 1.9rem; font-weight: 900; color: #fff;
-      transition: transform 0.1s;
-    }
-    .ring-btn:active .ring-count { transform: scale(0.88); }
-    .tasbih-actions { display: flex; justify-content: center; gap: 16px; }
-    .mini-btn {
-      background: rgba(255,255,255,0.07);
-      border: 1px solid rgba(255,255,255,0.12);
-      color: var(--muted);
-      padding: 4px 12px;
-      border-radius: 10px;
-      font-size: 0.78rem;
-      cursor: pointer;
-      transition: 0.2s;
-    }
-    .mini-btn:hover { color: #fff; border-color: var(--gold-light); }
-
-    .ayah-mini {
-      font-family: 'Amiri', serif;
-      font-size: 0.98rem;
-      color: #cbd5e1;
-      text-align: center;
-      padding: 10px 12px;
-      border-radius: 16px;
-      background: rgba(0,0,0,0.28);
-      transform: translateZ(25px);
+      transform: translate(-50%, -50%);
     }
 
-    /* Sections */
-    .section-head { text-align: center; margin-bottom: 44px; }
-    .pill {
-      display: inline-block;
-      padding: 5px 14px;
-      border-radius: 999px;
-      background: rgba(234,179,8,0.12);
-      border: 1px solid rgba(234,179,8,0.3);
-      color: var(--gold-light);
-      font-size: 0.82rem;
-      font-weight: 700;
-      margin-bottom: 12px;
-    }
-    .section-head h2 { font-size: clamp(1.8rem, 3.8vw, 2.6rem); font-weight: 900; margin-bottom: 10px; }
-    .section-head p { color: var(--muted); }
-
-    /* Bento Grid */
-    .bento {
-      display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 20px;
-      padding-bottom: 90px;
-      perspective: 1200px;
-    }
-    .b-card {
-      position: relative;
-      background: var(--card);
-      border: 1px solid var(--card-border);
-      border-radius: 26px;
-      padding: 28px;
-      backdrop-filter: blur(18px);
-      transform-style: preserve-3d;
-      transition: transform 0.16s ease-out, border-color 0.3s;
-      overflow: hidden;
-    }
-    .b-card::before {
-      content: "";
-      position: absolute; inset: 0;
-      background: radial-gradient(320px circle at var(--x, 50%) var(--y, 50%), rgba(253,224,71,0.14), transparent 70%);
-      opacity: 0; transition: opacity 0.3s; pointer-events: none;
-    }
-    .b-card:hover { border-color: rgba(253,224,71,0.4); }
-    .b-card:hover::before { opacity: 1; }
-    .span-7 { grid-column: span 7; }
-    .span-5 { grid-column: span 5; }
-    .span-4 { grid-column: span 4; }
-    .b-icon {
-      width: 52px; height: 52px;
-      border-radius: 16px;
-      background: rgba(16,185,129,0.14);
-      border: 1px solid rgba(16,185,129,0.3);
-      display: grid; place-items: center;
-      font-size: 1.6rem;
-      margin-bottom: 16px;
-      transform: translateZ(30px);
-    }
-    .b-card h3 { font-size: 1.3rem; color: var(--gold-light); margin-bottom: 10px; transform: translateZ(24px); }
-    .b-card p { color: var(--muted); line-height: 1.75; font-size: 0.96rem; transform: translateZ(16px); }
-
-    /* Animated Audio Waves */
-    .waves { display: flex; align-items: flex-end; gap: 5px; height: 28px; margin-top: 18px; transform: translateZ(20px); }
-    .waves span {
-      width: 5px; border-radius: 99px;
-      background: linear-gradient(to top, #10b981, #fde047);
-      animation: wave 1.1s infinite ease-in-out alternate;
-    }
-    .waves span:nth-child(2) { animation-delay: 0.15s; }
-    .waves span:nth-child(3) { animation-delay: 0.3s; }
-    .waves span:nth-child(4) { animation-delay: 0.45s; }
-    .waves span:nth-child(5) { animation-delay: 0.6s; }
-    @keyframes wave { from { height: 6px; } to { height: 28px; } }
-
-    /* Screenshots Gallery */
-    .shots-track {
+    .chip-inner {
       display: flex;
-      gap: 24px;
-      overflow-x: auto;
-      padding: 16px 8px 34px;
-      scroll-snap-type: x mandatory;
-      perspective: 1200px;
-      margin-bottom: 70px;
+      flex-direction: column;
+      align-items: center;
+      opacity: 0;
+      transform: scale(0.72);
+      transition: opacity 0.5s cubic-bezier(.25, .1, .25, 1), transform 0.7s cubic-bezier(.3, 0, .15, 1);
     }
-    .shot-card {
-      flex: 0 0 235px;
-      scroll-snap-align: center;
-      border-radius: 28px;
-      padding: 10px;
-      background: linear-gradient(160deg, rgba(16,185,129,0.22), rgba(234,179,8,0.12));
-      border: 2px solid rgba(253,224,71,0.28);
-      box-shadow: 0 20px 45px rgba(0,0,0,0.6);
-      cursor: pointer;
-      transform-style: preserve-3d;
-    }
-    .shot-card img { width: 100%; height: 470px; object-fit: cover; border-radius: 20px; display: block; }
 
-    /* Install Steps */
-    .steps {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-      padding-bottom: 90px;
+    .ingr-layer.on .chip-inner {
+      opacity: 1;
+      transform: scale(1);
     }
-    .step {
-      background: var(--card);
-      border: 1px solid var(--card-border);
-      border-radius: 22px;
-      padding: 24px;
-      text-align: center;
-    }
-    .step-num {
-      width: 42px; height: 42px;
+
+    .chip-circle {
+      width: var(--chip-d, 96px);
+      height: var(--chip-d, 96px);
       border-radius: 50%;
-      background: linear-gradient(135deg, #fde047, #f59e0b);
-      color: #030807;
-      font-weight: 900;
-      display: grid; place-items: center;
-      margin: 0 auto 14px;
+      background: var(--bg);
+      border: 1px solid var(--hairline);
+      box-shadow: 0 10px 24px rgba(42, 33, 24, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18%;
+      color: var(--gold);
     }
 
-    /* Reveal Animation */
-    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .chip-circle svg {
+      width: 100%;
+      height: 100%;
+    }
 
-    /* Lightbox & Toast */
-    #lightbox {
-      position: fixed; inset: 0;
-      background: rgba(2, 7, 6, 0.94);
-      backdrop-filter: blur(12px);
-      display: none; align-items: center; justify-content: center;
-      z-index: 1000; padding: 20px;
+    .chip-name {
+      margin-top: 10px;
+      font-weight: 700;
+      font-size: clamp(12px, calc(19 * var(--c)), 21px);
+      color: var(--ink);
+      white-space: nowrap;
     }
-    #lightbox.open { display: flex; }
-    #lightbox img { max-width: 92vw; max-height: 88vh; border-radius: 22px; border: 2px solid rgba(253,224,71,0.5); }
-    #lightbox-close {
-      position: absolute; top: 20px; left: 24px;
-      width: 46px; height: 46px; border-radius: 50%;
-      border: none; background: rgba(255,255,255,0.12);
-      color: #fff; font-size: 1.4rem; cursor: pointer;
-    }
-    #toast {
-      position: fixed; bottom: 26px; left: 50%;
-      transform: translateX(-50%) translateY(120px);
-      background: #065f46; border: 1px solid #10b981;
-      color: #fff; padding: 14px 28px; border-radius: 16px;
-      font-weight: 700; box-shadow: 0 15px 40px rgba(0,0,0,0.6);
-      transition: transform 0.35s cubic-bezier(0.22,1,0.36,1); z-index: 999;
-    }
-    #toast.show { transform: translateX(-50%) translateY(0); }
 
-    footer {
+    .chip-desc {
+      margin-top: 2px;
+      font-size: clamp(10.5px, calc(15 * var(--c)), 17px);
+      color: var(--ink-soft);
+      line-height: 1.35;
+      max-width: 180px;
+    }
+
+    /* 3. Benefits Panel Layer */
+    .bene-layer {
+      background: var(--bg3);
+      z-index: 4;
+      transform: translateY(100%);
+    }
+
+    .rows {
+      position: absolute;
+      display: flex;
+      flex-direction: column;
+      gap: clamp(14px, calc(32 * var(--c)), 38px);
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, calc(22 * var(--c)), 28px);
+      opacity: 0;
+      transform: translateX(-50px);
+      transition: opacity 0.6s cubic-bezier(.25, .1, .25, 1), transform 0.95s cubic-bezier(.3, 0, .05, 1);
+    }
+
+    .bene-layer.on .row {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .bene-layer.on .row:nth-child(2) { transition-delay: 0.12s; }
+    .bene-layer.on .row:nth-child(3) { transition-delay: 0.24s; }
+
+    .row-thumb {
+      flex-shrink: 0;
+      width: clamp(48px, calc(84 * var(--c)), 94px);
+      height: clamp(48px, calc(84 * var(--c)), 94px);
+      border-radius: 50%;
+      background: var(--bg);
+      border: 1px solid var(--hairline);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      color: var(--gold);
+      box-shadow: 0 8px 20px rgba(42, 33, 24, 0.06);
+    }
+
+    .row-text h3 {
+      font-family: 'Amiri', serif;
+      font-size: clamp(17px, calc(25 * var(--c)), 28px);
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+
+    .row-text p {
+      margin-top: 4px;
+      font-size: clamp(12px, calc(16 * var(--c)), 18px);
+      color: var(--ink-soft);
+      line-height: 1.5;
+      max-width: 340px;
+    }
+
+    /* 4. Final Dark Scene Layer */
+    .scene-layer {
+      background: radial-gradient(circle at 50% 65%, #2D382D 0%, var(--dark) 75%);
+      z-index: 7;
+      transform: translateY(100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .pedestal {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: clamp(180px, calc(260 * var(--c)), 320px);
+      height: 18px;
+      border-radius: 50%;
+      background: radial-gradient(ellipse at center, rgba(199, 154, 103, 0.45) 0%, rgba(199, 154, 103, 0.05) 70%, transparent 100%);
+      pointer-events: none;
+    }
+
+    .cta {
+      position: relative;
+      z-index: 10;
       text-align: center;
-      padding: 32px 0;
-      border-top: 1px solid rgba(255,255,255,0.07);
-      color: var(--muted);
-      font-size: 0.92rem;
+      color: var(--light);
+      padding: 0 20px;
     }
 
-    @media (max-width: 900px) {
-      .hero { grid-template-columns: 1fr; text-align: center; padding-top: 16px; }
-      .hero p { margin: 0 auto 28px; }
-      .cta-row, .stats-strip { justify-content: center; }
-      .span-7, .span-5, .span-4 { grid-column: span 12; }
-      .steps { grid-template-columns: 1fr; }
-      .nav-links a:not(.nav-cta) { display: none; }
+    .cta h2 {
+      font-family: 'Amiri', serif;
+      font-weight: 700;
+      font-size: clamp(24px, calc(42 * var(--c)), 48px);
+      line-height: 1.4;
+      letter-spacing: 0.02em;
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.9s ease, transform 1s cubic-bezier(.22, 1, .36, 1);
+    }
+
+    .scene-layer.on .cta h2 {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .cta-btn {
+      display: inline-block;
+      margin-top: clamp(18px, calc(28 * var(--c)), 34px);
+      padding: 0.7em 2.4em;
+      border: 1px solid rgba(246, 238, 226, 0.7);
+      border-radius: 999px;
+      color: var(--light);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: clamp(13px, calc(16 * var(--c)), 18px);
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.9s ease 0.15s, transform 1s cubic-bezier(.22, 1, .36, 1) 0.15s, background 0.3s ease, color 0.3s ease;
+    }
+
+    .scene-layer.on .cta-btn {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .cta-btn:hover {
+      background: var(--light);
+      color: var(--dark);
+    }
+
+    /* Pinned Central Emblem (Arch & Lantern / Quran Crest) */
+    .pinned-emblem {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 8;
+      pointer-events: none;
+      transform-origin: 50% 100%;
+      filter: drop-shadow(0 20px 28px rgba(42, 33, 24, 0.2));
+      will-change: transform, opacity;
+    }
+
+    html.intro .pinned-emblem {
+      opacity: 0;
+    }
+
+    /* Scroll / Swipe Hint */
+    .hint {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 25;
+      font-size: 12px;
+      color: var(--ink-soft);
+      opacity: 0.75;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: opacity 0.4s ease, color 0.4s ease;
+      pointer-events: none;
+    }
+
+    .hint.light {
+      color: var(--light);
+    }
+
+    /* Dots indicator */
+    .dots {
+      position: fixed;
+      left: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 25;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: rgba(42, 33, 24, 0.25);
+      transition: transform 0.3s ease, background 0.3s ease;
+      cursor: pointer;
+    }
+
+    .dot.active {
+      background: var(--gold);
+      transform: scale(1.45);
+    }
+
+    .dots.light .dot {
+      background: rgba(246, 238, 226, 0.3);
+    }
+
+    .dots.light .dot.active {
+      background: var(--light);
     }
   </style>
-  <link rel="icon" href="app-icon.jpg">
-  <link rel="apple-touch-icon" href="app-icon.jpg">
-  <meta property="og:image" content="app-icon.jpg">
-<!-- DARB_PRO_HEAD_START -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
-<style id="darb-pro-styles">
-  /* 1. خلفية زخرفية إسلامية خفيفة وإضاءة ذهبية */
-  body {
-    position: relative;
-    background-image:
-      radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.14), transparent 55%),
-      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23d4af37' stroke-opacity='0.06' stroke-width='1'%3E%3Cpath d='M40 0L80 40L40 80L0 40Z'/%3E%3Ccircle cx='40' cy='40' r='16'/%3E%3C/g%3E%3C/svg%3E");
-  }
-  /* خط زخرفي ذهبي للعنوان الرئيسي */
-  h1, .brand-name {
-    font-family: 'Aref Ruqaa', serif !important;
-    background: linear-gradient(135deg, #f9e596 0%, #d4af37 50%, #b8860b 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    filter: drop-shadow(0 2px 10px rgba(212, 175, 55, 0.25));
-  }
-  /* 2. أيقونات المميزات SVG ذهبية داخل دوائر زجاجية */
-  .b-icon {
-    display: inline-flex !important;
-    align-items: center;
-    justify-content: center;
-    width: 52px;
-    height: 52px;
-    border-radius: 16px;
-    background: rgba(212, 175, 55, 0.1) !important;
-    border: 1px solid rgba(212, 175, 55, 0.28);
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
-    color: #e6c35c;
-    margin-bottom: 12px;
-  }
-  .b-icon svg { width: 26px; height: 26px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-  /* 3. برواز موبايل احترافي للسكرين شوتس */
-  .rm-shot-card {
-    position: relative;
-    padding: 10px 8px 12px !important;
-    background: linear-gradient(145deg, #1b2420, #0d1310) !important;
-    border: 2px solid rgba(212, 175, 55, 0.3) !important;
-    border-radius: 26px !important;
-    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), inset 0 0 0 2px #050807 !important;
-    transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease !important;
-  }
-  .rm-shot-card::before {
-    content: "";
-    display: block;
-    width: 44px;
-    height: 4px;
-    background: rgba(255, 255, 255, 0.16);
-    border-radius: 99px;
-    margin: 0 auto 8px;
-  }
-  .rm-shot-card img {
-    border-radius: 18px !important;
-    display: block;
-  }
-  .rm-shot-card:hover {
-    transform: translateY(-8px) scale(1.02) !important;
-    border-color: rgba(212, 175, 55, 0.75) !important;
-    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.55), 0 0 24px rgba(212, 175, 55, 0.18) !important;
-  }
-  /* 4. شريط الثقة والخصوصية + البادج الحية + التاريخ الهجري */
-  .darb-meta-wrap {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
-    margin: 18px auto 6px;
-    max-width: 680px;
-  }
-  .darb-live-row {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px;
-  }
-  .darb-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 6px 14px;
-    border-radius: 999px;
-    font-size: 0.85rem;
-    background: rgba(16, 46, 35, 0.75);
-    border: 1px solid rgba(212, 175, 55, 0.35);
-    color: #f3e2a9;
-    backdrop-filter: blur(8px);
-  }
-  .darb-dot {
-    width: 8px; height: 8px; border-radius: 50%;
-    background: #22c55e;
-    box-shadow: 0 0 8px #22c55e;
-  }
-  .darb-trust-bar {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px 18px;
-    font-size: 0.84rem;
-    color: rgba(240, 245, 242, 0.85);
-  }
-  .darb-trust-item {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-  }
-  .darb-trust-item svg { width: 15px; height: 15px; stroke: #d4af37; fill: none; stroke-width: 2; }
-</style>
-<!-- DARB_PRO_HEAD_END -->
-<!-- DARB_RAMADAN_HEAD_START -->
-<style id="darb-ramadan-styles">
-  .darb-ramadan-card {
-    margin: 20px auto 10px;
-    max-width: 520px;
-    padding: 18px 20px;
-    border-radius: 22px;
-    background: linear-gradient(145deg, rgba(14, 48, 36, 0.85), rgba(8, 26, 20, 0.92));
-    border: 1px solid rgba(212, 175, 55, 0.4);
-    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35), inset 0 0 24px rgba(212, 175, 55, 0.06);
-    backdrop-filter: blur(10px);
-    text-align: center;
-  }
-  .darb-ramadan-title {
-    font-size: 1rem;
-    font-weight: 700;
-    color: #f3d986;
-    margin-bottom: 14px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-  }
-  .darb-ramadan-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
-    direction: rtl;
-  }
-  .darb-ramadan-box {
-    background: rgba(212, 175, 55, 0.08);
-    border: 1px solid rgba(212, 175, 55, 0.25);
-    border-radius: 14px;
-    padding: 10px 6px;
-  }
-  .darb-ramadan-num {
-    font-size: 1.55rem;
-    font-weight: 800;
-    line-height: 1.1;
-    background: linear-gradient(180deg, #fff1b8, #d4af37);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    font-variant-numeric: tabular-nums;
-  }
-  .darb-ramadan-lbl {
-    font-size: 0.78rem;
-    color: rgba(240, 245, 242, 0.8);
-    margin-top: 4px;
-  }
-  .darb-ramadan-msg {
-    font-size: 1.15rem;
-    font-weight: 700;
-    color: #f9e596;
-    padding: 8px 0;
-  }
-</style>
-<!-- DARB_RAMADAN_HEAD_END -->
 </head>
 <body>
-  <div class="aurora">
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
-  </div>
-  <div class="geo-pattern"></div>
-  <canvas id="stars"></canvas>
-
-  <div class="container">
-    <header>
-      <nav>
-        <a href="#" class="brand">
-          <span class="brand-icon" style="padding:0;overflow:hidden;"><img src="app-icon.jpg" alt="درب المسلم" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block;"></span>
-          <span>درب المسلم</span>
-        </a>
-        <div class="nav-links">
-          <a href="#features">المميزات</a>
-          <a href="#install">طريقة التثبيت</a>
-          <a class="nav-cta" href="https://github.com/sonjinwoo10s-hash/-/releases/latest/download/rafiq-al-muslim.apk" download="rafiq-al-muslim.apk">تحميل الآن</a>
-        </div>
-      </nav>
-    </header>
-
-    <section class="hero">
-      <div>
-        <div class="live-pill"><span class="dot"></span> متاح الآن • تحديث تلقائي لأحدث إصدار</div>
-        <h1>تجربة إيمانية <span class="shine">متكاملة وسلسة</span> بدون إنترنت</h1>
-        <p>مواقيت صلاة دقيقة حسب موقعك، أذان بأعذب الأصوات، أذكار الصباح والمساء، ومصحف وتفسير يعملون بكفاءة عالية في كل وقت ومكان.</p>
-        <div class="cta-row">
-          <a class="btn-primary dl-trigger" href="https://github.com/sonjinwoo10s-hash/-/releases/latest/download/rafiq-al-muslim.apk" download="rafiq-al-muslim.apk">
-            ⬇️ تحميل التطبيق للأندرويد (APK)
-          </a>
-          <a class="btn-glass" href="#features">استكشف المميزات</a>
-        </div>
-        <div class="stats-strip">
-          <div class="stat"><strong>100% مجاني</strong><span>بدون إعلانات مزعجة</span></div>
-          <div class="stat"><strong>أوفلاين بالكامل</strong><span>القرآن والأذكار والتفسير</span></div>
-          <div class="stat"><strong>تحديث تلقائي</strong><span>أحدث نسخة دائماً</span></div>
-        </div>
+  <div class="stage" id="stage">
+    <nav id="nav">
+      <div class="brand" style="font-family: 'Amiri', serif; font-size: 1.25em;">درب المسلم</div>
+      <div class="nav-links">
+        <a data-go="0" class="active">الرئيسية</a>
+        <a data-go="1">الأقسام</a>
+        <a data-go="2">المميزات</a>
+        <a data-go="3">ابدأ الآن</a>
       </div>
+    </nav>
 
-      <div class="phone-wrap">
-        <div class="phone-3d tilt-el" id="phone3d">
-          <div>
-            <div class="island"></div>
-            <div class="p-widget">
-              <div class="p-clock" id="liveClock">--:--</div>
-              <div class="p-hijri" id="hijriDate">جاري تحميل التاريخ الهجري...</div>
-            </div>
-          </div>
-
-          <div class="tasbih-panel">
-            <div class="zekr-title" id="zekrText">سبحان الله</div>
-            <div class="ring-btn" id="tasbihBtn" title="اضغط للتسبيح">
-              <svg viewBox="0 0 112 112">
-                <defs>
-                  <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#10b981"/>
-                    <stop offset="100%" stop-color="#fde047"/>
-                  </linearGradient>
-                </defs>
-                <circle class="ring-bg" cx="56" cy="56" r="47"/>
-                <circle class="ring-fg" id="ringFg" cx="56" cy="56" r="47"/>
-              </svg>
-              <div class="ring-count" id="tasbihCount">0</div>
-            </div>
-            <div class="tasbih-actions">
-              <button class="mini-btn" id="nextZekr">تغيير الذكر</button>
-              <button class="mini-btn" id="resetBtn">تصفير</button>
-            </div>
-          </div>
-
-          <div class="ayah-mini">﴿ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="features" class="reveal">
-      <div class="section-head">
-        <span class="pill">لماذا درب المسلم؟</span>
-        <h2>كل ما تحتاجه في تطبيق واحد</h2>
-        <p>مصمم بعناية ليجمع بين السرعة، الدقة، والجمال البصري</p>
-      </div>
-
-      <div class="bento">
-        <div class="b-card tilt-el span-7">
-          <div class="b-icon">🕌</div>
-          <h3>مواقيت الصلاة والأذان بدقة فائقة</h3>
-          <p>تحديد تلقائي لموقعك الجغرافي مع تنبيهات ذكية قبل الأذان، ومكتبة مختارة من أعذب أصوات المؤذنين تعمل في الخلفية بدون توقف.</p>
-          <div class="waves"><span></span><span></span><span></span><span></span><span></span></div>
-        </div>
-
-        <div class="b-card tilt-el span-5">
-          <div class="b-icon">📖</div>
-          <h3>القرآن والتفسير أوفلاين</h3>
-          <p>قراءة مريحة للعين مع إمكانية تحميل التفسير والأحاديث والعمل بدون إنترنت تماماً في أي وقت.</p>
-        </div>
-
-        <div class="b-card tilt-el span-4">
-          <div class="b-icon">📊</div>
-          <h3>متابعة الصلوات والقضاء</h3>
-          <p>سجّل صلواتك اليومية والسنن وتابع تقدمك بانتظام مع حفظ تلقائي لبياناتك.</p>
-        </div>
-
-        <div class="b-card tilt-el span-4">
-          <div class="b-icon">📱</div>
-          <h3>ويدجت للشاشة الرئيسية</h3>
-          <p>اعرف موعد الصلاة القادمة والوقت المتبقي مباشرة من شاشة هاتفك دون فتح التطبيق.</p>
-        </div>
-
-        <div class="b-card tilt-el span-4">
-          <div class="b-icon">⚡</div>
-          <h3>خفيف وسريع ومجاني</h3>
-          <p>حجم صغير وأداء سلس على مختلف أجهزة الأندرويد مع تحديثات مستمرة وتحسينات دائمة.</p>
-        </div>
-      </div>
-    </section>
-
-    
-<style>
-  #screenshots { max-width: 1100px; margin: 48px auto; padding: 0 20px; direction: rtl; }
-  #screenshots .rm-shots-track {
-    display: flex; gap: 16px; overflow-x: auto; padding: 12px 4px 20px;
-    scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
-  }
-  #screenshots .rm-shot-card {
-    flex: 0 0 320px; border-radius: 16px; overflow: hidden;
-    border: 1px solid rgba(212, 175, 55, 0.35); background: #071c15;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.35); scroll-snap-align: center;
-  }
-  #screenshots .rm-shot-card img { width: 100%; height: auto; display: block; }
-</style>
-<section id="screenshots">
-  <div class="section-head" style="text-align:center; margin-bottom:20px;">
-    <span class="pill">شكل التطبيق</span>
-    <h2>لقطات من داخل التطبيق</h2>
-  </div>
-  <div class="rm-shots-track">
-    <div class="rm-shot-card"><img src="screenshots/1.jpg" alt="مواقيت الصلاة" loading="lazy"></div>
-    <div class="rm-shot-card"><img src="screenshots/2.jpg" alt="المصحف الشريف" loading="lazy"></div>
-    <div class="rm-shot-card"><img src="screenshots/3.jpg" alt="مكتبة قراء القرآن الكريم" loading="lazy"></div>
-    <div class="rm-shot-card"><img src="screenshots/4.jpg" alt="الأذكار والأدعية" loading="lazy"></div>
-    <div class="rm-shot-card"><img src="screenshots/5.jpg" alt="السبحة الإلكترونية" loading="lazy"></div>
-    <div class="rm-shot-card"><img src="screenshots/6.jpg" alt="الأحاديث النبوية أوفلاين" loading="lazy"></div>
-    <div class="rm-shot-card"><img src="screenshots/7.jpg" alt="اتجاه القبلة والإعدادات" loading="lazy"></div>
-  </div>
-</section>
-
-<section id="install" class="reveal">
-      <div class="section-head">
-        <span class="pill">تثبيت في ثوانٍ</span>
-        <h2>طريقة التثبيت على الأندرويد</h2>
-      </div>
-      <div class="steps">
-        <div class="step">
-          <div class="step-num">1</div>
-          <h3>اضغط تحميل التطبيق</h3>
-          <p style="color:var(--muted); margin-top:8px;">سيبدأ تنزيل أحدث نسخة من ملف APK مباشرة على جهازك.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">2</div>
-          <h3>افتح الملف</h3>
-          <p style="color:var(--muted); margin-top:8px;">اضغط على الملف من شريط الإشعارات واسمح بالتثبيت من المتصفح إن طُلب منك.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">3</div>
-          <h3>ابدأ الاستخدام</h3>
-          <p style="color:var(--muted); margin-top:8px;">فعّل الموقع وإشعارات الأذان واستمتع بتطبيق درب المسلم.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Windows Desktop Version Section -->
-<section id="windows-download" dir="rtl" style="max-width:820px;margin:32px auto;padding:24px;border-radius:18px;background:linear-gradient(135deg,#0b2e23,#124736);color:#f5f5f5;border:1px solid rgba(212,175,55,0.4);font-family:'Segoe UI',Tahoma,sans-serif;box-shadow:0 10px 28px rgba(0,0,0,0.3);">
-  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px;">
-    <h2 style="margin:0;color:#e5c158;font-size:1.45rem;">💻 نسخة الويندوز (Windows 10 / 11)</h2>
-    <span style="background:rgba(212,175,55,0.18);color:#e5c158;padding:4px 12px;border-radius:20px;font-size:0.85rem;font-weight:700;">الإصدار 1.0.0 • MSI</span>
-  </div>
-  <p style="margin:0 0 18px;line-height:1.8;color:#d5ebe3;">
-    برنامج سطح مكتب خفيف واحترافي يعمل في الخلفية جنب الساعة ويؤذّن تلقائياً في مواعيد الصلاة، مع المصحف الشريف والأذكار والأحاديث ومكتبة المؤذنين.
-  </p>
-
-  <div style="background:rgba(0,0,0,0.28);border:1px solid rgba(255,255,255,0.12);border-radius:14px;padding:18px;margin-bottom:20px;">
-    <strong style="display:block;color:#e5c158;margin-bottom:14px;font-size:1.05rem;">📋 خطوات التثبيت بالصور (اقرأها قبل التحميل):</strong>
-
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;">
-      <!-- Step 1 Visual -->
-      <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:12px;">
-        <div style="font-weight:700;color:#e5c158;margin-bottom:8px;font-size:0.9rem;">1. اضغط «معلومات إضافية»</div>
-        <svg viewBox="0 0 260 155" width="100%" style="border-radius:8px;display:block;margin-bottom:8px;">
-          <rect width="260" height="155" fill="#005a9e" rx="6"/>
-          <text x="242" y="28" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="end">قام Windows بحماية الكمبيوتر</text>
-          <text x="242" y="48" fill="#d9ecff" font-size="9.5" text-anchor="end">منع SmartScreen تشغيل تطبيق غير معروف</text>
-          <rect x="132" y="60" width="112" height="24" fill="rgba(255,215,0,0.18)" stroke="#ffd700" stroke-width="2" rx="4"/>
-          <text x="188" y="76" fill="#ffffff" font-size="11" text-decoration="underline" text-anchor="middle" font-weight="bold">معلومات إضافية (More info)</text>
-          <rect x="18" y="114" width="90" height="26" fill="rgba(255,255,255,0.2)" rx="3"/>
-          <text x="63" y="131" fill="#ffffff" font-size="10.5" text-anchor="middle">عدم التشغيل</text>
-        </svg>
-        <p style="margin:0;font-size:0.83rem;color:#cfe4dc;line-height:1.6;">عند فتح ملف التثبيت، لو ظهرت الشاشة الزرقاء اضغط على <strong>معلومات إضافية (More info)</strong>.</p>
-      </div>
-
-      <!-- Step 2 Visual -->
-      <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:12px;">
-        <div style="font-weight:700;color:#e5c158;margin-bottom:8px;font-size:0.9rem;">2. اضغط «التشغيل على أي حال»</div>
-        <svg viewBox="0 0 260 155" width="100%" style="border-radius:8px;display:block;margin-bottom:8px;">
-          <rect width="260" height="155" fill="#005a9e" rx="6"/>
-          <text x="242" y="28" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="end">قام Windows بحماية الكمبيوتر</text>
-          <text x="242" y="52" fill="#d9ecff" font-size="9.5" text-anchor="end">التطبيق: RafiqAlMuslim-Setup.msi</text>
-          <text x="242" y="68" fill="#d9ecff" font-size="9.5" text-anchor="end">الناشر: ناشر غير معروف</text>
-          <rect x="112" y="110" width="132" height="30" fill="#10b981" stroke="#ffd700" stroke-width="2" rx="4"/>
-          <text x="178" y="129" fill="#ffffff" font-size="10.5" font-weight="bold" text-anchor="middle">التشغيل على أي حال (Run anyway)</text>
-          <rect x="16" y="112" width="84" height="26" fill="rgba(255,255,255,0.2)" rx="3"/>
-          <text x="58" y="129" fill="#ffffff" font-size="10" text-anchor="middle">عدم التشغيل</text>
-        </svg>
-        <p style="margin:0;font-size:0.83rem;color:#cfe4dc;line-height:1.6;">هيظهر زر جديد بالأسفل، اضغط <strong>التشغيل على أي حال (Run anyway)</strong> لبدء التثبيت.</p>
-      </div>
-
-      <!-- Step 3 Visual -->
-      <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:12px;">
-        <div style="font-weight:700;color:#e5c158;margin-bottom:8px;font-size:0.9rem;">3. تثبيت وتشغيل جنب الساعة</div>
-        <svg viewBox="0 0 260 155" width="100%" style="border-radius:8px;display:block;margin-bottom:8px;">
-          <rect width="260" height="155" fill="#102921" rx="6"/>
-          <rect x="20" y="16" width="220" height="84" fill="#183d31" stroke="#d4af37" stroke-width="1" rx="6"/>
-          <text x="130" y="44" fill="#e5c158" font-size="12" font-weight="bold" text-anchor="middle">Darb Al-Muslim Setup</text>
-          <rect x="75" y="62" width="110" height="24" fill="#d4af37" rx="4"/>
-          <text x="130" y="78" fill="#071310" font-size="11" font-weight="bold" text-anchor="middle">Next ← Install</text>
-          <rect x="0" y="122" width="260" height="33" fill="#0b1512"/>
-          <circle cx="38" cy="138" r="10" fill="#0f4c3a" stroke="#e5c158" stroke-width="1.5"/>
-          <text x="38" y="142" fill="#e5c158" font-size="11" text-anchor="middle">☪</text>
-          <text x="145" y="142" fill="#9cb3ab" font-size="9.5" text-anchor="middle">يعمل تلقائياً في الخلفية جنب الساعة</text>
-        </svg>
-        <p style="margin:0;font-size:0.83rem;color:#cfe4dc;line-height:1.6;">اضغط <strong>Next ← Install</strong> ليكتمل التثبيت، وسيعمل البرنامج تلقائياً جنب الساعة.</p>
-      </div>
+    <div class="dots" id="dots">
+      <div class="dot active" data-go="0"></div>
+      <div class="dot" data-go="1"></div>
+      <div class="dot" data-go="2"></div>
+      <div class="dot" data-go="3"></div>
     </div>
-  </div>
 
-  <a href="https://github.com/sonjinwoo10s-hash/rafiq-al-muslim-windows/releases/latest/download/RafiqAlMuslim-Setup.msi" onclick="showToast()"
-     style="display:inline-block;background:#d4af37;color:#071310;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:12px;font-size:1.02rem;">
-     ⬇ تحميل درب المسلم للويندوز (.msi)
-  </a>
-</section>
+    <!-- Scene 0: Hero -->
+    <section class="layer hero-layer" id="heroLayer">
+      <div class="hero-bg-pattern"></div>
+      <h1 class="wordmark" id="wordmark">درب المسلم</h1>
+      <p class="hero-subtitle" id="heroSub">مواقيت الصلاة، الأذان، القرآن الكريم، والدورات العلمية في مكان واحد</p>
+    </section>
 
-<footer>
-      © 2026 تطبيق درب المسلم — صُمم بحب ليكون رفيقك في كل صلاة وذكر
-    </footer>
-  </div>
+    <!-- Scene 1: Features Ring -->
+    <section class="layer ingr-layer" id="ingrLayer">
+      <div class="chip" id="chip0">
+        <div class="chip-inner">
+          <div class="chip-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2L14.5 7H9.5L12 2Z"/><path d="M7 10H17V21H7V10Z"/><path d="M4 21H20"/><path d="M10 14H14V21H10V14Z"/></svg>
+          </div>
+          <div class="chip-name">الأذان والمواقيت</div>
+          <div class="chip-desc">أصوات نخبة المؤذنين وتنبيهات دقيقة</div>
+        </div>
+      </div>
 
-  <div id="lightbox">
-    <button id="lightbox-close" aria-label="إغلاق">✕</button>
-    <img id="lightbox-img" src="" alt="عرض الصورة">
+      <div class="chip" id="chip1">
+        <div class="chip-inner">
+          <div class="chip-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <div class="chip-name">القرآن الكريم</div>
+          <div class="chip-desc">مصحف كامل مع التفسير والتلاوات</div>
+        </div>
+      </div>
+
+      <div class="chip" id="chip2">
+        <div class="chip-inner">
+          <div class="chip-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <div class="chip-name">الدورات العلمية</div>
+          <div class="chip-desc">سلاسل شرعية وتربوية متجددة</div>
+        </div>
+      </div>
+
+      <div class="chip" id="chip3">
+        <div class="chip-inner">
+          <div class="chip-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          </div>
+          <div class="chip-name">اتجاه القبلة</div>
+          <div class="chip-desc">بوصلة دقيقة تحدد القبلة فوراً</div>
+        </div>
+      </div>
+
+      <div class="chip" id="chip4">
+        <div class="chip-inner">
+          <div class="chip-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </div>
+          <div class="chip-name">الأذكار والورد</div>
+          <div class="chip-desc">أذكار الصباح والمساء وعداد التسبيح</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scene 2: Benefits Panel -->
+    <section class="layer bene-layer" id="beneLayer">
+      <div class="rows" id="rowsBlock">
+        <div class="row">
+          <div class="row-thumb">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="row-text">
+            <h3>تجربة هادئة بلا إعلانات</h3>
+            <p>واجهة نقية مصممة للخشوع والتركيز دون أي نوافذ منبثقة أو تشتيت.</p>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="row-thumb">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+          </div>
+          <div class="row-text">
+            <h3>يعمل بدون إنترنت</h3>
+            <p>تصفح المصحف والأذكار والمكتبة المحفوظة في أي وقت حتى مع انقطاع الشبكة.</p>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="row-thumb">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+          </div>
+          <div class="row-text">
+            <h3>تحديثات سحابية مستمرة</h3>
+            <p>إضافة مستمرة لأصوات المؤذنين والدورات العلمية تلقائياً بضغطة زر.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scene 3: Final CTA Scene -->
+    <section class="layer scene-layer" id="sceneLayer">
+      <div class="cta" id="ctaBlock">
+        <h2>من القلب،<br>إلى درب الطاعة والعلم.</h2>
+        <a class="cta-btn" id="restartBtn">العودة للبداية</a>
+      </div>
+      <div class="pedestal" id="pedestal"></div>
+    </section>
+
+    <!-- Pinned Center Emblem (Islamic Arch & Lantern Illustration) -->
+    <div class="pinned-emblem" id="emblem">
+      <svg viewBox="0 0 320 380" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="archGrad" x1="160" y1="20" x2="160" y2="360" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#D9B382"/>
+            <stop offset="55%" stop-color="#B8864B"/>
+            <stop offset="100%" stop-color="#7D5629"/>
+          </linearGradient>
+          <linearGradient id="innerBg" x1="160" y1="45" x2="160" y2="345" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#2E3B32"/>
+            <stop offset="100%" stop-color="#19211B"/>
+          </linearGradient>
+          <radialGradient id="lanternGlow" cx="50%" cy="45%" r="45%">
+            <stop offset="0%" stop-color="#FFE8A3" stop-opacity="0.9"/>
+            <stop offset="55%" stop-color="#C79A67" stop-opacity="0.25"/>
+            <stop offset="100%" stop-color="#C79A67" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <!-- Outer Mihrab Arch -->
+        <path d="M40 356V165C40 96 105 44 160 18C215 44 280 96 280 165V356H40Z" fill="url(#innerBg)" stroke="url(#archGrad)" stroke-width="8"/>
+        <path d="M56 344V170C56 110 112 63 160 39C208 63 264 110 264 170V344H56Z" stroke="#E5C598" stroke-width="2" stroke-opacity="0.55"/>
+        <!-- Glow -->
+        <circle cx="160" cy="175" r="88" fill="url(#lanternGlow)"/>
+        <!-- Crescent & Star -->
+        <path d="M168 78A22 22 0 1 0 185 112A18 18 0 1 1 168 78Z" fill="#F4D59E"/>
+        <!-- Hanging Lantern -->
+        <line x1="160" y1="39" x2="160" y2="128" stroke="#E5C598" stroke-width="2.5"/>
+        <path d="M142 136L160 124L178 136H142Z" fill="#D9B382"/>
+        <rect x="140" y="136" width="40" height="58" rx="8" fill="#FFF3CC" stroke="#C79A67" stroke-width="3"/>
+        <path d="M136 194H184L174 206H146L136 194Z" fill="#B8864B"/>
+        <!-- Open Book / Quran at Base -->
+        <path d="M92 288C118 278 142 282 160 294C178 282 202 278 228 288V324C202 314 178 318 160 330C142 318 118 314 92 324V288Z" fill="#FAF4EC" stroke="#C79A67" stroke-width="3"/>
+        <line x1="160" y1="294" x2="160" y2="330" stroke="#B8864B" stroke-width="2.5"/>
+        <!-- Base Pedestal Line -->
+        <rect x="26" y="352" width="268" height="12" rx="6" fill="url(#archGrad)"/>
+      </svg>
+    </div>
+
+    <div class="hint" id="hint">اسحب لأعلى أو استخدم الأسهم للتنقل</div>
   </div>
-  <div id="toast">✅ بدأ تحميل أحدث إصدار من درب المسلم...</div>
 
   <script>
-    // Clock & Hijri Date
-    function updateTime() {
-      const now = new Date();
-      document.getElementById('liveClock').textContent =
-        now.toLocaleTimeString('ar-EG', { hour: '2-digit', minute: '2-digit' });
-      try {
-        document.getElementById('hijriDate').textContent =
-          new Intl.DateTimeFormat('ar-SA-u-ca-islamic', { day: 'numeric', month: 'long', year: 'numeric' }).format(now);
-      } catch {
-        document.getElementById('hijriDate').textContent = now.toLocaleDateString('ar-EG');
+    (() => {
+      const stage = document.getElementById('stage');
+      const nav = document.getElementById('nav');
+      const wordmark = document.getElementById('wordmark');
+      const heroSub = document.getElementById('heroSub');
+      const heroLayer = document.getElementById('heroLayer');
+      const ingrLayer = document.getElementById('ingrLayer');
+      const beneLayer = document.getElementById('beneLayer');
+      const sceneLayer = document.getElementById('sceneLayer');
+      const rowsBlock = document.getElementById('rowsBlock');
+      const ctaBlock = document.getElementById('ctaBlock');
+      const pedestal = document.getElementById('pedestal');
+      const emblem = document.getElementById('emblem');
+      const hint = document.getElementById('hint');
+      const dotsWrap = document.getElementById('dots');
+      const chips = [0, 1, 2, 3, 4].map(i => document.getElementById('chip' + i));
+      const navLinks = Array.from(nav.querySelectorAll('a[data-go]'));
+      const dotEls = Array.from(dotsWrap.querySelectorAll('.dot'));
+
+      const EMBLEM_RATIO = 380 / 320;
+      const BASE_W = 320;
+      emblem.style.width = BASE_W + 'px';
+      emblem.style.height = (BASE_W * EMBLEM_RATIO) + 'px';
+
+      let vw = window.innerWidth;
+      let vh = stage.clientHeight || window.innerHeight;
+      let c = 1;
+      let isPortrait = false;
+      let keys = [];
+      let state = 0;
+      let lockedUntil = 0;
+
+      // Tweening engine
+      const channels = {
+        emblem: { val: [0, 0, 240], segs: [] },
+        hero: { val: [1], segs: [] },
+        bene: { val: [0], segs: [] },
+        scene: { val: [0], segs: [] },
+        intro: { val: [0.26 * vh], segs: [] }
+      };
+
+      function cubicBezier(p1x, p1y, p2x, p2y) {
+        return function (t) {
+          if (t <= 0) return 0;
+          if (t >= 1) return 1;
+          const cx = 3 * p1x, bx = 3 * (p2x - p1x) - cx, ax = 1 - cx - bx;
+          const cy = 3 * p1y, by = 3 * (p2y - p1y) - cy, ay = 1 - cy - by;
+          let x = t;
+          for (let i = 0; i < 5; i++) {
+            const dx = ((ax * x + bx) * x + cx) * x - t;
+            const d = (3 * ax * x + 2 * bx) * x + cx;
+            if (Math.abs(d) < 1e-5) break;
+            x -= dx / d;
+          }
+          return ((ay * x + by) * x + cy) * x;
+        };
       }
-    }
-    updateTime();
-    setInterval(updateTime, 1000);
 
-    // Interactive Tasbih with 33-step Progress Ring
-    let count = 0, zIdx = 0;
-    const azkar = ['سبحان الله', 'الحمد لله', 'الله أكبر', 'أستغفر الله', 'لا إله إلا الله'];
-    const ringFg = document.getElementById('ringFg');
-    const countEl = document.getElementById('tasbihCount');
-    const zekrEl = document.getElementById('zekrText');
-    const circ = 295;
+      const EJ = cubicBezier(0.3, 0, 0.05, 1);
+      const EP = cubicBezier(0.3, 0, 0.15, 1);
+      const EY = cubicBezier(0.5, 0, 0.1, 1);
 
-    function renderTasbih() {
-      countEl.textContent = count;
-      zekrEl.textContent = azkar[zIdx];
-      const progress = (count % 33) / 33;
-      ringFg.style.strokeDashoffset = circ - (progress === 0 && count > 0 ? 1 : progress) * circ;
-    }
-    document.getElementById('tasbihBtn').addEventListener('click', () => {
-      count++;
-      if (count % 33 === 0) { zIdx = (zIdx + 1) % azkar.length; if (navigator.vibrate) navigator.vibrate([25, 40, 25]); }
-      else if (navigator.vibrate) navigator.vibrate(12);
-      renderTasbih();
-    });
-    document.getElementById('nextZekr').addEventListener('click', () => { zIdx = (zIdx + 1) % azkar.length; renderTasbih(); });
-    document.getElementById('resetBtn').addEventListener('click', () => { count = 0; renderTasbih(); });
+      function setTarget(chName, toArr, dur, easeFn, delay = 0) {
+        const ch = channels[chName];
+        const now = performance.now();
+        ch.segs = [{
+          from: [...ch.val],
+          to: [...toArr],
+          start: now + delay,
+          dur: Math.max(1, dur),
+          ease: easeFn
+        }];
+      }
 
-    // Download Toast - يظهر فقط عند بدء تحميل حقيقي
-function showToast() {
-  const t = document.getElementById('toast');
-  if (!t) return;
-  t.classList.add('show');
-  clearTimeout(t._hideTimer);
-  t._hideTimer = setTimeout(() => t.classList.remove('show'), 3600);
-}
-document.querySelectorAll('.dl-trigger').forEach(btn => {
-  btn.addEventListener('click', showToast);
-});
+      function snapChannel(chName, toArr) {
+        channels[chName].val = [...toArr];
+        channels[chName].segs = [];
+      }
 
-    // 3D Tilt + Spotlight
-    document.querySelectorAll('.tilt-el').forEach(el => {
-      const maxTilt = el.id === 'phone3d' ? 14 : 9;
-      el.addEventListener('mousemove', e => {
-        const r = el.getBoundingClientRect();
-        const x = e.clientX - r.left, y = e.clientY - r.top;
-        el.style.setProperty('--x', x + 'px');
-        el.style.setProperty('--y', y + 'px');
-        const ry = ((x / r.width) - 0.5) * maxTilt * 2;
-        const rx = (0.5 - (y / r.height)) * maxTilt * 2;
-        el.style.transform = `rotateX(${rx}deg) rotateY(${ry}deg) scale(1.02)`;
+      function computeLayout() {
+        vw = window.innerWidth;
+        vh = stage.clientHeight || window.innerHeight;
+        c = Math.min(vw / 1440, vh / 900);
+        isPortrait = (vw / vh) < 0.9;
+        document.documentElement.style.setProperty('--c', c + 'px');
+
+        const navRect = nav.getBoundingClientRect();
+        const navBottom = navRect.bottom || 56;
+
+        // Wordmark sizing & placement
+        const targetW = isPortrait ? 0.88 * vw : Math.min(820 * c, 0.82 * vw);
+        wordmark.style.fontSize = Math.max(54, targetW * 0.25) + 'px';
+        const wmTop = Math.max(navBottom + 14, isPortrait ? 0.14 * vh : 0.16 * vh);
+        wordmark.style.top = wmTop + 'px';
+
+        // Keyframes for pinned emblem [centerX, bottomY, width]
+        const k0W = isPortrait ? Math.min(0.46 * vw, 220) : Math.min(270 * c, 280);
+        const k0Y = isPortrait ? 0.57 * vh : 0.61 * vh;
+
+        heroSub.style.top = (k0Y + 18) + 'px';
+
+        // Chips layout
+        const chipD = isPortrait
+          ? Math.min(Math.max(56, 0.16 * vw), 86)
+          : Math.max(56, 108 * c);
+        document.documentElement.style.setProperty('--chip-d', chipD + 'px');
+
+        if (isPortrait) {
+          const row1Y = Math.max(navBottom + 16, 0.11 * vh) + chipD / 2;
+          const row2Y = row1Y + chipD + Math.max(76, 0.10 * vh);
+          const pCoords = [
+            [0.50 * vw, row1Y],
+            [0.20 * vw, row1Y + 0.32 * chipD],
+            [0.80 * vw, row1Y + 0.32 * chipD],
+            [0.26 * vw, row2Y],
+            [0.74 * vw, row2Y]
+          ];
+          chips.forEach((el, i) => {
+            el.style.left = pCoords[i][0] + 'px';
+            el.style.top = pCoords[i][1] + 'px';
+          });
+          const k1W = Math.min(0.54 * vw, 0.32 * vh);
+          const k1Y = Math.max(vh + 0.12 * k1W * EMBLEM_RATIO, row2Y + chipD / 2 + 76 + k1W * EMBLEM_RATIO);
+          keys[1] = [vw / 2, k1Y, k1W];
+        } else {
+          const ul = (vw - 1440 * c) / 2;
+          const ut = (vh - 900 * c) / 2;
+          const kx = Math.max(c, 0.94 * vw / 1440);
+          const dy = Math.max(0, navBottom + 10 - (ut + 195 * c - chipD / 2));
+          const dCoords = [
+            [720, 195],
+            [455, 270],
+            [985, 270],
+            [235, 420],
+            [1205, 420]
+          ];
+          chips.forEach((el, i) => {
+            const sx = vw / 2 + (dCoords[i][0] - 720) * kx;
+            const sy = ut + dCoords[i][1] * c + dy;
+            el.style.left = sx + 'px';
+            el.style.top = sy + 'px';
+          });
+          const k1W = Math.min(390 * c, 380);
+          keys[1] = [vw / 2, ut + 965 * c + dy, k1W];
+        }
+
+        keys[0] = [vw / 2, k0Y, k0W];
+
+        // Scene 2 (Benefits) layout
+        if (isPortrait) {
+          rowsBlock.style.left = Math.max(18, 0.06 * vw) + 'px';
+          rowsBlock.style.right = Math.max(18, 0.06 * vw) + 'px';
+          rowsBlock.style.top = (navBottom + 16) + 'px';
+          rowsBlock.style.transform = 'none';
+          const k2W = Math.min(0.36 * vw, 0.21 * vh);
+          keys[2] = [vw / 2, 0.89 * vh, k2W];
+        } else {
+          const ul = (vw - 1440 * c) / 2;
+          rowsBlock.style.left = (ul + 150 * c) + 'px';
+          rowsBlock.style.right = 'auto';
+          rowsBlock.style.top = '50%';
+          rowsBlock.style.transform = 'translateY(-46%)';
+          const k2W = Math.min(310 * c, 300);
+          keys[2] = [ul + 1020 * c, 0.72 * vh, k2W];
+        }
+
+        // Scene 3 (Final CTA) layout
+        const ctaTop = isPortrait ? Math.max(navBottom + 24, 0.14 * vh) : Math.max(navBottom + 28, 0.17 * vh);
+        ctaBlock.style.marginTop = ctaTop + 'px';
+        const k3W = isPortrait ? Math.min(0.42 * vw, 190) : Math.min(220 * c, 230);
+        const k3Y = isPortrait ? 0.83 * vh : 0.84 * vh;
+        keys[3] = [vw / 2, k3Y, k3W];
+        pedestal.style.top = (k3Y - 8) + 'px';
+      }
+
+      let classTimers = [];
+      function clearClassTimers() {
+        classTimers.forEach(t => clearTimeout(t));
+        classTimers = [];
+      }
+
+      function updateIndicators(idx) {
+        navLinks.forEach(a => a.classList.toggle('active', Number(a.dataset.go) === idx));
+        dotEls.forEach(d => d.classList.toggle('active', Number(d.dataset.go) === idx));
+        const isDark = idx === 3;
+        nav.classList.toggle('light', isDark);
+        dotsWrap.classList.toggle('light', isDark);
+        hint.classList.toggle('light', isDark);
+        hint.textContent = isDark ? 'اضغط العودة للبداية أو اسحب للرجوع' : 'اسحب لأعلى أو استخدم الأسهم للتنقل';
+      }
+
+      function go(next, instant = false) {
+        next = Math.max(0, Math.min(3, next));
+        if (next === state && !instant) return;
+        const prev = state;
+        state = next;
+        clearClassTimers();
+        updateIndicators(state);
+
+        if (instant) {
+          snapChannel('emblem', keys[state]);
+          snapChannel('hero', [state === 0 ? 1 : 0]);
+          snapChannel('bene', [state === 2 ? 1 : 0]);
+          snapChannel('scene', [state === 3 ? 1 : 0]);
+          ingrLayer.classList.toggle('on', state === 1);
+          beneLayer.classList.toggle('on', state === 2);
+          sceneLayer.classList.toggle('on', state === 3);
+          return;
+        }
+
+        ingrLayer.classList.remove('on');
+        beneLayer.classList.remove('on');
+        sceneLayer.classList.remove('on');
+
+        if (state === 0) {
+          setTarget('emblem', keys[0], 1100, EJ);
+          setTarget('hero', [1], 700, EP);
+          setTarget('bene', [0], 650, EP);
+          setTarget('scene', [0], 650, EP);
+        } else if (state === 1) {
+          setTarget('emblem', keys[1], 1100, EJ);
+          setTarget('hero', [0], 700, EP);
+          setTarget('bene', [0], 650, EP);
+          setTarget('scene', [0], 650, EP);
+          classTimers.push(setTimeout(() => ingrLayer.classList.add('on'), prev < 1 ? 850 : 500));
+        } else if (state === 2) {
+          setTarget('emblem', keys[2], 1100, EJ);
+          setTarget('hero', [0], 600, EP);
+          setTarget('bene', [1], 650, EP);
+          setTarget('scene', [0], 650, EP);
+          classTimers.push(setTimeout(() => beneLayer.classList.add('on'), 480));
+        } else if (state === 3) {
+          setTarget('emblem', keys[3], 1250, EY);
+          setTarget('hero', [0], 600, EP);
+          setTarget('scene', [1], 650, EP, 260);
+          classTimers.push(setTimeout(() => sceneLayer.classList.add('on'), 950));
+        }
+      }
+
+      function render(now) {
+        for (const key in channels) {
+          const ch = channels[key];
+          if (!ch.segs.length) continue;
+          const seg = ch.segs[0];
+          if (now < seg.start) continue;
+          const rawT = Math.min(1, (now - seg.start) / seg.dur);
+          const e = seg.ease(rawT);
+          for (let i = 0; i < ch.val.length; i++) {
+            ch.val[i] = seg.from[i] + (seg.to[i] - seg.from[i]) * e;
+          }
+          if (rawT >= 1) ch.segs.shift();
+        }
+
+        const [ex, ey, ew] = channels.emblem.val;
+        const introOff = channels.intro.val[0];
+        const scale = ew / BASE_W;
+        const tx = ex - BASE_W / 2;
+        const ty = ey - BASE_W * EMBLEM_RATIO + introOff;
+        emblem.style.transform = `translate3d(${tx}px, ${ty}px, 0) scale(${scale})`;
+
+        const hVal = channels.hero.val[0];
+        heroLayer.style.opacity = hVal;
+        heroLayer.style.transform = `translate3d(0, ${introOff}px, 0) scale(${1 + (1 - hVal) * 0.05})`;
+
+        const bVal = channels.bene.val[0];
+        beneLayer.style.transform = `translate3d(0, ${(1 - bVal) * 100}%, 0)`;
+
+        const sVal = channels.scene.val[0];
+        sceneLayer.style.transform = `translate3d(0, ${(1 - sVal) * 100}%, 0)`;
+
+        requestAnimationFrame(render);
+      }
+
+      // Input handling (1 gesture = 1 complete step)
+      function step(dir) {
+        const now = performance.now();
+        if (now < lockedUntil) return;
+        const target = state + dir;
+        if (target < 0 || target > 3) return;
+        lockedUntil = now + 950;
+        go(target);
+      }
+
+      let wheelAcc = 0;
+      let lastWheel = 0;
+      window.addEventListener('wheel', e => {
+        e.preventDefault();
+        const now = performance.now();
+        if (now - lastWheel > 160) wheelAcc = 0;
+        lastWheel = now;
+        wheelAcc += e.deltaY;
+        if (Math.abs(wheelAcc) > 24) {
+          step(wheelAcc > 0 ? 1 : -1);
+          wheelAcc = 0;
+        }
+      }, { passive: false });
+
+      let touchStartY = null;
+      window.addEventListener('touchstart', e => {
+        if (e.touches.length === 1) touchStartY = e.touches[0].clientY;
+      }, { passive: true });
+
+      window.addEventListener('touchmove', e => {
+        e.preventDefault();
+        if (touchStartY === null || e.touches.length !== 1) return;
+        const dy = touchStartY - e.touches[0].clientY;
+        if (Math.abs(dy) > 38) {
+          step(dy > 0 ? 1 : -1);
+          touchStartY = null;
+        }
+      }, { passive: false });
+
+      window.addEventListener('keydown', e => {
+        if (['ArrowDown', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); step(1); }
+        else if (['ArrowUp', 'PageUp'].includes(e.key)) { e.preventDefault(); step(-1); }
+        else if (e.key === 'Home') { e.preventDefault(); go(0); }
+        else if (e.key === 'End') { e.preventDefault(); go(3); }
       });
-      el.addEventListener('mouseleave', () => {
-        el.style.transform = 'rotateX(0deg) rotateY(0deg) scale(1)';
-      });
-    });
 
-    // Lightbox for Screenshots
-    document.querySelectorAll('.shot-card').forEach(card => {
-      card.addEventListener('click', () => {
-        document.getElementById('lightbox-img').src = card.querySelector('img').src;
-        document.getElementById('lightbox').classList.add('open');
-      });
-    });
-    document.getElementById('lightbox').addEventListener('click', e => {
-      if (e.target.id === 'lightbox' || e.target.id === 'lightbox-close')
-        document.getElementById('lightbox').classList.remove('open');
-    });
+      navLinks.forEach(a => a.addEventListener('click', () => go(Number(a.dataset.go))));
+      dotEls.forEach(d => d.addEventListener('click', () => go(Number(d.dataset.go))));
+      document.getElementById('restartBtn').addEventListener('click', () => go(0));
 
-    // Scroll Reveal
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(en => { if (en.isIntersecting) en.target.classList.add('visible'); });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-    // Golden Dust Stars Canvas
-    const c = document.getElementById('stars'), ctx = c.getContext('2d');
-    let pts = [];
-    function resize() {
-      c.width = innerWidth; c.height = innerHeight;
-      pts = Array.from({ length: 70 }, () => ({
-        x: Math.random() * c.width, y: Math.random() * c.height,
-        r: Math.random() * 1.7 + 0.3, s: Math.random() * 0.35 + 0.08
-      }));
-    }
-    addEventListener('resize', resize); resize();
-    (function loop() {
-      ctx.clearRect(0, 0, c.width, c.height);
-      ctx.fillStyle = 'rgba(253, 224, 71, 0.5)';
-      pts.forEach(p => {
-        p.y -= p.s;
-        if (p.y < 0) { p.y = c.height; p.x = Math.random() * c.width; }
-        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+      window.addEventListener('resize', () => {
+        computeLayout();
+        go(state, true);
       });
-      requestAnimationFrame(loop);
+
+      // Boot & Intro
+      computeLayout();
+      snapChannel('emblem', keys[0]);
+      snapChannel('intro', [0.26 * vh]);
+      requestAnimationFrame(render);
+
+      setTimeout(() => {
+        document.documentElement.classList.remove('intro');
+        setTarget('intro', [0], 1450, cubicBezier(0.5, 0, 0, 1));
+      }, 120);
+
+      window.darbStory = { go, get state() { return state; } };
     })();
   </script>
-
-
-
-
-<!-- Smart Download Modals -->
-<style>
-  .rm-overlay {
-    position: fixed; inset: 0; background: rgba(0, 0, 0, 0.78);
-    backdrop-filter: blur(5px); display: none; align-items: center;
-    justify-content: center; z-index: 99999; padding: 16px; direction: rtl;
-    font-family: 'Segoe UI', Tahoma, sans-serif;
-  }
-  .rm-overlay.open { display: flex; }
-  .rm-modal {
-    background: linear-gradient(145deg, #0b2e23, #071c15);
-    border: 1px solid rgba(212, 175, 55, 0.45);
-    border-radius: 20px; width: 100%; max-width: 460px;
-    padding: 24px; color: #f5f5f5; position: relative;
-    box-shadow: 0 20px 50px rgba(0,0,0,0.6); max-height: 92vh; overflow-y: auto;
-  }
-  .rm-modal.wide { max-width: 820px; }
-  .rm-close {
-    position: absolute; top: 14px; left: 16px;
-    background: rgba(255,255,255,0.1); border: none; color: #fff;
-    width: 34px; height: 34px; border-radius: 50%; cursor: pointer; font-size: 16px;
-  }
-  .rm-close:hover { background: rgba(239,68,68,0.4); }
-  .rm-choice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
-  .rm-choice-btn {
-    background: rgba(255,255,255,0.06); border: 1px solid rgba(212,175,55,0.3);
-    border-radius: 14px; padding: 20px 12px; color: #fff; cursor: pointer;
-    text-align: center; text-decoration: none; transition: 0.2s;
-    display: flex; flex-direction: column; align-items: center; gap: 8px; font-family: inherit;
-  }
-  .rm-choice-btn:hover { background: rgba(16,185,129,0.2); border-color: #10b981; transform: translateY(-2px); }
-  .rm-choice-btn.win:hover { background: rgba(212,175,55,0.2); border-color: #e5c158; }
-  .rm-win-hero-btn {
-    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-    background: linear-gradient(135deg, #d4af37, #b89024); color: #071310 !important;
-    font-weight: 700; padding: 12px 22px; border-radius: 12px; border: none;
-    cursor: pointer; text-decoration: none; font-family: inherit; font-size: 0.98rem;
-    box-shadow: 0 6px 18px rgba(212,175,55,0.28); transition: 0.2s;
-  }
-  .rm-win-hero-btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
-  .rm-steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 12px; margin: 16px 0; }
-  .rm-step-card {
-    background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
-    border-radius: 12px; padding: 12px;
-  }
-</style>
-
-<!-- 1. نافذة اختيار النظام (أندرويد / ويندوز) -->
-<div class="rm-overlay" id="rm-chooser-modal">
-  <div class="rm-modal">
-    <button class="rm-close" onclick="rmCloseAll()">✕</button>
-    <h3 style="margin:0 0 6px; color:#e5c158; font-size:1.3rem;">اختر نظام جهازك للتحميل</h3>
-    <p style="margin:0; color:#a7c9be; font-size:0.9rem;">تطبيق درب المسلم مجاني بالكامل ويعمل بدون إنترنت.</p>
-    <div class="rm-choice-grid">
-      <a href="#" id="rm-choose-android" class="rm-choice-btn">
-        <span style="font-size:2rem;">📱</span>
-        <strong style="font-size:1.05rem;">للأندرويد</strong>
-        <span style="font-size:0.8rem; color:#10b981;">ملف APK مباشر</span>
-      </a>
-      <button type="button" onclick="rmStartWindowsFlow()" class="rm-choice-btn win">
-        <span style="font-size:2rem;">💻</span>
-        <strong style="font-size:1.05rem;">للويندوز</strong>
-        <span style="font-size:0.8rem; color:#e5c158;">Windows 10 / 11 (MSI)</span>
-      </button>
-    </div>
-  </div>
-</div>
-
-<!-- 2. نافذة خطوات التثبيت للويندوز + بدء التحميل التلقائي -->
-<div class="rm-overlay" id="rm-win-modal">
-  <div class="rm-modal wide">
-    <button class="rm-close" onclick="rmCloseAll()">✕</button>
-    <h3 style="margin:0 0 6px; color:#e5c158; font-size:1.35rem;">💻 جاري تحميل درب المسلم للويندوز...</h3>
-    <p style="margin:0; color:#d5ebe3; font-size:0.92rem;">
-      بدأ تنزيل ملف <code>RafiqAlMuslim-Setup.msi</code> تلقائياً. اتبع هذه الخطوات البسيطة عند فتحه:
-    </p>
-
-    <div class="rm-steps-grid">
-      <div class="rm-step-card">
-        <div style="font-weight:700;color:#e5c158;margin-bottom:8px;font-size:0.9rem;">1. اضغط «معلومات إضافية»</div>
-        <svg viewBox="0 0 260 155" width="100%" style="border-radius:8px;display:block;margin-bottom:8px;">
-          <rect width="260" height="155" fill="#005a9e" rx="6"/>
-          <text x="242" y="28" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="end">قام Windows بحماية الكمبيوتر</text>
-          <text x="242" y="48" fill="#d9ecff" font-size="9.5" text-anchor="end">منع SmartScreen تشغيل تطبيق غير معروف</text>
-          <rect x="132" y="60" width="112" height="24" fill="rgba(255,215,0,0.18)" stroke="#ffd700" stroke-width="2" rx="4"/>
-          <text x="188" y="76" fill="#ffffff" font-size="11" text-decoration="underline" text-anchor="middle" font-weight="bold">معلومات إضافية (More info)</text>
-          <rect x="18" y="114" width="90" height="26" fill="rgba(255,255,255,0.2)" rx="3"/>
-          <text x="63" y="131" fill="#ffffff" font-size="10.5" text-anchor="middle">عدم التشغيل</text>
-        </svg>
-        <p style="margin:0;font-size:0.82rem;color:#cfe4dc;line-height:1.5;">لو ظهرت الشاشة الزرقاء، اضغط <strong>معلومات إضافية (More info)</strong>.</p>
-      </div>
-
-      <div class="rm-step-card">
-        <div style="font-weight:700;color:#e5c158;margin-bottom:8px;font-size:0.9rem;">2. اضغط «التشغيل على أي حال»</div>
-        <svg viewBox="0 0 260 155" width="100%" style="border-radius:8px;display:block;margin-bottom:8px;">
-          <rect width="260" height="155" fill="#005a9e" rx="6"/>
-          <text x="242" y="28" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="end">قام Windows بحماية الكمبيوتر</text>
-          <text x="242" y="52" fill="#d9ecff" font-size="9.5" text-anchor="end">التطبيق: RafiqAlMuslim-Setup.msi</text>
-          <rect x="112" y="110" width="132" height="30" fill="#10b981" stroke="#ffd700" stroke-width="2" rx="4"/>
-          <text x="178" y="129" fill="#ffffff" font-size="10.5" font-weight="bold" text-anchor="middle">التشغيل على أي حال (Run anyway)</text>
-          <rect x="16" y="112" width="84" height="26" fill="rgba(255,255,255,0.2)" rx="3"/>
-          <text x="58" y="129" fill="#ffffff" font-size="10" text-anchor="middle">عدم التشغيل</text>
-        </svg>
-        <p style="margin:0;font-size:0.82rem;color:#cfe4dc;line-height:1.5;">اضغط الزر الجديد <strong>التشغيل على أي حال (Run anyway)</strong>.</p>
-      </div>
-
-      <div class="rm-step-card">
-        <div style="font-weight:700;color:#e5c158;margin-bottom:8px;font-size:0.9rem;">3. تثبيت وتشغيل جنب الساعة</div>
-        <svg viewBox="0 0 260 155" width="100%" style="border-radius:8px;display:block;margin-bottom:8px;">
-          <rect width="260" height="155" fill="#102921" rx="6"/>
-          <rect x="20" y="16" width="220" height="84" fill="#183d31" stroke="#d4af37" stroke-width="1" rx="6"/>
-          <text x="130" y="44" fill="#e5c158" font-size="12" font-weight="bold" text-anchor="middle">Darb Al-Muslim Setup</text>
-          <rect x="75" y="62" width="110" height="24" fill="#d4af37" rx="4"/>
-          <text x="130" y="78" fill="#071310" font-size="11" font-weight="bold" text-anchor="middle">Next ← Install</text>
-          <rect x="0" y="122" width="260" height="33" fill="#0b1512"/>
-          <circle cx="38" cy="138" r="10" fill="#0f4c3a" stroke="#e5c158" stroke-width="1.5"/>
-          <text x="38" y="142" fill="#e5c158" font-size="11" text-anchor="middle">☪</text>
-          <text x="145" y="142" fill="#9cb3ab" font-size="9.5" text-anchor="middle">يعمل تلقائياً في الخلفية جنب الساعة</text>
-        </svg>
-        <p style="margin:0;font-size:0.82rem;color:#cfe4dc;line-height:1.5;">اضغط <strong>Next ← Install</strong> وسيعمل البرنامج تلقائياً جنب الساعة.</p>
-      </div>
-    </div>
-
-    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-top:10px;">
-      <span style="font-size:0.85rem; color:#a7c9be;">لم يبدأ التحميل تلقائياً؟</span>
-      <a href="https://github.com/sonjinwoo10s-hash/rafiq-al-muslim-windows/releases/latest/download/RafiqAlMuslim-Setup.msi" onclick="showToast()" class="rm-win-hero-btn">
-        ⬇ اضغط هنا لإعادة التحميل
-      </a>
-    </div>
-  </div>
-</div>
-
-<script>
-  const RM_WIN_URL = "https://github.com/sonjinwoo10s-hash/rafiq-al-muslim-windows/releases/latest/download/RafiqAlMuslim-Setup.msi";
-
-  function rmCloseAll() {
-    document.getElementById("rm-chooser-modal").classList.remove("open");
-    document.getElementById("rm-win-modal").classList.remove("open");
-  }
-
-  function rmStartWindowsFlow() {
-    document.getElementById("rm-chooser-modal").classList.remove("open");
-    document.getElementById("rm-win-modal").classList.add("open");
-    setTimeout(() => {
-      const a = document.createElement("a");
-      a.href = RM_WIN_URL;
-      a.download = "RafiqAlMuslim-Setup.msi";
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      showToast();
-    }, 350);
-  }
-
-  document.addEventListener("DOMContentLoaded", () => {
-    let androidHref = "#";
-    const clickables = Array.from(document.querySelectorAll("a, button"));
-
-    // 1. العثور على زر تحميل الأندرويد الرئيسي وإضافة زر الويندوز جنبه
-    const androidBtn = clickables.find(el => el.textContent.includes("للأندرويد") && !el.closest(".rm-overlay"));
-    if (androidBtn) {
-      if (androidBtn.tagName === "A" && androidBtn.getAttribute("href")) {
-        androidHref = androidBtn.getAttribute("href");
-      }
-      const winBtn = document.createElement("button");
-      winBtn.type = "button";
-      winBtn.className = "rm-win-hero-btn";
-      winBtn.innerHTML = "💻 تحميل للويندوز (MSI)";
-      winBtn.addEventListener("click", rmStartWindowsFlow);
-      androidBtn.insertAdjacentElement("afterend", winBtn);
-    }
-
-    const chooseAndroidEl = document.getElementById("rm-choose-android");
-    if (chooseAndroidEl) {
-      chooseAndroidEl.href = androidHref;
-      chooseAndroidEl.addEventListener("click", () => { rmCloseAll(); showToast(); });
-    }
-
-    // 2. ربط زر "تحميل الآن" العلوي بنافذة الاختيار
-    clickables.forEach(el => {
-      if (el.textContent.trim() === "تحميل الآن" && !el.closest(".rm-overlay")) {
-        el.addEventListener("click", e => {
-          e.preventDefault();
-          document.getElementById("rm-chooser-modal").classList.add("open");
-        });
-      }
-    });
-
-    // إغلاق النافذة عند الضغط خارجها
-    document.querySelectorAll(".rm-overlay").forEach(ov => {
-      ov.addEventListener("click", e => { if (e.target === ov) rmCloseAll(); });
-    });
-  });
-</script>
-<!-- End Smart Download Modals -->
-
-<!-- DARB_PRO_BODY_START -->
-<script id="darb-pro-script">
-document.addEventListener("DOMContentLoaded", function () {
-  // 1. استبدال إيموجي المميزات بأيقونات SVG ذهبية احترافية
-  const svgs = [
-    '<svg viewBox="0 0 24 24"><path d="M12 2c-1.5 2-4 3.5-4 6v12h8V8c0-2.5-2.5-4-4-6z"/><path d="M4 20h16"/><path d="M8 14h8"/></svg>',
-    '<svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
-    '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>',
-    '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>',
-    '<svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>'
-  ];
-  document.querySelectorAll(".b-icon").forEach((el, idx) => {
-    el.innerHTML = svgs[idx % svgs.length];
-  });
-
-  // 2. إضافة شريط الثقة + بادج الإصدار التلقائي + التاريخ الهجري تحت زرار التحميل الرئيسي
-  const dlBtn = document.querySelector(".btn-primary.dl-trigger") || document.querySelector(".btn-primary");
-  if (dlBtn && dlBtn.parentElement) {
-    let hijri = "";
-    try {
-      hijri = new Intl.DateTimeFormat("ar-EG-u-ca-islamic", { day: "numeric", month: "long", year: "numeric" }).format(new Date());
-    } catch (e) {}
-
-    const wrap = document.createElement("div");
-    wrap.className = "darb-meta-wrap";
-    wrap.innerHTML = `
-      <div class="darb-live-row">
-        <span class="darb-pill" id="darb-ver-pill"><span class="darb-dot"></span> جاري فحص أحدث إصدار...</span>
-        ${hijri ? `<span class="darb-pill">🌙 ${hijri}</span>` : ""}
-      </div>
-      <div class="darb-trust-bar">
-        <span class="darb-trust-item"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> بدون إعلانات 100%</span>
-        <span class="darb-trust-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> يعمل بدون إنترنت</span>
-        <span class="darb-trust-item"><svg viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg> تحديثات تلقائية</span>
-        <span class="darb-trust-item"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg> أندرويد وويندوز</span>
-      </div>
-    `;
-    dlBtn.parentElement.insertAdjacentElement("afterend", wrap);
-
-    // 3. سحب رقم الإصدار وحجم الـ APK تلقائياً من GitHub
-    fetch("https://api.github.com/repos/sonjinwoo10s-hash/-/releases/latest")
-      .then(r => r.ok ? r.json() : Promise.reject())
-      .then(data => {
-        const pill = document.getElementById("darb-ver-pill");
-        if (!pill) return;
-        const ver = data.tag_name || "الأحدث";
-        const apk = (data.assets || []).find(a => a.name && a.name.endsWith(".apk"));
-        const sizeMb = apk && apk.size ? ` • ${(apk.size / (1024 * 1024)).toFixed(1)} MB` : "";
-        pill.innerHTML = `<span class="darb-dot"></span> الإصدار ${ver}${sizeMb}`;
-      })
-      .catch(() => {
-        const pill = document.getElementById("darb-ver-pill");
-        if (pill) pill.innerHTML = `<span class="darb-dot"></span> أحدث إصدار جاهز للتحميل`;
-      });
-  }
-});
-</script>
-<!-- DARB_PRO_BODY_END -->
-<!-- DARB_RAMADAN_BODY_START -->
-<script id="darb-ramadan-script">
-document.addEventListener("DOMContentLoaded", function () {
-  const anchor = document.querySelector(".darb-meta-wrap") || document.querySelector(".btn-primary.dl-trigger")?.parentElement || document.querySelector(".btn-primary")?.parentElement;
-  if (!anchor) return;
-
-  const card = document.createElement("div");
-  card.className = "darb-ramadan-card";
-  card.innerHTML = `
-    <div class="darb-ramadan-title">🌙 المتبقي على شهر رمضان المبارك 1448 هـ</div>
-    <div class="darb-ramadan-grid" id="darb-ramadan-grid">
-      <div class="darb-ramadan-box"><div class="darb-ramadan-num" id="rm-d">--</div><div class="darb-ramadan-lbl">يوم</div></div>
-      <div class="darb-ramadan-box"><div class="darb-ramadan-num" id="rm-h">--</div><div class="darb-ramadan-lbl">ساعة</div></div>
-      <div class="darb-ramadan-box"><div class="darb-ramadan-num" id="rm-m">--</div><div class="darb-ramadan-lbl">دقيقة</div></div>
-      <div class="darb-ramadan-box"><div class="darb-ramadan-num" id="rm-s">--</div><div class="darb-ramadan-lbl">ثانية</div></div>
-    </div>
-  `;
-  anchor.insertAdjacentElement("afterend", card);
-
-  // بداية رمضان 1448 هـ فلكياً: 8 فبراير 2027
-  const target = new Date(2027, 1, 8, 0, 0, 0).getTime();
-  const ramadanEnd = new Date(2027, 2, 10, 0, 0, 0).getTime();
-
-  function tick() {
-    const now = Date.now();
-    const diff = target - now;
-    if (diff <= 0) {
-      const grid = document.getElementById("darb-ramadan-grid");
-      if (grid) {
-        grid.outerHTML = now < ramadanEnd
-          ? '<div class="darb-ramadan-msg">🌙 رمضان كريم! تقبّل الله صيامكم وقيامكم</div>'
-          : '<div class="darb-ramadan-msg">✨ كل عام وأنتم بخير</div>';
-      }
-      return;
-    }
-    const d = Math.floor(diff / 86400000);
-    const h = Math.floor((diff % 86400000) / 3600000);
-    const m = Math.floor((diff % 3600000) / 60000);
-    const sec = Math.floor((diff % 60000) / 1000);
-    document.getElementById("rm-d").textContent = String(d).padStart(2, "0");
-    document.getElementById("rm-h").textContent = String(h).padStart(2, "0");
-    document.getElementById("rm-m").textContent = String(m).padStart(2, "0");
-    document.getElementById("rm-s").textContent = String(sec).padStart(2, "0");
-  }
-  tick();
-  setInterval(tick, 1000);
-});
-</script>
-<!-- DARB_RAMADAN_BODY_END -->
 </body>
 </html>
