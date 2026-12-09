@@ -20,10 +20,7 @@
       --dark: #1E241E;
       --light: #F6EEE2;
       --hairline: rgba(42, 33, 24, 0.16);
-      --s: 1px;
       --c: 1px;
-      --fl: 0px;
-      --ft: 0px;
     }
 
     *, *::before, *::after {
@@ -53,7 +50,6 @@
       overflow: hidden;
     }
 
-    /* Navigation */
     nav {
       position: fixed;
       top: 0;
@@ -109,7 +105,6 @@
       transform: scaleX(1);
     }
 
-    /* Layers */
     .layer {
       position: absolute;
       inset: 0;
@@ -118,7 +113,7 @@
       will-change: transform, opacity;
     }
 
-    /* 1. Hero Layer */
+    /* Scene 0: Hero */
     .hero-layer {
       background: radial-gradient(circle at 50% 38%, #FFFDF9 0%, var(--hero-bg) 58%, #EFE2CE 100%);
       z-index: 1;
@@ -164,7 +159,7 @@
       max-width: 540px;
     }
 
-    /* 2. Features Ring Layer (Ingredients equivalent) */
+    /* Scene 1: Features Ring */
     .ingr-layer {
       z-index: 6;
       pointer-events: none;
@@ -228,7 +223,7 @@
       max-width: 180px;
     }
 
-    /* 3. Benefits Panel Layer */
+    /* Scene 2: Benefits Panel */
     .bene-layer {
       background: var(--bg3);
       z-index: 4;
@@ -290,7 +285,7 @@
       max-width: 340px;
     }
 
-    /* 4. Final Dark Scene Layer */
+    /* Scene 3: Final Dark Scene */
     .scene-layer {
       background: radial-gradient(circle at 50% 65%, #2D382D 0%, var(--dark) 75%);
       z-index: 7;
@@ -335,10 +330,26 @@
       transform: translateY(0);
     }
 
+    .cta-actions {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-top: clamp(18px, calc(28 * var(--c)), 34px);
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.9s ease 0.15s, transform 1s cubic-bezier(.22, 1, .36, 1) 0.15s;
+    }
+
+    .scene-layer.on .cta-actions {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
     .cta-btn {
       display: inline-block;
-      margin-top: clamp(18px, calc(28 * var(--c)), 34px);
-      padding: 0.7em 2.4em;
+      padding: 0.72em 2.2em;
       border: 1px solid rgba(246, 238, 226, 0.7);
       border-radius: 999px;
       color: var(--light);
@@ -346,22 +357,30 @@
       font-weight: 600;
       font-size: clamp(13px, calc(16 * var(--c)), 18px);
       cursor: pointer;
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.9s ease 0.15s, transform 1s cubic-bezier(.22, 1, .36, 1) 0.15s, background 0.3s ease, color 0.3s ease;
+      transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
     }
 
-    .scene-layer.on .cta-btn {
-      opacity: 1;
-      transform: translateY(0);
+    .cta-btn.primary-dl {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #1A130C;
+      font-weight: 700;
     }
 
+    .cta-btn.primary-dl:hover,
     .cta-btn:hover {
       background: var(--light);
+      border-color: var(--light);
       color: var(--dark);
     }
 
-    /* Pinned Central Emblem (Arch & Lantern / Quran Crest) */
+    .dl-status {
+      margin-top: 12px;
+      font-size: 12.5px;
+      color: rgba(246, 238, 226, 0.8);
+      min-height: 18px;
+    }
+
     .pinned-emblem {
       position: fixed;
       top: 0;
@@ -377,7 +396,6 @@
       opacity: 0;
     }
 
-    /* Scroll / Swipe Hint */
     .hint {
       position: fixed;
       bottom: 18px;
@@ -387,9 +405,6 @@
       font-size: 12px;
       color: var(--ink-soft);
       opacity: 0.75;
-      display: flex;
-      align-items: center;
-      gap: 6px;
       transition: opacity 0.4s ease, color 0.4s ease;
       pointer-events: none;
     }
@@ -398,7 +413,6 @@
       color: var(--light);
     }
 
-    /* Dots indicator */
     .dots {
       position: fixed;
       left: 18px;
@@ -431,30 +445,6 @@
     .dots.light .dot.active {
       background: var(--light);
     }
-  
-    .cta-btn.primary-dl {
-      background: var(--gold);
-      border-color: var(--gold);
-      color: #1A130C;
-      font-weight: 700;
-    }
-    .cta-btn.primary-dl:hover {
-      background: var(--light);
-      border-color: var(--light);
-      color: var(--dark);
-    }
-
-  
-    .cta-btn.win-dl {
-      background: rgba(246, 238, 226, 0.12);
-      border-color: var(--light);
-      color: var(--light);
-    }
-    .cta-btn.win-dl:hover {
-      background: var(--light);
-      color: var(--dark);
-    }
-
   </style>
 </head>
 <body>
@@ -465,7 +455,7 @@
         <a data-go="0" class="active">الرئيسية</a>
         <a data-go="1">الأقسام</a>
         <a data-go="2">المميزات</a>
-        <a data-go="3">ابدأ الآن</a>
+        <a data-go="3">التحميل</a>
       </div>
     </nav>
 
@@ -476,14 +466,12 @@
       <div class="dot" data-go="3"></div>
     </div>
 
-    <!-- Scene 0: Hero -->
     <section class="layer hero-layer" id="heroLayer">
       <div class="hero-bg-pattern"></div>
       <h1 class="wordmark" id="wordmark">درب المسلم</h1>
       <p class="hero-subtitle" id="heroSub">مواقيت الصلاة، الأذان، القرآن الكريم، والدورات العلمية في مكان واحد</p>
     </section>
 
-    <!-- Scene 1: Features Ring -->
     <section class="layer ingr-layer" id="ingrLayer">
       <div class="chip" id="chip0">
         <div class="chip-inner">
@@ -536,7 +524,6 @@
       </div>
     </section>
 
-    <!-- Scene 2: Benefits Panel -->
     <section class="layer bene-layer" id="beneLayer">
       <div class="rows" id="rowsBlock">
         <div class="row">
@@ -571,22 +558,18 @@
       </div>
     </section>
 
-    <!-- Scene 3: Final CTA Scene -->
     <section class="layer scene-layer" id="sceneLayer">
       <div class="cta" id="ctaBlock">
         <h2>من القلب،<br>إلى درب الطاعة والعلم.</h2>
-        <div class="cta-actions" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;align-items:center;">
-          <a class="cta-btn primary-dl" id="androidDlBtn" href="https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk" target="_blank" rel="noopener noreferrer">تحميل أندرويد (APK)</a>
-          <div id="winLinksContainer" style="display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center;"></div>
-          <a class="cta-btn secondary-rst" id="restartBtn" style="opacity:0.88;">العودة للبداية</a>
+        <div class="cta-actions">
+          <a class="cta-btn primary-dl" id="androidDownloadBtn" href="https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk" target="_blank" rel="noopener noreferrer">تحميل التطبيق (أندرويد)</a>
+          <a class="cta-btn" id="restartBtn">العودة للبداية</a>
         </div>
-        <div class="dl-note" id="dlNote" style="margin-top:12px;font-size:12.5px;color:rgba(246,238,226,0.82);min-height:18px;"></div>
-      </div>
+        <div class="dl-status" id="dlStatus">الإصدار الحالي: v1.36</div>
       </div>
       <div class="pedestal" id="pedestal"></div>
     </section>
 
-    <!-- Pinned Center Emblem (Islamic Arch & Lantern Illustration) -->
     <div class="pinned-emblem" id="emblem">
       <svg viewBox="0 0 320 380" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
         <defs>
@@ -605,22 +588,16 @@
             <stop offset="100%" stop-color="#C79A67" stop-opacity="0"/>
           </radialGradient>
         </defs>
-        <!-- Outer Mihrab Arch -->
         <path d="M40 356V165C40 96 105 44 160 18C215 44 280 96 280 165V356H40Z" fill="url(#innerBg)" stroke="url(#archGrad)" stroke-width="8"/>
         <path d="M56 344V170C56 110 112 63 160 39C208 63 264 110 264 170V344H56Z" stroke="#E5C598" stroke-width="2" stroke-opacity="0.55"/>
-        <!-- Glow -->
         <circle cx="160" cy="175" r="88" fill="url(#lanternGlow)"/>
-        <!-- Crescent & Star -->
         <path d="M168 78A22 22 0 1 0 185 112A18 18 0 1 1 168 78Z" fill="#F4D59E"/>
-        <!-- Hanging Lantern -->
         <line x1="160" y1="39" x2="160" y2="128" stroke="#E5C598" stroke-width="2.5"/>
         <path d="M142 136L160 124L178 136H142Z" fill="#D9B382"/>
         <rect x="140" y="136" width="40" height="58" rx="8" fill="#FFF3CC" stroke="#C79A67" stroke-width="3"/>
         <path d="M136 194H184L174 206H146L136 194Z" fill="#B8864B"/>
-        <!-- Open Book / Quran at Base -->
         <path d="M92 288C118 278 142 282 160 294C178 282 202 278 228 288V324C202 314 178 318 160 330C142 318 118 314 92 324V288Z" fill="#FAF4EC" stroke="#C79A67" stroke-width="3"/>
         <line x1="160" y1="294" x2="160" y2="330" stroke="#B8864B" stroke-width="2.5"/>
-        <!-- Base Pedestal Line -->
         <rect x="26" y="352" width="268" height="12" rx="6" fill="url(#archGrad)"/>
       </svg>
     </div>
@@ -630,6 +607,8 @@
 
   <script>
     (() => {
+      const ANDROID_APK_URL = 'https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk';
+
       const stage = document.getElementById('stage');
       const nav = document.getElementById('nav');
       const wordmark = document.getElementById('wordmark');
@@ -644,6 +623,7 @@
       const emblem = document.getElementById('emblem');
       const hint = document.getElementById('hint');
       const dotsWrap = document.getElementById('dots');
+      const dlStatus = document.getElementById('dlStatus');
       const chips = [0, 1, 2, 3, 4].map(i => document.getElementById('chip' + i));
       const navLinks = Array.from(nav.querySelectorAll('a[data-go]'));
       const dotEls = Array.from(dotsWrap.querySelectorAll('.dot'));
@@ -661,7 +641,6 @@
       let state = 0;
       let lockedUntil = 0;
 
-      // Tweening engine
       const channels = {
         emblem: { val: [0, 0, 240], segs: [] },
         hero: { val: [1], segs: [] },
@@ -715,22 +694,16 @@
         isPortrait = (vw / vh) < 0.9;
         document.documentElement.style.setProperty('--c', c + 'px');
 
-        const navRect = nav.getBoundingClientRect();
-        const navBottom = navRect.bottom || 56;
+        const navBottom = nav.getBoundingClientRect().bottom || 56;
 
-        // Wordmark sizing & placement
         const targetW = isPortrait ? 0.88 * vw : Math.min(820 * c, 0.82 * vw);
         wordmark.style.fontSize = Math.max(54, targetW * 0.25) + 'px';
-        const wmTop = Math.max(navBottom + 14, isPortrait ? 0.14 * vh : 0.16 * vh);
-        wordmark.style.top = wmTop + 'px';
+        wordmark.style.top = Math.max(navBottom + 14, isPortrait ? 0.14 * vh : 0.16 * vh) + 'px';
 
-        // Keyframes for pinned emblem [centerX, bottomY, width]
         const k0W = isPortrait ? Math.min(0.46 * vw, 220) : Math.min(270 * c, 280);
         const k0Y = isPortrait ? 0.57 * vh : 0.61 * vh;
-
         heroSub.style.top = (k0Y + 18) + 'px';
 
-        // Chips layout
         const chipD = isPortrait
           ? Math.min(Math.max(56, 0.16 * vw), 86)
           : Math.max(56, 108 * c);
@@ -777,7 +750,6 @@
 
         keys[0] = [vw / 2, k0Y, k0W];
 
-        // Scene 2 (Benefits) layout
         if (isPortrait) {
           rowsBlock.style.left = Math.max(18, 0.06 * vw) + 'px';
           rowsBlock.style.right = Math.max(18, 0.06 * vw) + 'px';
@@ -795,7 +767,6 @@
           keys[2] = [ul + 1020 * c, 0.72 * vh, k2W];
         }
 
-        // Scene 3 (Final CTA) layout
         const ctaTop = isPortrait ? Math.max(navBottom + 24, 0.14 * vh) : Math.max(navBottom + 28, 0.17 * vh);
         ctaBlock.style.marginTop = ctaTop + 'px';
         const k3W = isPortrait ? Math.min(0.42 * vw, 190) : Math.min(220 * c, 230);
@@ -902,7 +873,6 @@
         requestAnimationFrame(render);
       }
 
-      // Input handling (1 gesture = 1 complete step)
       function step(dir) {
         const now = performance.now();
         if (now < lockedUntil) return;
@@ -950,72 +920,27 @@
 
       navLinks.forEach(a => a.addEventListener('click', () => go(Number(a.dataset.go))));
       dotEls.forEach(d => d.addEventListener('click', () => go(Number(d.dataset.go))));
-      const DOWNLOAD_URL = 'https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk';
-      const downloadBtn = document.getElementById('downloadBtn');
-      const dlNote = document.getElementById('dlNote');
-      if (downloadBtn) {
-        downloadBtn.href = DOWNLOAD_URL;
-        downloadBtn.addEventListener('click', (e) => {
-          if (!DOWNLOAD_URL || DOWNLOAD_URL.includes('releases/latest')) {
-            // لو حبيت تربطه بملف أو صفحة معينة لاحقاً عدّل ثابت DOWNLOAD_URL
-          }
-          if (window.Android && typeof window.Android.onDownloadClick === 'function') {
-            e.preventDefault();
-            window.Android.onDownloadClick(DOWNLOAD_URL);
-            if (dlNote) dlNote.textContent = 'جاري بدء التحميل داخل التطبيق...';
-          } else {
-            downloadBtn.setAttribute('target', '_blank');
-            if (dlNote) dlNote.textContent = 'جاري بدء تحميل ملف التطبيق (v1.36)...';
-          }
-        });
-      }
       document.getElementById('restartBtn').addEventListener('click', () => go(0));
 
-      const ANDROID_APK_URL = 'https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk';
-      const WINDOWS_DOWNLOADS = [
-        // أضف روابط نسخة الويندوز هنا في هذا الشكل:
-        // { label: 'تحميل نسخة الويندوز', url: 'https://example.com/darb-windows-setup.exe' }
-      ];
-
-      const androidBtn = document.getElementById('androidDlBtn');
-      const winContainer = document.getElementById('winLinksContainer');
-      const dlNote = document.getElementById('dlNote');
-
-      function bindDownloadAction(el, url, labelText) {
-        if (!el || !url) return;
-        el.href = url;
-        el.addEventListener('click', (e) => {
+      const dlBtn = document.getElementById('androidDownloadBtn');
+      if (dlBtn) {
+        dlBtn.href = ANDROID_APK_URL;
+        dlBtn.addEventListener('click', (e) => {
           if (window.Android && typeof window.Android.onDownloadClick === 'function') {
             e.preventDefault();
-            window.Android.onDownloadClick(url);
-            if (dlNote) dlNote.textContent = 'جاري بدء التحميل: ' + labelText;
-          } else {
-            el.setAttribute('target', '_blank');
-            if (dlNote) dlNote.textContent = 'جاري فتح رابط التحميل: ' + labelText;
+            window.Android.onDownloadClick(ANDROID_APK_URL);
+            if (dlStatus) dlStatus.textContent = 'جاري بدء التحميل داخل التطبيق...';
+          } else if (dlStatus) {
+            dlStatus.textContent = 'جاري فتح رابط تحميل rafiq-al-muslim.apk...';
           }
         });
       }
-
-      bindDownloadAction(androidBtn, ANDROID_APK_URL, 'نسخة الأندرويد (v1.36)');
-
-      if (winContainer && Array.isArray(WINDOWS_DOWNLOADS)) {
-        WINDOWS_DOWNLOADS.forEach((item, idx) => {
-          if (!item || !item.url) return;
-          const a = document.createElement('a');
-          a.className = 'cta-btn win-dl';
-          a.textContent = item.label || ('نسخة الويندوز ' + (idx + 1));
-          winContainer.appendChild(a);
-          bindDownloadAction(a, item.url, a.textContent);
-        });
-      }
-
 
       window.addEventListener('resize', () => {
         computeLayout();
         go(state, true);
       });
 
-      // Boot & Intro
       computeLayout();
       snapChannel('emblem', keys[0]);
       snapChannel('intro', [0.26 * vh]);
