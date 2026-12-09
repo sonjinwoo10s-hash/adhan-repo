@@ -670,6 +670,29 @@
       --amber: #b88346;
     }
 
+  
+    body.v-emerald {
+      --panel-cream: #15241e;
+      --stage-dark: #0e1814;
+      --text-card: #1d3129;
+      --ink: #f2ece1;
+      --amber: #d4a857;
+    }
+    body.v-sand {
+      --panel-cream: #f4ece1;
+      --stage-dark: #231a13;
+      --text-card: #2c2118;
+      --ink: #251b14;
+      --amber: #b88346;
+    }
+    body.v-twilight {
+      --panel-cream: #16212c;
+      --stage-dark: #0e151d;
+      --text-card: #1f2e3d;
+      --ink: #eef4fa;
+      --amber: #c89b6e;
+    }
+
   </style>
 </head>
 <body>
@@ -1173,6 +1196,24 @@
       const entryThemes = ['', 'v-emerald', 'v-sand'];
       const pickedTheme = entryThemes[Math.floor(Math.random() * entryThemes.length)];
       if (pickedTheme) document.body.classList.add(pickedTheme);
+
+      
+      const entryThemes = ['', 'v-emerald', 'v-sand', 'v-twilight'];
+      function pickFreshThemeOnLoad() {
+        let prev = '';
+        try { prev = sessionStorage.getItem('darb_last_theme') || ''; } catch (e) {}
+        const candidates = entryThemes.filter(t => t !== prev);
+        const pool = candidates.length ? candidates : entryThemes;
+        const seed = (Date.now() ^ Math.floor(Math.random() * 1000000)) >>> 0;
+        const chosen = pool[seed % pool.length];
+        entryThemes.forEach(cls => { if (cls) document.body.classList.remove(cls); });
+        if (chosen) document.body.classList.add(chosen);
+        try { sessionStorage.setItem('darb_last_theme', chosen); } catch (e) {}
+      }
+      pickFreshThemeOnLoad();
+      window.addEventListener('pageshow', (e) => {
+        if (e.persisted) pickFreshThemeOnLoad();
+      });
 
       resizeAll();
       requestAnimationFrame(frame);
