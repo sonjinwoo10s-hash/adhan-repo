@@ -444,6 +444,17 @@
       color: var(--dark);
     }
 
+  
+    .cta-btn.win-dl {
+      background: rgba(246, 238, 226, 0.12);
+      border-color: var(--light);
+      color: var(--light);
+    }
+    .cta-btn.win-dl:hover {
+      background: var(--light);
+      color: var(--dark);
+    }
+
   </style>
 </head>
 <body>
@@ -564,11 +575,13 @@
     <section class="layer scene-layer" id="sceneLayer">
       <div class="cta" id="ctaBlock">
         <h2>من القلب،<br>إلى درب الطاعة والعلم.</h2>
-        <div class="cta-actions" style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;align-items:center;">
-          <a class="cta-btn primary-dl" id="downloadBtn" rel="noopener noreferrer">تحميل التطبيق</a>
+        <div class="cta-actions" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;align-items:center;">
+          <a class="cta-btn primary-dl" id="androidDlBtn" href="https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk" target="_blank" rel="noopener noreferrer">تحميل أندرويد (APK)</a>
+          <div id="winLinksContainer" style="display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center;"></div>
           <a class="cta-btn secondary-rst" id="restartBtn" style="opacity:0.88;">العودة للبداية</a>
         </div>
-        <div class="dl-note" id="dlNote" style="margin-top:12px;font-size:12.5px;color:rgba(246,238,226,0.78);min-height:18px;"></div>
+        <div class="dl-note" id="dlNote" style="margin-top:12px;font-size:12.5px;color:rgba(246,238,226,0.82);min-height:18px;"></div>
+      </div>
       </div>
       <div class="pedestal" id="pedestal"></div>
     </section>
@@ -957,6 +970,45 @@
         });
       }
       document.getElementById('restartBtn').addEventListener('click', () => go(0));
+
+      const ANDROID_APK_URL = 'https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk';
+      const WINDOWS_DOWNLOADS = [
+        // أضف روابط نسخة الويندوز هنا في هذا الشكل:
+        // { label: 'تحميل نسخة الويندوز', url: 'https://example.com/darb-windows-setup.exe' }
+      ];
+
+      const androidBtn = document.getElementById('androidDlBtn');
+      const winContainer = document.getElementById('winLinksContainer');
+      const dlNote = document.getElementById('dlNote');
+
+      function bindDownloadAction(el, url, labelText) {
+        if (!el || !url) return;
+        el.href = url;
+        el.addEventListener('click', (e) => {
+          if (window.Android && typeof window.Android.onDownloadClick === 'function') {
+            e.preventDefault();
+            window.Android.onDownloadClick(url);
+            if (dlNote) dlNote.textContent = 'جاري بدء التحميل: ' + labelText;
+          } else {
+            el.setAttribute('target', '_blank');
+            if (dlNote) dlNote.textContent = 'جاري فتح رابط التحميل: ' + labelText;
+          }
+        });
+      }
+
+      bindDownloadAction(androidBtn, ANDROID_APK_URL, 'نسخة الأندرويد (v1.36)');
+
+      if (winContainer && Array.isArray(WINDOWS_DOWNLOADS)) {
+        WINDOWS_DOWNLOADS.forEach((item, idx) => {
+          if (!item || !item.url) return;
+          const a = document.createElement('a');
+          a.className = 'cta-btn win-dl';
+          a.textContent = item.label || ('نسخة الويندوز ' + (idx + 1));
+          winContainer.appendChild(a);
+          bindDownloadAction(a, item.url, a.textContent);
+        });
+      }
+
 
       window.addEventListener('resize', () => {
         computeLayout();
