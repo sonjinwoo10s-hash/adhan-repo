@@ -431,6 +431,19 @@
     .dots.light .dot.active {
       background: var(--light);
     }
+  
+    .cta-btn.primary-dl {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #1A130C;
+      font-weight: 700;
+    }
+    .cta-btn.primary-dl:hover {
+      background: var(--light);
+      border-color: var(--light);
+      color: var(--dark);
+    }
+
   </style>
 </head>
 <body>
@@ -551,7 +564,11 @@
     <section class="layer scene-layer" id="sceneLayer">
       <div class="cta" id="ctaBlock">
         <h2>من القلب،<br>إلى درب الطاعة والعلم.</h2>
-        <a class="cta-btn" id="restartBtn">العودة للبداية</a>
+        <div class="cta-actions" style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;align-items:center;">
+          <a class="cta-btn primary-dl" id="downloadBtn" rel="noopener noreferrer">تحميل التطبيق</a>
+          <a class="cta-btn secondary-rst" id="restartBtn" style="opacity:0.88;">العودة للبداية</a>
+        </div>
+        <div class="dl-note" id="dlNote" style="margin-top:12px;font-size:12.5px;color:rgba(246,238,226,0.78);min-height:18px;"></div>
       </div>
       <div class="pedestal" id="pedestal"></div>
     </section>
@@ -920,6 +937,25 @@
 
       navLinks.forEach(a => a.addEventListener('click', () => go(Number(a.dataset.go))));
       dotEls.forEach(d => d.addEventListener('click', () => go(Number(d.dataset.go))));
+      const DOWNLOAD_URL = 'https://github.com/sonjinwoo10s-hash/adhan-repo/releases/latest';
+      const downloadBtn = document.getElementById('downloadBtn');
+      const dlNote = document.getElementById('dlNote');
+      if (downloadBtn) {
+        downloadBtn.href = DOWNLOAD_URL;
+        downloadBtn.addEventListener('click', (e) => {
+          if (!DOWNLOAD_URL || DOWNLOAD_URL.includes('releases/latest')) {
+            // لو حبيت تربطه بملف أو صفحة معينة لاحقاً عدّل ثابت DOWNLOAD_URL
+          }
+          if (window.Android && typeof window.Android.onDownloadClick === 'function') {
+            e.preventDefault();
+            window.Android.onDownloadClick(DOWNLOAD_URL);
+            if (dlNote) dlNote.textContent = 'جاري بدء التحميل داخل التطبيق...';
+          } else {
+            downloadBtn.setAttribute('target', '_blank');
+            if (dlNote) dlNote.textContent = 'يتم فتح صفحة تحميل أحدث إصدار...';
+          }
+        });
+      }
       document.getElementById('restartBtn').addEventListener('click', () => go(0));
 
       window.addEventListener('resize', () => {
