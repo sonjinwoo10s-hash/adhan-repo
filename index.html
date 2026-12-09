@@ -1,26 +1,21 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" class="intro">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <title>درب المسلم — رفيقك اليومي للعبادة والعلم</title>
+  <title>درب المسلم — نفحات الطاعة والعلم</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #FAF4EC;
-      --hero-bg: #FBF4E9;
-      --bg3: #F2E6D3;
-      --accent: #C79A67;
-      --gold: #B8864B;
+      --bg-tint: #FBF4E9;
       --ink: #2A2118;
-      --ink-soft: #4A3D30;
-      --mark: #EDE3D4;
-      --dark: #1E241E;
-      --light: #F6EEE2;
-      --hairline: rgba(42, 33, 24, 0.16);
-      --c: 1px;
+      --sub-ink: #6B5644;
+      --btn-bg: #2A2118;
+      --btn-fg: #FAF4EC;
+      --accent: rgb(199, 154, 103);
+      --rem-base: 16px;
     }
 
     *, *::before, *::after {
@@ -35,963 +30,668 @@
       height: 100%;
       overflow: hidden;
       overscroll-behavior: none;
-      background: var(--bg);
+      background-color: var(--bg-tint);
       color: var(--ink);
       font-family: 'Cairo', sans-serif;
       -webkit-font-smoothing: antialiased;
       user-select: none;
+      transition: background-color 0.45s ease, color 0.45s ease;
     }
 
-    .stage {
+    .hero-stage {
       position: fixed;
       inset: 0;
       width: 100vw;
       height: 100svh;
       overflow: hidden;
+      cursor: pointer;
     }
 
+    /* Decorative background & ambient glow */
+    .ambient-layer {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        radial-gradient(circle at 29% 46%, rgba(199, 154, 103, 0.22) 0%, rgba(199, 154, 103, 0.04) 42%, transparent 70%),
+        radial-gradient(circle at 75% 30%, rgba(255, 255, 255, 0.45) 0%, transparent 55%);
+      transition: filter 0.45s ease, opacity 0.45s ease;
+      pointer-events: none;
+    }
+
+    /* Left Focal Emblem (Crystal / Lantern / Mihrab fusion) */
+    .visual-anchor {
+      position: absolute;
+      left: 29%;
+      top: 50%;
+      transform: translate(-50%, -52%);
+      width: clamp(190px, 28vw, 390px);
+      aspect-ratio: 4 / 5;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      transition: transform 0.65s cubic-bezier(.22, 1, .36, 1), filter 0.45s ease;
+    }
+
+    .visual-anchor svg {
+      width: 100%;
+      height: 100%;
+      filter: drop-shadow(0 24px 36px rgba(42, 33, 24, 0.18));
+    }
+
+    .floor-glow {
+      position: absolute;
+      left: 29%;
+      top: calc(50% + clamp(95px, 14vw, 195px));
+      transform: translateX(-50%);
+      width: clamp(160px, 24vw, 320px);
+      height: 22px;
+      border-radius: 50%;
+      background: radial-gradient(ellipse at center, var(--accent) 0%, transparent 72%);
+      opacity: 0.35;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    /* Top Nav */
     nav {
       position: fixed;
       top: 0;
       left: 0;
       right: 0;
-      z-index: 30;
+      height: 76px;
+      padding: 0 clamp(18px, 4vw, 64px);
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      padding: clamp(14px, calc(24 * var(--c)), 32px) clamp(18px, calc(40 * var(--c)), 54px);
-      font-size: clamp(12px, calc(16 * var(--c)), 18px);
-      font-weight: 600;
+      justify-content: space-between;
+      z-index: 20;
       color: var(--ink);
-      transition: color 0.5s ease, opacity 0.45s ease;
     }
 
-    nav.light {
-      color: var(--light);
-    }
-
-    html.intro nav {
-      opacity: 0;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: clamp(12px, calc(26 * var(--c)), 36px);
-    }
-
-    nav a {
-      position: relative;
-      text-decoration: none;
+    .brand-logo {
+      font-family: 'Amiri', serif;
+      font-size: clamp(24px, 2.5vw, 38px);
+      font-weight: 700;
+      line-height: 1;
       color: inherit;
+    }
+
+    .nav-items {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 2.4vw, 36px);
+      font-size: clamp(12.5px, 1.05vw, 15.5px);
+      font-weight: 600;
+    }
+
+    .nav-items button {
+      position: relative;
+      background: none;
+      border: none;
+      color: inherit;
+      font-family: inherit;
+      font-size: inherit;
+      font-weight: inherit;
       padding: 6px 2px;
       cursor: pointer;
     }
 
-    nav a::after {
+    .nav-items button::after {
       content: '';
       position: absolute;
       right: 0;
-      bottom: 2px;
+      bottom: 0;
       width: 100%;
       height: 1.5px;
       background: currentColor;
       transform: scaleX(0);
       transform-origin: right;
-      transition: transform 0.35s cubic-bezier(.3, 0, .15, 1);
+      transition: transform 0.3s ease;
     }
 
-    nav a:hover::after,
-    nav a.active::after {
+    .nav-items button:hover::after,
+    .nav-items button.active::after {
       transform: scaleX(1);
     }
 
-    .layer {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      will-change: transform, opacity;
-    }
-
-    /* Scene 0: Hero */
-    .hero-layer {
-      background: radial-gradient(circle at 50% 38%, #FFFDF9 0%, var(--hero-bg) 58%, #EFE2CE 100%);
-      z-index: 1;
-    }
-
-    .hero-bg-pattern {
-      position: absolute;
-      inset: 0;
-      opacity: 0.35;
-      background-image: radial-gradient(var(--accent) 0.75px, transparent 0.75px);
-      background-size: 28px 28px;
-      pointer-events: none;
-    }
-
-    .wordmark {
-      position: absolute;
-      left: 50%;
-      transform: translateX(-50%);
-      font-family: 'Amiri', serif;
-      font-weight: 700;
-      color: var(--mark);
-      line-height: 1;
-      white-space: nowrap;
-      pointer-events: none;
-      z-index: 2;
-      transition: opacity 0.55s ease;
-    }
-
-    html.intro .wordmark {
-      opacity: 0;
-    }
-
-    .hero-subtitle {
-      position: absolute;
-      left: 50%;
-      transform: translateX(-50%);
-      text-align: center;
-      color: var(--ink-soft);
-      font-size: clamp(13px, calc(18 * var(--c)), 22px);
-      font-weight: 500;
-      z-index: 4;
-      width: 90%;
-      max-width: 540px;
-    }
-
-    /* Scene 1: Features Ring */
-    .ingr-layer {
-      z-index: 6;
-      pointer-events: none;
-    }
-
-    .chip {
-      position: absolute;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      transform: translate(-50%, -50%);
-    }
-
-    .chip-inner {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      opacity: 0;
-      transform: scale(0.72);
-      transition: opacity 0.5s cubic-bezier(.25, .1, .25, 1), transform 0.7s cubic-bezier(.3, 0, .15, 1);
-    }
-
-    .ingr-layer.on .chip-inner {
-      opacity: 1;
-      transform: scale(1);
-    }
-
-    .chip-circle {
-      width: var(--chip-d, 96px);
-      height: var(--chip-d, 96px);
-      border-radius: 50%;
-      background: var(--bg);
-      border: 1px solid var(--hairline);
-      box-shadow: 0 10px 24px rgba(42, 33, 24, 0.08);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 18%;
-      color: var(--gold);
-    }
-
-    .chip-circle svg {
-      width: 100%;
-      height: 100%;
-    }
-
-    .chip-name {
-      margin-top: 10px;
-      font-weight: 700;
-      font-size: clamp(12px, calc(19 * var(--c)), 21px);
-      color: var(--ink);
-      white-space: nowrap;
-    }
-
-    .chip-desc {
-      margin-top: 2px;
-      font-size: clamp(10.5px, calc(15 * var(--c)), 17px);
-      color: var(--ink-soft);
-      line-height: 1.35;
-      max-width: 180px;
-    }
-
-    /* Scene 2: Benefits Panel */
-    .bene-layer {
-      background: var(--bg3);
-      z-index: 4;
-      transform: translateY(100%);
-    }
-
-    .rows {
-      position: absolute;
-      display: flex;
-      flex-direction: column;
-      gap: clamp(14px, calc(32 * var(--c)), 38px);
-    }
-
-    .row {
-      display: flex;
-      align-items: center;
-      gap: clamp(14px, calc(22 * var(--c)), 28px);
-      opacity: 0;
-      transform: translateX(-50px);
-      transition: opacity 0.6s cubic-bezier(.25, .1, .25, 1), transform 0.95s cubic-bezier(.3, 0, .05, 1);
-    }
-
-    .bene-layer.on .row {
-      opacity: 1;
-      transform: translateX(0);
-    }
-
-    .bene-layer.on .row:nth-child(2) { transition-delay: 0.12s; }
-    .bene-layer.on .row:nth-child(3) { transition-delay: 0.24s; }
-
-    .row-thumb {
-      flex-shrink: 0;
-      width: clamp(48px, calc(84 * var(--c)), 94px);
-      height: clamp(48px, calc(84 * var(--c)), 94px);
-      border-radius: 50%;
-      background: var(--bg);
-      border: 1px solid var(--hairline);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 18px;
-      color: var(--gold);
-      box-shadow: 0 8px 20px rgba(42, 33, 24, 0.06);
-    }
-
-    .row-text h3 {
-      font-family: 'Amiri', serif;
-      font-size: clamp(17px, calc(25 * var(--c)), 28px);
-      font-weight: 700;
-      color: var(--ink);
-      line-height: 1.2;
-    }
-
-    .row-text p {
-      margin-top: 4px;
-      font-size: clamp(12px, calc(16 * var(--c)), 18px);
-      color: var(--ink-soft);
-      line-height: 1.5;
-      max-width: 340px;
-    }
-
-    /* Scene 3: Final Dark Scene */
-    .scene-layer {
-      background: radial-gradient(circle at 50% 65%, #2D382D 0%, var(--dark) 75%);
-      z-index: 7;
-      transform: translateY(100%);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .pedestal {
-      position: absolute;
-      left: 50%;
-      transform: translateX(-50%);
-      width: clamp(180px, calc(260 * var(--c)), 320px);
-      height: 18px;
-      border-radius: 50%;
-      background: radial-gradient(ellipse at center, rgba(199, 154, 103, 0.45) 0%, rgba(199, 154, 103, 0.05) 70%, transparent 100%);
-      pointer-events: none;
-    }
-
-    .cta {
-      position: relative;
-      z-index: 10;
-      text-align: center;
-      color: var(--light);
-      padding: 0 20px;
-    }
-
-    .cta h2 {
-      font-family: 'Amiri', serif;
-      font-weight: 700;
-      font-size: clamp(24px, calc(42 * var(--c)), 48px);
-      line-height: 1.4;
-      letter-spacing: 0.02em;
-      opacity: 0;
-      transform: translateY(24px);
-      transition: opacity 0.9s ease, transform 1s cubic-bezier(.22, 1, .36, 1);
-    }
-
-    .scene-layer.on .cta h2 {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .cta-actions {
-      display: flex;
-      gap: 14px;
-      justify-content: center;
-      align-items: center;
-      flex-wrap: wrap;
-      margin-top: clamp(18px, calc(28 * var(--c)), 34px);
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.9s ease 0.15s, transform 1s cubic-bezier(.22, 1, .36, 1) 0.15s;
-    }
-
-    .scene-layer.on .cta-actions {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .cta-btn {
-      display: inline-block;
-      padding: 0.72em 2.2em;
-      border: 1px solid rgba(246, 238, 226, 0.7);
-      border-radius: 999px;
-      color: var(--light);
-      text-decoration: none;
-      font-weight: 600;
-      font-size: clamp(13px, calc(16 * var(--c)), 18px);
-      cursor: pointer;
-      transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
-    }
-
-    .cta-btn.primary-dl {
-      background: var(--gold);
-      border-color: var(--gold);
-      color: #1A130C;
-      font-weight: 700;
-    }
-
-    .cta-btn.primary-dl:hover,
-    .cta-btn:hover {
-      background: var(--light);
-      border-color: var(--light);
-      color: var(--dark);
-    }
-
-    .dl-status {
-      margin-top: 12px;
-      font-size: 12.5px;
-      color: rgba(246, 238, 226, 0.8);
-      min-height: 18px;
-    }
-
-    .pinned-emblem {
+    /* Right Copy Block */
+    .copy-block {
       position: fixed;
-      top: 0;
-      left: 0;
-      z-index: 8;
-      pointer-events: none;
-      transform-origin: 50% 100%;
-      filter: drop-shadow(0 20px 28px rgba(42, 33, 24, 0.2));
-      will-change: transform, opacity;
-    }
-
-    html.intro .pinned-emblem {
-      opacity: 0;
-    }
-
-    .hint {
-      position: fixed;
-      bottom: 18px;
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 25;
-      font-size: 12px;
-      color: var(--ink-soft);
-      opacity: 0.75;
-      transition: opacity 0.4s ease, color 0.4s ease;
-      pointer-events: none;
-    }
-
-    .hint.light {
-      color: var(--light);
-    }
-
-    .dots {
-      position: fixed;
-      left: 18px;
-      top: 50%;
+      left: 57.8%;
+      top: 46%;
       transform: translateY(-50%);
+      width: min(440px, 36vw);
+      z-index: 15;
+      text-align: right;
+    }
+
+    .clip-line {
+      overflow: hidden;
+      display: block;
+    }
+
+    .clip-inner {
+      display: block;
+      transition: transform 0.45s cubic-bezier(.22, 1, .36, 1), opacity 0.4s ease;
+    }
+
+    .clip-inner.out {
+      transform: translateY(-110%);
+      opacity: 0;
+    }
+
+    .eyebrow {
+      font-size: clamp(11px, 1.05vw, 14px);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .big-title {
+      font-family: 'Amiri', serif;
+      font-size: clamp(42px, 5.6vw, 84px);
+      font-weight: 700;
+      line-height: 1.02;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: clamp(13px, 1.25vw, 17px);
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+
+    .paragraph {
+      font-size: clamp(13px, 1.1vw, 15.5px);
+      line-height: 1.65;
+      color: var(--sub-ink);
+      margin-bottom: 22px;
+    }
+
+    .actions-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .discover-btn,
+    .dl-apk-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 26px;
+      border-radius: 999px;
+      font-family: 'Cairo', sans-serif;
+      font-size: clamp(13px, 1.05vw, 15px);
+      font-weight: 700;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .discover-btn {
+      background: var(--btn-bg);
+      color: var(--btn-fg);
+    }
+
+    .discover-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(42, 33, 24, 0.2);
+    }
+
+    .dl-apk-btn {
+      background: var(--accent);
+      color: #1A130C;
+    }
+
+    .dl-apk-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(42, 33, 24, 0.22);
+    }
+
+    /* Bottom Dashes Pagination */
+    .dashes {
+      position: fixed;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 14px;
       z-index: 25;
+    }
+
+    .dash-wrap {
+      position: relative;
       display: flex;
       flex-direction: column;
-      gap: 10px;
-    }
-
-    .dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: rgba(42, 33, 24, 0.25);
-      transition: transform 0.3s ease, background 0.3s ease;
+      align-items: center;
       cursor: pointer;
+      padding: 6px 2px;
     }
 
-    .dot.active {
-      background: var(--gold);
-      transform: scale(1.45);
-    }
-
-    .dots.light .dot {
-      background: rgba(246, 238, 226, 0.3);
-    }
-
-    .dots.light .dot.active {
-      background: var(--light);
-    }
-  
-    .tap-nav-btn {
-      padding: 7px 18px;
-      border-radius: 999px;
-      border: 1px solid rgba(42, 33, 24, 0.25);
-      background: rgba(250, 244, 236, 0.85);
-      color: var(--ink);
-      font-family: 'Cairo', sans-serif;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.25s ease, color 0.25s ease, opacity 0.25s ease, border-color 0.25s ease;
-    }
-    .tap-nav-btn.primary-step {
-      background: var(--gold);
-      border-color: var(--gold);
-      color: #1A130C;
+    .dash-label {
+      position: absolute;
+      bottom: 20px;
+      white-space: nowrap;
+      font-size: 11.5px;
       font-weight: 700;
-    }
-    .tap-controls.light .tap-nav-btn {
-      background: rgba(246, 238, 226, 0.14);
-      border-color: rgba(246, 238, 226, 0.55);
-      color: var(--light);
-    }
-    .tap-controls.light .tap-nav-btn.primary-step {
-      background: var(--gold);
-      border-color: var(--gold);
-      color: #1A130C;
-    }
-    .tap-controls.light {
-      color: var(--light);
-    }
-    .tap-nav-btn:disabled {
-      opacity: 0.35;
-      cursor: not-allowed;
+      color: var(--ink);
+      background: rgba(255, 255, 255, 0.85);
+      padding: 2px 8px;
+      border-radius: 6px;
+      opacity: 0;
+      transform: translateY(4px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
     }
 
+    .dash-wrap:hover .dash-label {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .dash-bar {
+      width: 56px;
+      height: 3.5px;
+      border-radius: 999px;
+      background: var(--ink);
+      opacity: 0.24;
+      transition: opacity 0.25s ease, height 0.25s ease, background-color 0.25s ease;
+    }
+
+    .dash-wrap.active .dash-bar {
+      opacity: 1;
+      background: var(--accent);
+    }
+
+    .dash-wrap:hover .dash-bar {
+      height: 5px;
+      opacity: 0.85;
+    }
+
+    /* Bottom-Left Quick Step Button (Tap Navigation) */
+    .chat-fab {
+      position: fixed;
+      bottom: 24px;
+      left: 28px;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: var(--btn-bg);
+      color: var(--btn-fg);
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 25;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.18);
+      transition: transform 0.3s cubic-bezier(.34, 1.56, .64, 1);
+    }
+
+    .chat-fab:hover {
+      transform: scale(1.08);
+    }
+
+    .accent-dot {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      transition: background-color 0.4s ease;
+    }
+
+    /* Portrait / Mobile Responsive Layout */
+    @media (max-aspect-ratio: 11/10) {
+      .nav-items {
+        display: none;
+      }
+
+      .visual-anchor {
+        left: 50%;
+        top: 24%;
+        transform: translate(-50%, -42%);
+        width: clamp(135px, 34vw, 210px);
+      }
+
+      .floor-glow {
+        left: 50%;
+        top: calc(24% + clamp(58px, 15vw, 92px));
+        width: clamp(130px, 32vw, 190px);
+      }
+
+      .copy-block {
+        left: 24px;
+        right: 24px;
+        top: auto;
+        bottom: 76px;
+        width: auto;
+        transform: none;
+      }
+
+      .big-title {
+        font-size: clamp(34px, 9.5vw, 56px);
+      }
+
+      .paragraph {
+        margin-bottom: 14px;
+        font-size: 13px;
+        line-height: 1.5;
+      }
+
+      .chat-fab {
+        width: 44px;
+        height: 44px;
+        bottom: 20px;
+        left: 16px;
+      }
+    }
   </style>
 </head>
 <body>
-  <div class="stage" id="stage">
-    <nav id="nav">
-      <div class="brand" style="font-family: 'Amiri', serif; font-size: 1.25em;">درب المسلم</div>
-      <div class="nav-links">
-        <a data-go="0" class="active">الرئيسية</a>
-        <a data-go="1">الأقسام</a>
-        <a data-go="2">المميزات</a>
-        <a data-go="3">التحميل</a>
+  <div class="hero-stage" id="stage" title="اضغط للتبديل بين النفحات">
+    <div class="ambient-layer" id="ambient"></div>
+
+    <nav>
+      <div class="brand-logo">درب المسلم</div>
+      <div class="nav-items" id="navItems">
+        <button type="button" data-idx="0" class="active">السكينة</button>
+        <button type="button" data-idx="1">الضياء</button>
+        <button type="button" data-idx="2">الخشوع</button>
       </div>
     </nav>
 
-    <div class="dots" id="dots">
-      <div class="dot active" data-go="0"></div>
-      <div class="dot" data-go="1"></div>
-      <div class="dot" data-go="2"></div>
-      <div class="dot" data-go="3"></div>
-    </div>
-
-    <section class="layer hero-layer" id="heroLayer">
-      <div class="hero-bg-pattern"></div>
-      <h1 class="wordmark" id="wordmark">درب المسلم</h1>
-      <p class="hero-subtitle" id="heroSub">مواقيت الصلاة، الأذان، القرآن الكريم، والدورات العلمية في مكان واحد</p>
-    </section>
-
-    <section class="layer ingr-layer" id="ingrLayer">
-      <div class="chip" id="chip0">
-        <div class="chip-inner">
-          <div class="chip-circle">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2L14.5 7H9.5L12 2Z"/><path d="M7 10H17V21H7V10Z"/><path d="M4 21H20"/><path d="M10 14H14V21H10V14Z"/></svg>
-          </div>
-          <div class="chip-name">الأذان والمواقيت</div>
-          <div class="chip-desc">أصوات نخبة المؤذنين وتنبيهات دقيقة</div>
-        </div>
-      </div>
-
-      <div class="chip" id="chip1">
-        <div class="chip-inner">
-          <div class="chip-circle">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-          </div>
-          <div class="chip-name">القرآن الكريم</div>
-          <div class="chip-desc">مصحف كامل مع التفسير والتلاوات</div>
-        </div>
-      </div>
-
-      <div class="chip" id="chip2">
-        <div class="chip-inner">
-          <div class="chip-circle">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-          </div>
-          <div class="chip-name">الدورات العلمية</div>
-          <div class="chip-desc">سلاسل شرعية وتربوية متجددة</div>
-        </div>
-      </div>
-
-      <div class="chip" id="chip3">
-        <div class="chip-inner">
-          <div class="chip-circle">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
-          </div>
-          <div class="chip-name">اتجاه القبلة</div>
-          <div class="chip-desc">بوصلة دقيقة تحدد القبلة فوراً</div>
-        </div>
-      </div>
-
-      <div class="chip" id="chip4">
-        <div class="chip-inner">
-          <div class="chip-circle">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-          </div>
-          <div class="chip-name">الأذكار والورد</div>
-          <div class="chip-desc">أذكار الصباح والمساء وعداد التسبيح</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="layer bene-layer" id="beneLayer">
-      <div class="rows" id="rowsBlock">
-        <div class="row">
-          <div class="row-thumb">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          </div>
-          <div class="row-text">
-            <h3>تجربة هادئة بلا إعلانات</h3>
-            <p>واجهة نقية مصممة للخشوع والتركيز دون أي نوافذ منبثقة أو تشتيت.</p>
-          </div>
-        </div>
-
-        <div class="row">
-          <div class="row-thumb">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
-          </div>
-          <div class="row-text">
-            <h3>يعمل بدون إنترنت</h3>
-            <p>تصفح المصحف والأذكار والمكتبة المحفوظة في أي وقت حتى مع انقطاع الشبكة.</p>
-          </div>
-        </div>
-
-        <div class="row">
-          <div class="row-thumb">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
-          </div>
-          <div class="row-text">
-            <h3>تحديثات سحابية مستمرة</h3>
-            <p>إضافة مستمرة لأصوات المؤذنين والدورات العلمية تلقائياً بضغطة زر.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="layer scene-layer" id="sceneLayer">
-      <div class="cta" id="ctaBlock">
-        <h2>من القلب،<br>إلى درب الطاعة والعلم.</h2>
-        <div class="cta-actions">
-          <a class="cta-btn primary-dl" id="androidDownloadBtn" href="https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk" target="_blank" rel="noopener noreferrer">تحميل التطبيق (أندرويد)</a>
-          <a class="cta-btn" id="restartBtn">العودة للبداية</a>
-        </div>
-        <div class="dl-status" id="dlStatus">الإصدار الحالي: v1.36</div>
-      </div>
-      <div class="pedestal" id="pedestal"></div>
-    </section>
-
-    <div class="pinned-emblem" id="emblem">
-      <svg viewBox="0 0 320 380" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <div class="visual-anchor" id="visualAnchor">
+      <svg viewBox="0 0 320 400" fill="none" xmlns="http://www.w3.org/2000/svg">
         <defs>
-          <linearGradient id="archGrad" x1="160" y1="20" x2="160" y2="360" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#D9B382"/>
-            <stop offset="55%" stop-color="#B8864B"/>
-            <stop offset="100%" stop-color="#7D5629"/>
+          <linearGradient id="crystalGrad" x1="60" y1="40" x2="260" y2="360" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.92"/>
+            <stop offset="50%" stop-color="#E7C89B" stop-opacity="0.65"/>
+            <stop offset="100%" stop-color="#B8864B" stop-opacity="0.85"/>
           </linearGradient>
-          <linearGradient id="innerBg" x1="160" y1="45" x2="160" y2="345" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#2E3B32"/>
-            <stop offset="100%" stop-color="#19211B"/>
+          <linearGradient id="pourGrad" x1="160" y1="0" x2="160" y2="210" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#D9A066" stop-opacity="0.1"/>
+            <stop offset="65%" stop-color="#C79A67" stop-opacity="0.9"/>
+            <stop offset="100%" stop-color="#9A6B38" stop-opacity="1"/>
           </linearGradient>
-          <radialGradient id="lanternGlow" cx="50%" cy="45%" r="45%">
-            <stop offset="0%" stop-color="#FFE8A3" stop-opacity="0.9"/>
-            <stop offset="55%" stop-color="#C79A67" stop-opacity="0.25"/>
-            <stop offset="100%" stop-color="#C79A67" stop-opacity="0"/>
-          </radialGradient>
         </defs>
-        <path d="M40 356V165C40 96 105 44 160 18C215 44 280 96 280 165V356H40Z" fill="url(#innerBg)" stroke="url(#archGrad)" stroke-width="8"/>
-        <path d="M56 344V170C56 110 112 63 160 39C208 63 264 110 264 170V344H56Z" stroke="#E5C598" stroke-width="2" stroke-opacity="0.55"/>
-        <circle cx="160" cy="175" r="88" fill="url(#lanternGlow)"/>
-        <path d="M168 78A22 22 0 1 0 185 112A18 18 0 1 1 168 78Z" fill="#F4D59E"/>
-        <line x1="160" y1="39" x2="160" y2="128" stroke="#E5C598" stroke-width="2.5"/>
-        <path d="M142 136L160 124L178 136H142Z" fill="#D9B382"/>
-        <rect x="140" y="136" width="40" height="58" rx="8" fill="#FFF3CC" stroke="#C79A67" stroke-width="3"/>
-        <path d="M136 194H184L174 206H146L136 194Z" fill="#B8864B"/>
-        <path d="M92 288C118 278 142 282 160 294C178 282 202 278 228 288V324C202 314 178 318 160 330C142 318 118 314 92 324V288Z" fill="#FAF4EC" stroke="#C79A67" stroke-width="3"/>
-        <line x1="160" y1="294" x2="160" y2="330" stroke="#B8864B" stroke-width="2.5"/>
-        <rect x="26" y="352" width="268" height="12" rx="6" fill="url(#archGrad)"/>
+        <!-- Pouring stream -->
+        <path d="M160 0V145" stroke="url(#pourGrad)" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="160" cy="152" r="5" fill="#C79A67"/>
+        <!-- Faceted Arch & Vessel -->
+        <polygon points="160,52 255,125 245,352 75,352 65,125" fill="url(#crystalGrad)" stroke="#9A6B38" stroke-width="2.5"/>
+        <polygon points="160,72 232,134 224,334 96,334 88,134" fill="rgba(255,255,255,0.28)" stroke="rgba(154,107,56,0.45)" stroke-width="1.5"/>
+        <!-- Inner Lantern & Crescent -->
+        <path d="M168 118A20 20 0 1 0 183 148A16 16 0 1 1 168 118Z" fill="#7D5224"/>
+        <rect x="144" y="168" width="32" height="44" rx="6" fill="#FFF6DC" stroke="#9A6B38" stroke-width="2.2"/>
+        <path d="M106 266C128 258 146 262 160 272C174 262 192 258 214 266V298C192 290 174 294 160 304C146 294 128 290 106 298V266Z" fill="#FAF4EC" stroke="#9A6B38" stroke-width="2.2"/>
       </svg>
     </div>
+    <div class="floor-glow"></div>
 
-    <div class="tap-controls" id="tapControls" style="position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:26;display:flex;align-items:center;gap:12px;">
-      <button type="button" id="prevSceneBtn" class="tap-nav-btn">السابق</button>
-      <span id="sceneCounter" style="font-size:12.5px;font-weight:600;opacity:0.85;min-width:56px;text-align:center;">1 / 4</span>
-      <button type="button" id="nextSceneBtn" class="tap-nav-btn primary-step">التالي</button>
+    <main class="copy-block" id="copyBlock">
+      <span class="clip-line"><span class="clip-inner eyebrow" id="elEyebrow">رفيق يومي متكامل</span></span>
+      <span class="clip-line"><span class="clip-inner big-title" id="elTitle">السكينة</span></span>
+      <span class="clip-line"><span class="clip-inner subtitle" id="elSubtitle">مواقيت الصلاة والأذان</span></span>
+      <span class="clip-line"><span class="clip-inner paragraph" id="elParagraph">تنبيهات دقيقة لمواقيت الصلاة وأصوات خاشعة للمؤذنين لتبدأ يومك بطمأنينة وانتظام في أي مكان.</span></span>
+
+      <div class="actions-row">
+        <a id="dlApkBtn" class="dl-apk-btn" href="https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk" target="_blank" rel="noopener noreferrer">تحميل التطبيق (APK)</a>
+        <button type="button" class="discover-btn" id="nextVariantBtn">النفحة التالية</button>
+      </div>
+    </main>
+
+    <div class="dashes" id="dashes">
+      <div class="dash-wrap active" data-idx="0">
+        <span class="dash-label">السكينة</span>
+        <div class="dash-bar"></div>
+      </div>
+      <div class="dash-wrap" data-idx="1">
+        <span class="dash-label">الضياء</span>
+        <div class="dash-bar"></div>
+      </div>
+      <div class="dash-wrap" data-idx="2">
+        <span class="dash-label">الخشوع</span>
+        <div class="dash-bar"></div>
+      </div>
     </div>
+
+    <button type="button" class="chat-fab" id="fabBtn" title="تبديل النفحة">
+      <span class="accent-dot" id="accentDot"></span>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+    </button>
   </div>
 
   <script>
     (() => {
-      const ANDROID_APK_URL = 'https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk';
+      const APK_URL = 'https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk';
 
-      const stage = document.getElementById('stage');
-      const nav = document.getElementById('nav');
-      const wordmark = document.getElementById('wordmark');
-      const heroSub = document.getElementById('heroSub');
-      const heroLayer = document.getElementById('heroLayer');
-      const ingrLayer = document.getElementById('ingrLayer');
-      const beneLayer = document.getElementById('beneLayer');
-      const sceneLayer = document.getElementById('sceneLayer');
-      const rowsBlock = document.getElementById('rowsBlock');
-      const ctaBlock = document.getElementById('ctaBlock');
-      const pedestal = document.getElementById('pedestal');
-      const emblem = document.getElementById('emblem');
-      const hint = document.getElementById('hint');
-      const dotsWrap = document.getElementById('dots');
-      const dlStatus = document.getElementById('dlStatus');
-      const chips = [0, 1, 2, 3, 4].map(i => document.getElementById('chip' + i));
-      const navLinks = Array.from(nav.querySelectorAll('a[data-go]'));
-      const dotEls = Array.from(dotsWrap.querySelectorAll('.dot'));
+      const VARIANTS = [
+        {
+          key: 'sakinah',
+          hue: 0,
+          gamma: 1.0,
+          mul: [1.0, 1.0, 1.0],
+          baseRgb: [251, 244, 233],
+          ink: '#2A2118',
+          subInk: '#6B5644',
+          btnBg: '#2A2118',
+          btnFg: '#FAF4EC',
+          accent: 'rgb(199, 154, 103)',
+          eyebrow: 'رفيق يومي متكامل',
+          title: 'السكينة',
+          subtitle: 'مواقيت الصلاة والأذان',
+          paragraph: 'تنبيهات دقيقة لمواقيت الصلاة وأصوات خاشعة للمؤذنين لتبدأ يومك بطمأنينة وانتظام في أي مكان.'
+        },
+        {
+          key: 'diya',
+          hue: -34,
+          gamma: 1.05,
+          mul: [1.02, 1.0, 0.94],
+          baseRgb: [244, 234, 214],
+          ink: '#2E1F12',
+          subInk: '#6E5035',
+          btnBg: '#2E1F12',
+          btnFg: '#FBF5EA',
+          accent: 'rgb(212, 152, 72)',
+          eyebrow: 'القرآن والعلم الشرعي',
+          title: 'الضياء',
+          subtitle: 'مصحف ودورات علمية',
+          paragraph: 'تلاوات وتفسير ميسّر مع دورات علمية وتربوية متجددة تضيء دربك بالمعرفة والفهم العميق.'
+        },
+        {
+          key: 'khushu',
+          hue: 62,
+          gamma: 1.02,
+          mul: [0.99, 0.99, 1.03],
+          baseRgb: [236, 231, 245],
+          ink: '#221A33',
+          subInk: '#564973',
+          btnBg: '#221A33',
+          btnFg: '#F6F3FC',
+          accent: 'rgb(142, 118, 198)',
+          eyebrow: 'ذكر وقبلة بلا إعلانات',
+          title: 'الخشوع',
+          subtitle: 'أذكار الصباح والمساء والقبلة',
+          paragraph: 'أذكار يومية وعداد تسبيح وتحديد دقيق للقبلة في واجهة هادئة دون إعلانات أو تشتيت.'
+        }
+      ];
 
-      const EMBLEM_RATIO = 380 / 320;
-      const BASE_W = 320;
-      emblem.style.width = BASE_W + 'px';
-      emblem.style.height = (BASE_W * EMBLEM_RATIO) + 'px';
+      function transformYiqGamma(rgb, hueDeg, gamma, mul) {
+        let r = rgb[0] / 255;
+        let g = rgb[1] / 255;
+        let b = rgb[2] / 255;
 
-      let vw = window.innerWidth;
-      let vh = stage.clientHeight || window.innerHeight;
-      let c = 1;
-      let isPortrait = false;
-      let keys = [];
-      let state = 0;
-      let lockedUntil = 0;
+        // RGB -> YIQ
+        const y = 0.299 * r + 0.587 * g + 0.114 * b;
+        let i = 0.596 * r - 0.275 * g - 0.321 * b;
+        let q = 0.212 * r - 0.523 * g + 0.311 * b;
 
-      const channels = {
-        emblem: { val: [0, 0, 240], segs: [] },
-        hero: { val: [1], segs: [] },
-        bene: { val: [0], segs: [] },
-        scene: { val: [0], segs: [] },
-        intro: { val: [0.26 * vh], segs: [] }
+        const rad = (hueDeg * Math.PI) / 180;
+        const cosH = Math.cos(rad);
+        const sinH = Math.sin(rad);
+        const i2 = i * cosH - q * sinH;
+        const q2 = i * sinH + q * cosH;
+
+        // YIQ -> RGB
+        r = y + 0.956 * i2 + 0.621 * q2;
+        g = y - 0.272 * i2 - 0.647 * q2;
+        b = y - 1.106 * i2 + 1.703 * q2;
+
+        r = Math.pow(Math.max(0, Math.min(1, r)), gamma) * mul[0];
+        g = Math.pow(Math.max(0, Math.min(1, g)), gamma) * mul[1];
+        b = Math.pow(Math.max(0, Math.min(1, b)), gamma) * mul[2];
+
+        return [
+          Math.round(Math.max(0, Math.min(255, r * 255))),
+          Math.round(Math.max(0, Math.min(255, g * 255))),
+          Math.round(Math.max(0, Math.min(255, b * 255)))
+        ];
+      }
+
+      let currentIdx = 0;
+      let animState = {
+        hue: VARIANTS[0].hue,
+        gamma: VARIANTS[0].gamma,
+        mul: [...VARIANTS[0].mul],
+        rgb: [...VARIANTS[0].baseRgb]
       };
+      let targetState = { ...animState, mul: [...animState.mul], rgb: [...animState.rgb] };
 
-      function cubicBezier(p1x, p1y, p2x, p2y) {
-        return function (t) {
-          if (t <= 0) return 0;
-          if (t >= 1) return 1;
-          const cx = 3 * p1x, bx = 3 * (p2x - p1x) - cx, ax = 1 - cx - bx;
-          const cy = 3 * p1y, by = 3 * (p2y - p1y) - cy, ay = 1 - cy - by;
-          let x = t;
-          for (let i = 0; i < 5; i++) {
-            const dx = ((ax * x + bx) * x + cx) * x - t;
-            const d = (3 * ax * x + 2 * bx) * x + cx;
-            if (Math.abs(d) < 1e-5) break;
-            x -= dx / d;
-          }
-          return ((ay * x + by) * x + cy) * x;
-        };
-      }
+      const elEyebrow = document.getElementById('elEyebrow');
+      const elTitle = document.getElementById('elTitle');
+      const elSubtitle = document.getElementById('elSubtitle');
+      const elParagraph = document.getElementById('elParagraph');
+      const textEls = [elEyebrow, elTitle, elSubtitle, elParagraph];
 
-      const EJ = cubicBezier(0.3, 0, 0.05, 1);
-      const EP = cubicBezier(0.3, 0, 0.15, 1);
-      const EY = cubicBezier(0.5, 0, 0.1, 1);
+      const dashWraps = Array.from(document.querySelectorAll('.dash-wrap'));
+      const navBtns = Array.from(document.querySelectorAll('#navItems button'));
+      const accentDot = document.getElementById('accentDot');
+      const visualAnchor = document.getElementById('visualAnchor');
+      const dlApkBtn = document.getElementById('dlApkBtn');
 
-      function setTarget(chName, toArr, dur, easeFn, delay = 0) {
-        const ch = channels[chName];
-        const now = performance.now();
-        ch.segs = [{
-          from: [...ch.val],
-          to: [...toArr],
-          start: now + delay,
-          dur: Math.max(1, dur),
-          ease: easeFn
-        }];
-      }
-
-      function snapChannel(chName, toArr) {
-        channels[chName].val = [...toArr];
-        channels[chName].segs = [];
-      }
-
-      function computeLayout() {
-        vw = window.innerWidth;
-        vh = stage.clientHeight || window.innerHeight;
-        c = Math.min(vw / 1440, vh / 900);
-        isPortrait = (vw / vh) < 0.9;
-        document.documentElement.style.setProperty('--c', c + 'px');
-
-        const navBottom = nav.getBoundingClientRect().bottom || 56;
-
-        const targetW = isPortrait ? 0.88 * vw : Math.min(820 * c, 0.82 * vw);
-        wordmark.style.fontSize = Math.max(54, targetW * 0.25) + 'px';
-        wordmark.style.top = Math.max(navBottom + 14, isPortrait ? 0.14 * vh : 0.16 * vh) + 'px';
-
-        const k0W = isPortrait ? Math.min(0.46 * vw, 220) : Math.min(270 * c, 280);
-        const k0Y = isPortrait ? 0.57 * vh : 0.61 * vh;
-        heroSub.style.top = (k0Y + 18) + 'px';
-
-        const chipD = isPortrait
-          ? Math.min(Math.max(56, 0.16 * vw), 86)
-          : Math.max(56, 108 * c);
-        document.documentElement.style.setProperty('--chip-d', chipD + 'px');
-
-        if (isPortrait) {
-          const row1Y = Math.max(navBottom + 16, 0.11 * vh) + chipD / 2;
-          const row2Y = row1Y + chipD + Math.max(76, 0.10 * vh);
-          const pCoords = [
-            [0.50 * vw, row1Y],
-            [0.20 * vw, row1Y + 0.32 * chipD],
-            [0.80 * vw, row1Y + 0.32 * chipD],
-            [0.26 * vw, row2Y],
-            [0.74 * vw, row2Y]
-          ];
-          chips.forEach((el, i) => {
-            el.style.left = pCoords[i][0] + 'px';
-            el.style.top = pCoords[i][1] + 'px';
-          });
-          const k1W = Math.min(0.54 * vw, 0.32 * vh);
-          const k1Y = Math.max(vh + 0.12 * k1W * EMBLEM_RATIO, row2Y + chipD / 2 + 76 + k1W * EMBLEM_RATIO);
-          keys[1] = [vw / 2, k1Y, k1W];
-        } else {
-          const ul = (vw - 1440 * c) / 2;
-          const ut = (vh - 900 * c) / 2;
-          const kx = Math.max(c, 0.94 * vw / 1440);
-          const dy = Math.max(0, navBottom + 10 - (ut + 195 * c - chipD / 2));
-          const dCoords = [
-            [720, 195],
-            [455, 270],
-            [985, 270],
-            [235, 420],
-            [1205, 420]
-          ];
-          chips.forEach((el, i) => {
-            const sx = vw / 2 + (dCoords[i][0] - 720) * kx;
-            const sy = ut + dCoords[i][1] * c + dy;
-            el.style.left = sx + 'px';
-            el.style.top = sy + 'px';
-          });
-          const k1W = Math.min(390 * c, 380);
-          keys[1] = [vw / 2, ut + 965 * c + dy, k1W];
-        }
-
-        keys[0] = [vw / 2, k0Y, k0W];
-
-        if (isPortrait) {
-          rowsBlock.style.left = Math.max(18, 0.06 * vw) + 'px';
-          rowsBlock.style.right = Math.max(18, 0.06 * vw) + 'px';
-          rowsBlock.style.top = (navBottom + 16) + 'px';
-          rowsBlock.style.transform = 'none';
-          const k2W = Math.min(0.36 * vw, 0.21 * vh);
-          keys[2] = [vw / 2, 0.89 * vh, k2W];
-        } else {
-          const ul = (vw - 1440 * c) / 2;
-          rowsBlock.style.left = (ul + 150 * c) + 'px';
-          rowsBlock.style.right = 'auto';
-          rowsBlock.style.top = '50%';
-          rowsBlock.style.transform = 'translateY(-46%)';
-          const k2W = Math.min(310 * c, 300);
-          keys[2] = [ul + 1020 * c, 0.72 * vh, k2W];
-        }
-
-        const ctaTop = isPortrait ? Math.max(navBottom + 24, 0.14 * vh) : Math.max(navBottom + 28, 0.17 * vh);
-        ctaBlock.style.marginTop = ctaTop + 'px';
-        const k3W = isPortrait ? Math.min(0.42 * vw, 190) : Math.min(220 * c, 230);
-        const k3Y = isPortrait ? 0.83 * vh : 0.84 * vh;
-        keys[3] = [vw / 2, k3Y, k3W];
-        pedestal.style.top = (k3Y - 8) + 'px';
-      }
-
-      let classTimers = [];
-      function clearClassTimers() {
-        classTimers.forEach(t => clearTimeout(t));
-        classTimers = [];
-      }
-
-      function updateIndicators(idx) {
-        navLinks.forEach(a => a.classList.toggle('active', Number(a.dataset.go) === idx));
-        dotEls.forEach(d => d.classList.toggle('active', Number(d.dataset.go) === idx));
-        const isDark = idx === 3;
-        nav.classList.toggle('light', isDark);
-        dotsWrap.classList.toggle('light', isDark);
-        hint.classList.toggle('light', isDark);
-        hint.textContent = isDark ? 'اضغط العودة للبداية أو اسحب للرجوع' : 'اسحب لأعلى أو استخدم الأسهم للتنقل';
-      }
-
-      function go(next, instant = false) {
-        next = Math.max(0, Math.min(3, next));
-        if (next === state && !instant) return;
-        const prev = state;
-        state = next;
-        clearClassTimers();
-        updateIndicators(state);
-
-        if (instant) {
-          snapChannel('emblem', keys[state]);
-          snapChannel('hero', [state === 0 ? 1 : 0]);
-          snapChannel('bene', [state === 2 ? 1 : 0]);
-          snapChannel('scene', [state === 3 ? 1 : 0]);
-          ingrLayer.classList.toggle('on', state === 1);
-          beneLayer.classList.toggle('on', state === 2);
-          sceneLayer.classList.toggle('on', state === 3);
-          return;
-        }
-
-        ingrLayer.classList.remove('on');
-        beneLayer.classList.remove('on');
-        sceneLayer.classList.remove('on');
-
-        if (state === 0) {
-          setTarget('emblem', keys[0], 1100, EJ);
-          setTarget('hero', [1], 700, EP);
-          setTarget('bene', [0], 650, EP);
-          setTarget('scene', [0], 650, EP);
-        } else if (state === 1) {
-          setTarget('emblem', keys[1], 1100, EJ);
-          setTarget('hero', [0], 700, EP);
-          setTarget('bene', [0], 650, EP);
-          setTarget('scene', [0], 650, EP);
-          classTimers.push(setTimeout(() => ingrLayer.classList.add('on'), prev < 1 ? 850 : 500));
-        } else if (state === 2) {
-          setTarget('emblem', keys[2], 1100, EJ);
-          setTarget('hero', [0], 600, EP);
-          setTarget('bene', [1], 650, EP);
-          setTarget('scene', [0], 650, EP);
-          classTimers.push(setTimeout(() => beneLayer.classList.add('on'), 480));
-        } else if (state === 3) {
-          setTarget('emblem', keys[3], 1250, EY);
-          setTarget('hero', [0], 600, EP);
-          setTarget('scene', [1], 650, EP, 260);
-          classTimers.push(setTimeout(() => sceneLayer.classList.add('on'), 950));
-        }
-      }
-
-      function render(now) {
-        for (const key in channels) {
-          const ch = channels[key];
-          if (!ch.segs.length) continue;
-          const seg = ch.segs[0];
-          if (now < seg.start) continue;
-          const rawT = Math.min(1, (now - seg.start) / seg.dur);
-          const e = seg.ease(rawT);
-          for (let i = 0; i < ch.val.length; i++) {
-            ch.val[i] = seg.from[i] + (seg.to[i] - seg.from[i]) * e;
-          }
-          if (rawT >= 1) ch.segs.shift();
-        }
-
-        const [ex, ey, ew] = channels.emblem.val;
-        const introOff = channels.intro.val[0];
-        const scale = ew / BASE_W;
-        const tx = ex - BASE_W / 2;
-        const ty = ey - BASE_W * EMBLEM_RATIO + introOff;
-        emblem.style.transform = `translate3d(${tx}px, ${ty}px, 0) scale(${scale})`;
-
-        const hVal = channels.hero.val[0];
-        heroLayer.style.opacity = hVal;
-        heroLayer.style.transform = `translate3d(0, ${introOff}px, 0) scale(${1 + (1 - hVal) * 0.05})`;
-
-        const bVal = channels.bene.val[0];
-        beneLayer.style.transform = `translate3d(0, ${(1 - bVal) * 100}%, 0)`;
-
-        const sVal = channels.scene.val[0];
-        sceneLayer.style.transform = `translate3d(0, ${(1 - sVal) * 100}%, 0)`;
-
-        requestAnimationFrame(render);
-      }
-
-      function step(dir) {
-        const now = performance.now();
-        if (now < lockedUntil) return;
-        const target = state + dir;
-        if (target < 0 || target > 3) return;
-        lockedUntil = now + 950;
-        go(target);
-      }
-
-      const tapControls = document.getElementById('tapControls');
-      const prevBtn = document.getElementById('prevSceneBtn');
-      const nextBtn = document.getElementById('nextSceneBtn');
-      const sceneCounter = document.getElementById('sceneCounter');
-
-      function syncTapUI(idx) {
-        if (sceneCounter) sceneCounter.textContent = (idx + 1) + ' / 4';
-        if (prevBtn) prevBtn.disabled = (idx <= 0);
-        if (nextBtn) nextBtn.disabled = (idx >= 3);
-        if (tapControls) tapControls.classList.toggle('light', idx === 3);
-      }
-
-      if (prevBtn) prevBtn.addEventListener('click', (e) => { e.stopPropagation(); step(-1); });
-      if (nextBtn) nextBtn.addEventListener('click', (e) => { e.stopPropagation(); step(1); });
-
-      // الضغط على خلفية المرحلة ينتقل للمشهد التالي (مع استثناء الأزرار والروابط)
-      stage.addEventListener('click', (e) => {
-        if (e.target.closest('a, button, nav, .dots, .tap-controls')) return;
-        if (state < 3) step(1);
-      });
-
-      const origUpdateIndicators = updateIndicators;
-      updateIndicators = function(idx) {
-        origUpdateIndicators(idx);
-        syncTapUI(idx);
-      };
-      syncTapUI(state);
-
-      window.addEventListener('keydown', e => {
-        if (['ArrowDown', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); step(1); }
-        else if (['ArrowUp', 'PageUp'].includes(e.key)) { e.preventDefault(); step(-1); }
-        else if (e.key === 'Home') { e.preventDefault(); go(0); }
-        else if (e.key === 'End') { e.preventDefault(); go(3); }
-      });
-
-      navLinks.forEach(a => a.addEventListener('click', () => go(Number(a.dataset.go))));
-      dotEls.forEach(d => d.addEventListener('click', () => go(Number(d.dataset.go))));
-      document.getElementById('restartBtn').addEventListener('click', () => go(0));
-
-      const dlBtn = document.getElementById('androidDownloadBtn');
-      if (dlBtn) {
-        dlBtn.href = ANDROID_APK_URL;
-        dlBtn.addEventListener('click', (e) => {
+      if (dlApkBtn) {
+        dlApkBtn.href = APK_URL;
+        dlApkBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
           if (window.Android && typeof window.Android.onDownloadClick === 'function') {
             e.preventDefault();
-            window.Android.onDownloadClick(ANDROID_APK_URL);
-            if (dlStatus) dlStatus.textContent = 'جاري بدء التحميل داخل التطبيق...';
-          } else if (dlStatus) {
-            dlStatus.textContent = 'جاري فتح رابط تحميل rafiq-al-muslim.apk...';
+            window.Android.onDownloadClick(APK_URL);
           }
         });
       }
 
-      window.addEventListener('resize', () => {
-        computeLayout();
-        go(state, true);
+      let swapTimer = null;
+      function applyVariant(idx) {
+        const nextIdx = ((idx % VARIANTS.length) + VARIANTS.length) % VARIANTS.length;
+        currentIdx = nextIdx;
+        const v = VARIANTS[nextIdx];
+
+        dashWraps.forEach((d, i) => d.classList.toggle('active', i === nextIdx));
+        navBtns.forEach((b, i) => b.classList.toggle('active', i === nextIdx));
+
+        document.documentElement.style.setProperty('--ink', v.ink);
+        document.documentElement.style.setProperty('--sub-ink', v.subInk);
+        document.documentElement.style.setProperty('--btn-bg', v.btnBg);
+        document.documentElement.style.setProperty('--btn-fg', v.btnFg);
+        document.documentElement.style.setProperty('--accent', v.accent);
+        if (accentDot) accentDot.style.backgroundColor = v.accent;
+
+        targetState = {
+          hue: v.hue,
+          gamma: v.gamma,
+          mul: [...v.mul],
+          rgb: [...v.baseRgb]
+        };
+
+        visualAnchor.style.transform = `translate(-50%, -52%) scale(${0.97 + nextIdx * 0.025}) rotate(${(nextIdx - 1) * 2.5}deg)`;
+
+        if (swapTimer) clearTimeout(swapTimer);
+        textEls.forEach((el, i) => {
+          setTimeout(() => el.classList.add('out'), i * 55);
+        });
+
+        swapTimer = setTimeout(() => {
+          elEyebrow.textContent = v.eyebrow;
+          elTitle.textContent = v.title;
+          elSubtitle.textContent = v.subtitle;
+          elParagraph.textContent = v.paragraph;
+          textEls.forEach((el, i) => {
+            setTimeout(() => el.classList.remove('out'), i * 65);
+          });
+        }, 260);
+      }
+
+      let lastTime = performance.now();
+      function tick(now) {
+        const dt = Math.min(0.08, (now - lastTime) / 1000);
+        lastTime = now;
+        const rate = Math.min(1, dt * 3.2);
+
+        animState.hue += (targetState.hue - animState.hue) * rate;
+        animState.gamma += (targetState.gamma - animState.gamma) * rate;
+        for (let i = 0; i < 3; i++) {
+          animState.mul[i] += (targetState.mul[i] - animState.mul[i]) * rate;
+          animState.rgb[i] += (targetState.rgb[i] - animState.rgb[i]) * rate;
+        }
+
+        const outRgb = transformYiqGamma(animState.rgb, animState.hue, animState.gamma, animState.mul);
+        document.documentElement.style.setProperty('--bg-tint', `rgb(${outRgb[0]}, ${outRgb[1]}, ${outRgb[2]})`);
+
+        requestAnimationFrame(tick);
+      }
+
+      // Click / Tap interactions (no forced swipe/scroll)
+      dashWraps.forEach(wrap => {
+        wrap.addEventListener('click', (e) => {
+          e.stopPropagation();
+          applyVariant(Number(wrap.dataset.idx));
+        });
       });
 
-      computeLayout();
-      snapChannel('emblem', keys[0]);
-      snapChannel('intro', [0.26 * vh]);
-      requestAnimationFrame(render);
+      navBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          applyVariant(Number(btn.dataset.idx));
+        });
+      });
 
-      setTimeout(() => {
-        document.documentElement.classList.remove('intro');
-        setTarget('intro', [0], 1450, cubicBezier(0.5, 0, 0, 1));
-      }, 120);
+      document.getElementById('nextVariantBtn').addEventListener('click', (e) => {
+        e.stopPropagation();
+        applyVariant(currentIdx + 1);
+      });
 
-      window.darbStory = { go, get state() { return state; } };
+      document.getElementById('fabBtn').addEventListener('click', (e) => {
+        e.stopPropagation();
+        applyVariant(currentIdx + 1);
+      });
+
+      document.getElementById('stage').addEventListener('click', (e) => {
+        if (e.target.closest('a, button, nav, .dashes, .chat-fab')) return;
+        applyVariant(currentIdx + 1);
+      });
+
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+          e.preventDefault();
+          applyVariant(currentIdx + 1);
+        }
+      });
+
+      requestAnimationFrame(tick);
     })();
   </script>
 </body>
