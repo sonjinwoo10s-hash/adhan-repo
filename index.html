@@ -937,7 +937,7 @@
 
       navLinks.forEach(a => a.addEventListener('click', () => go(Number(a.dataset.go))));
       dotEls.forEach(d => d.addEventListener('click', () => go(Number(d.dataset.go))));
-      const DOWNLOAD_URL = 'https://github.com/sonjinwoo10s-hash/adhan-repo/releases/latest';
+      const DOWNLOAD_URL = 'https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk';
       const downloadBtn = document.getElementById('downloadBtn');
       const dlNote = document.getElementById('dlNote');
       if (downloadBtn) {
@@ -952,7 +952,7 @@
             if (dlNote) dlNote.textContent = 'جاري بدء التحميل داخل التطبيق...';
           } else {
             downloadBtn.setAttribute('target', '_blank');
-            if (dlNote) dlNote.textContent = 'يتم فتح صفحة تحميل أحدث إصدار...';
+            if (dlNote) dlNote.textContent = 'جاري بدء تحميل ملف التطبيق (v1.36)...';
           }
         });
       }
