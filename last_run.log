@@ -45,3 +45,8 @@
 تفاصيل التقرير الكاملة محفوظة في: /data/data/com.termux/files/home/adhan-repo/reciters-catalog/fix-404-report.json
 ===========================================================================
 
+[main 3366b4a] Enforce strict same-reciter URL repair and exclude index files from 404 check
+ 5 files changed, 66 insertions(+), 19 deletions(-)
+ create mode 100644 last_run.log
+To github.com:sonjinwoo10s-hash/adhan-repo.git
+   3093758..3366b4a  main -> main

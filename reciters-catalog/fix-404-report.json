@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T08:50:22.016714+00:00",
+  "checkedAt": "2026-12-10T08:54:51.859023+00:00",
   "totalReciterFiles": 671,
   "healthyCount": 653,
   "repairedCount": 2,
@@ -58,16 +58,6 @@
       "httpCode": 403
     },
     {
-      "file": "riwayah/حفص-عن-عاصم/مرتل/Мухаммад-Содик-e59f9f2f6a10.json",
-      "reciterName": "Мухаммад Содик",
-      "riwayah": "حفص عن عاصم",
-      "style": "مرتل",
-      "status": "unresolved_kept",
-      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/uz.sodik-audio/1.mp3",
-      "newUrl": "",
-      "httpCode": 403
-    },
-    {
       "file": "riwayah/حفص-عن-عاصم/مرتل/Youssouf-Leclerc-4c86db39bb44.json",
       "reciterName": "Youssouf Leclerc",
       "riwayah": "حفص عن عاصم",
@@ -78,22 +68,22 @@
       "httpCode": 403
     },
     {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Мухаммад-Содик-e59f9f2f6a10.json",
+      "reciterName": "Мухаммад Содик",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "unresolved_kept",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/uz.sodik-audio/1.mp3",
+      "newUrl": "",
+      "httpCode": 403
+    },
+    {
       "file": "riwayah/حفص-عن-عاصم/مرتل/Эльмир-Кулиев-1MuslimApp-53c6b38ebc2e.json",
       "reciterName": "Эльмир Кулиев (1MuslimApp)",
       "riwayah": "حفص عن عاصم",
       "style": "مرتل",
       "status": "unresolved_kept",
       "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ru.kuliev-audio/1.mp3",
-      "newUrl": "",
-      "httpCode": 403
-    },
-    {
-      "file": "riwayah/حفص-عن-عاصم/مرتل/أبو-بكر-الشاطري-535c275acc28.json",
-      "reciterName": "أبو بكر الشاطري",
-      "riwayah": "حفص عن عاصم",
-      "style": "مرتل",
-      "status": "unresolved_kept",
-      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.shaatree/1.mp3",
       "newUrl": "",
       "httpCode": 403
     },
@@ -114,6 +104,16 @@
       "style": "مرتل",
       "status": "unresolved_kept",
       "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/kk.khalifahaltai-audio/1.mp3",
+      "newUrl": "",
+      "httpCode": 403
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/أبو-بكر-الشاطري-535c275acc28.json",
+      "reciterName": "أبو بكر الشاطري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "unresolved_kept",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.shaatree/1.mp3",
       "newUrl": "",
       "httpCode": 403
     },
