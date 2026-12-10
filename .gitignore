@@ -2,3 +2,9 @@ backups/
 broken_report.txt
 *.bak*
 *.backup
+
+# Security
+setup_wsbot.sh
+*.bak*
+backups/
+fix_security.js

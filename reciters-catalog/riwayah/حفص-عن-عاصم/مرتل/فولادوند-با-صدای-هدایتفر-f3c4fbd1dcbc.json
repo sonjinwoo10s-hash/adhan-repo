@@ -8,7 +8,7 @@
     {
       "surahNumber": 1,
       "surahName": "الفاتحة",
-      "audioUrl": "https://server6.mp3quran.net/balilah",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/fa.hedayatfarfooladvand/1.mp3",
       "chorus": false
     },
     {
@@ -692,6 +692,6 @@
   ],
   "id": "f3c4fbd1dcbc",
   "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/فولادوند-با-صدای-هدایتفر-f3c4fbd1dcbc.json",
-  "urlStatus": "repaired",
-  "lastCheckedCode": 200
+  "urlStatus": "needs_own_source_403",
+  "lastCheckedCode": 403
 }

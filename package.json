@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0",
+    "node-telegram-bot-api": "^2.5.0",
+    "pino": "^10.4.0"
+  }
+}

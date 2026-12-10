@@ -8,7 +8,7 @@
     {
       "surahNumber": 1,
       "surahName": "الفاتحة",
-      "audioUrl": "https://server6.mp3quran.net/balilah",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ur.khan/1.mp3",
       "chorus": false
     },
     {
@@ -692,6 +692,6 @@
   ],
   "id": "990261c9b73e",
   "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/شمشاد-علی-خان-990261c9b73e.json",
-  "urlStatus": "repaired",
-  "lastCheckedCode": 200
+  "urlStatus": "needs_own_source_403",
+  "lastCheckedCode": 403
 }

@@ -8,7 +8,7 @@
     {
       "surahNumber": 1,
       "surahName": "الفاتحة",
-      "audioUrl": "https://server6.mp3quran.net/balilah",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/kk.khalifahaltai-audio/1.mp3",
       "chorus": false
     },
     {
@@ -692,6 +692,6 @@
   ],
   "id": "444b2513176f",
   "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/Қазақ---Халифа-Алтайдың-444b2513176f.json",
-  "urlStatus": "repaired",
-  "lastCheckedCode": 200
+  "urlStatus": "needs_own_source_403",
+  "lastCheckedCode": 403
 }

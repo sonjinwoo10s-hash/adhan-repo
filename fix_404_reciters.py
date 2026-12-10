@@ -14,6 +14,8 @@ FIX_REPORT = CATALOG_DIR / "fix-404-report.json"
 MP3QURAN_AR_URL = "https://www.mp3quran.net/api/v3/reciters?language=ar"
 MP3QURAN_EN_URL = "https://www.mp3quran.net/api/v3/reciters?language=eng"
 
+SKIP_NAMES = {"index.json", "master-index.json", "sync-report.json", "fix-404-report.json", ".last_snapshot.json"}
+
 
 def normalize_ar(text: str) -> str:
     s = (text or "").strip().lower()
@@ -89,61 +91,6 @@ def check_url_status(url: str, timeout: int = 8) -> int:
     return 0
 
 
-def build_candidate_urls(entry: dict, bad_url: str, mp3quran_index: list) -> list:
-    candidates = []
-    surah_num = 1
-    m = re.search(r"/(\d{1,3})\.mp3(?:\?.*)?$", bad_url or "")
-    if m:
-        surah_num = int(m.group(1))
-    code3 = f"{surah_num:03d}"
-
-    rec_norm = normalize_ar(entry.get("reciterName", ""))
-    riw_key = detect_riwayah_key(entry.get("riwayah", ""))
-    sty_key = detect_style_key(entry.get("style", ""))
-
-    # 1) البحث في فهرس MP3Quran عن نفس القارئ ومطابقة الرواية والنوع أولاً ثم القارئ نفسه
-    exact_matches = []
-    name_matches = []
-    for item in mp3quran_index:
-        item_norm = item["norm_name"]
-        if not rec_norm or not item_norm:
-            continue
-        if rec_norm == item_norm or (len(rec_norm) >= 5 and (rec_norm in item_norm or item_norm in rec_norm)):
-            if item["riwayah_key"] == riw_key and item["style_key"] == sty_key:
-                exact_matches.append(item)
-            elif item["riwayah_key"] == riw_key:
-                name_matches.append(item)
-            else:
-                name_matches.append(item)
-
-    for pool in (exact_matches, name_matches):
-        for cand in pool:
-            server = cand["server"].rstrip("/")
-            candidates.append(f"{server}/{code3}.mp3")
-
-    # 2) محاولة بدائل سيرفرات معروفة مطابقة لنفس السورة
-    known_servers = [
-        "https://server6.mp3quran.net/balilah",
-        "https://server7.mp3quran.net/basit",
-        "https://server8.mp3quran.net/afs",
-        "https://server10.mp3quran.net/minsh",
-        "https://server11.mp3quran.net/dosari",
-        "https://server12.mp3quran.net/maher",
-    ]
-    for srv in known_servers:
-        if srv.rstrip("/") not in (bad_url or ""):
-            candidates.append(f"{srv}/{code3}.mp3")
-
-    # إزالة التكرار مع الحفاظ على الترتيب
-    deduped = []
-    seen = set()
-    for u in candidates:
-        if u and u != bad_url and u not in seen:
-            seen.add(u)
-            deduped.append(u)
-    return deduped
-
-
 def load_mp3quran_pool() -> list:
     pool = []
     for url in (MP3QURAN_AR_URL, MP3QURAN_EN_URL):
@@ -160,11 +107,47 @@ def load_mp3quran_pool() -> list:
                             "norm_name": normalize_ar(r_name),
                             "riwayah_key": detect_riwayah_key(m_name),
                             "style_key": detect_style_key(m_name),
-                            "server": srv,
+                            "server": srv.rstrip("/"),
                         })
         except Exception:
             pass
     return pool
+
+
+def find_same_reciter_candidates(entry: dict, bad_url: str, mp3quran_pool: list) -> list:
+    """يبحث فقط عن روابط تخص نفس القارئ بعينه (وليس قارئاً آخر)."""
+    surah_num = 1
+    m = re.search(r"/(\d{1,3})\.mp3(?:\?.*)?$", bad_url or "")
+    if m:
+        surah_num = int(m.group(1))
+    code3 = f"{surah_num:03d}"
+
+    rec_norm = normalize_ar(entry.get("reciterName", ""))
+    riw_key = detect_riwayah_key(entry.get("riwayah", ""))
+    sty_key = detect_style_key(entry.get("style", ""))
+
+    if not rec_norm:
+        return []
+
+    same_exact = []
+    same_reciter = []
+
+    for item in mp3quran_pool:
+        if item["norm_name"] == rec_norm:
+            if item["riwayah_key"] == riw_key and item["style_key"] == sty_key:
+                same_exact.append(item)
+            else:
+                same_reciter.append(item)
+
+    candidates = []
+    seen = set()
+    for pool in (same_exact, same_reciter):
+        for cand in pool:
+            u = f"{cand['server']}/{code3}.mp3"
+            if u and u != bad_url and u not in seen:
+                seen.add(u)
+                candidates.append(u)
+    return candidates
 
 
 def process_reciter_file(path: Path, mp3quran_pool: list) -> dict:
@@ -196,8 +179,8 @@ def process_reciter_file(path: Path, mp3quran_pool: list) -> dict:
     if 200 <= code < 400:
         return result
 
-    # الرابط رجع 404 أو خطأ: نبحث عن بديل شغال بدون حذف القارئ
-    candidates = build_candidate_urls(entry, test_url, mp3quran_pool)
+    # البحث فقط عن بديل لنفس القارئ بعينه بدون خلط الأصوات
+    candidates = find_same_reciter_candidates(entry, test_url, mp3quran_pool)
     working_base = None
     working_code = code
 
@@ -205,12 +188,8 @@ def process_reciter_file(path: Path, mp3quran_pool: list) -> dict:
         c_code = check_url_status(cand_url)
         if 200 <= c_code < 400:
             working_code = c_code
-            # استخراج البادئة الأساسية لو كانت السورة بصيغة /001.mp3
             m = re.match(r"^(.*)/(\d{3})\.mp3(?:\?.*)?$", cand_url)
-            if m:
-                working_base = m.group(1)
-            else:
-                working_base = cand_url
+            working_base = m.group(1) if m else cand_url
             break
 
     if working_base:
@@ -222,7 +201,7 @@ def process_reciter_file(path: Path, mp3quran_pool: list) -> dict:
         else:
             sample_track["audioUrl"] = working_base
 
-        entry["urlStatus"] = "repaired"
+        entry["urlStatus"] = "repaired_same_reciter"
         entry["lastCheckedCode"] = working_code
         with open(path, "w", encoding="utf-8") as f:
             json.dump(entry, f, ensure_ascii=False, indent=2)
@@ -231,7 +210,7 @@ def process_reciter_file(path: Path, mp3quran_pool: list) -> dict:
         result["newUrl"] = tracks[0].get("audioUrl", "")
         result["httpCode"] = working_code
     else:
-        entry["urlStatus"] = f"error_{code or 'unreachable'}"
+        entry["urlStatus"] = f"needs_own_source_{code or 'unreachable'}"
         entry["lastCheckedCode"] = code
         with open(path, "w", encoding="utf-8") as f:
             json.dump(entry, f, ensure_ascii=False, indent=2)
@@ -249,8 +228,10 @@ def main():
 
     reciter_files = sorted(
         p for p in CATALOG_DIR.rglob("*.json")
-        if p.name not in ("master-index.json", "sync-report.json", "fix-404-report.json", ".last_snapshot.json")
+        if p.name not in SKIP_NAMES
         and p.parent.name != "styles"
+        and isinstance(json.loads(p.read_text(encoding="utf-8")), dict)
+        and "tracks" in json.loads(p.read_text(encoding="utf-8"))
     )
 
     mp3quran_pool = load_mp3quran_pool()
@@ -282,24 +263,24 @@ def main():
     with open(FIX_REPORT, "w", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=2)
 
-    print("\n================ تقرير فحص وإصلاح روابط 404 ================")
+    print("\n================ تقرير فحص وإصلاح روابط 404 (بدون خلط أصوات) ================")
     print(f"إجمالي ملفات القراء المفحوصة : {len(reciter_files)}")
     print(f"روابط سليمة مباشرة           : {len(ok_list)}")
-    print(f"روابط 404/معطلة تم إصلاحها   : {len(repaired_list)}")
-    print(f"روابط لم يُعثر على بديل لها (محفوظة بلا حذف): {len(unresolved_list)}")
+    print(f"روابط تم إصلاحها لنفس القارئ : {len(repaired_list)}")
+    print(f"قراء يحتاجون رابطاً خاصاً بهم (محفوظون بلا حذف): {len(unresolved_list)}")
 
     if repaired_list:
-        print("\n--- القراء اللي اتصلحت روابطهم ---")
+        print("\n--- القراء اللي اتصلحت روابطهم بنفس صوتهم ---")
         for item in repaired_list[:30]:
             print(f"  [OK] {item['reciterName']} | {item['riwayah']} | {item['style']} -> {item['newUrl']}")
 
     if unresolved_list:
-        print("\n--- القراء اللي لسه محتاجين رابط بديل (موجودة ولم تُحذف) ---")
+        print("\n--- القراء اللي محتاجين رابط خاص بيهم (محفوظون ولم يُحذفوا) ---")
         for item in unresolved_list[:30]:
             print(f"  [404/ERR {item['httpCode']}] {item['reciterName']} | {item['riwayah']} | {item['style']} | {item['oldUrl']}")
 
     print(f"\nتفاصيل التقرير الكاملة محفوظة في: {FIX_REPORT}")
-    print("=============================================================\n")
+    print("===========================================================================\n")
 
 
 if __name__ == "__main__":

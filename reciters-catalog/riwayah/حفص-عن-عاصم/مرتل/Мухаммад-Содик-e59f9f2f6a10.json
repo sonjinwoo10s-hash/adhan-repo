@@ -8,7 +8,7 @@
     {
       "surahNumber": 1,
       "surahName": "الفاتحة",
-      "audioUrl": "https://server6.mp3quran.net/balilah",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/uz.sodik-audio/1.mp3",
       "chorus": false
     },
     {
@@ -692,6 +692,6 @@
   ],
   "id": "e59f9f2f6a10",
   "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/Мухаммад-Содик-e59f9f2f6a10.json",
-  "urlStatus": "repaired",
-  "lastCheckedCode": 200
+  "urlStatus": "needs_own_source_403",
+  "lastCheckedCode": 403
 }

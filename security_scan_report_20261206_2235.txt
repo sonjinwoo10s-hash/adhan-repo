@@ -1,0 +1,190 @@
+============================================================
+          تقرير فحص أمان موقع درب المسلم
+          التاريخ: Sun Dec  6 22:35:03 EET 2026
+============================================================
+
+============================================================
+1) ملفات المشروع (بدون node_modules و .git)
+============================================================
+./.gitignore
+./alerts.json
+./alerts/iqama/iqama_abdulbasit.mp3
+./alerts/iqama/iqama_afasy.mp3
+./alerts/iqama/iqama_madinah.mp3
+./alerts/iqama/iqama_makkah.mp3
+./alerts/iqama/iqama_refaat.mp3
+./alerts/iqama/iqama_tobar.mp3
+./alerts/pre_adhan/pre_afasy.mp3
+./alerts/pre_adhan/pre_dosari.mp3
+./alerts/pre_adhan/pre_maher.mp3
+./alerts/pre_adhan/pre_minshawi.mp3
+./alerts/pre_adhan/pre_naqshbandi.mp3
+./alerts/pre_adhan_voice/asr.mp3
+./alerts/pre_adhan_voice/dhuhr.mp3
+./alerts/pre_adhan_voice/fajr.mp3
+./alerts/pre_adhan_voice/isha.mp3
+./alerts/pre_adhan_voice/maghrib.mp3
+./app-icon.jpg
+./broken_report.txt
+./clean_all.py
+./clean_muezzins.py
+./fetch_alerts.sh
+./fetch_assabile.py
+./fetch_reciters.py
+./fix_egypt.py
+./fix_muezzins_names.py
+./google44d1adfca2278e68.html
+./hadith/ara-abudawud.min.json
+./hadith/ara-bukhari.min.json
+./hadith/ara-ibnmajah.min.json
+./hadith/ara-muslim.min.json
+./hadith/ara-nasai.min.json
+./hadith/ara-tirmidhi.min.json
+./hadith/hadith_index.json
+./index.html
+./index.html.bak
+./index.html.bak2
+./index.html.pre-upgrade.bak
+./library_books.json
+./muezzins.json
+./muezzins.json.bak_multi
+./package-lock.json
+./package.json
+./reciters.json
+./robots.txt
+./security_scan_report_20261206_2235.txt
+./setup_wsbot.sh
+./sitemap.xml
+./update_adhan.py
+
+============================================================
+2) وجود innerHTML (مصدر XSS رئيسي) في index.html
+============================================================
+1187-      winBtn.type = "button";
+1188-      winBtn.className = "rm-win-hero-btn";
+1189:      winBtn.innerHTML = "💻 تحميل للويندوز (MSI)";
+1190-      winBtn.addEventListener("click", rmStartWindowsFlow);
+1191-      androidBtn.insertAdjacentElement("afterend", winBtn);
+--
+1228-  ];
+1229-  document.querySelectorAll(".b-icon").forEach((el, idx) => {
+1230:    el.innerHTML = svgs[idx % svgs.length];
+1231-  });
+1232-
+--
+1241-    const wrap = document.createElement("div");
+1242-    wrap.className = "darb-meta-wrap";
+1243:    wrap.innerHTML = `
+1244-      <div class="darb-live-row">
+1245-        <span class="darb-pill" id="darb-ver-pill"><span class="darb-dot"></span> جاري فحص أحدث إصدار...</span>
+--
+1264-        const apk = (data.assets || []).find(a => a.name && a.name.endsWith(".apk"));
+1265-        const sizeMb = apk && apk.size ? ` • ${(apk.size / (1024 * 1024)).toFixed(1)} MB` : "";
+1266:        pill.innerHTML = `<span class="darb-dot"></span> الإصدار ${ver}${sizeMb}`;
+1267-      })
+1268-      .catch(() => {
+1269-        const pill = document.getElementById("darb-ver-pill");
+1270:        if (pill) pill.innerHTML = `<span class="darb-dot"></span> أحدث إصدار جاهز للتحميل`;
+1271-      });
+1272-  }
+--
+1282-  const card = document.createElement("div");
+1283-  card.className = "darb-ramadan-card";
+1284:  card.innerHTML = `
+1285-    <div class="darb-ramadan-title">🌙 المتبقي على شهر رمضان المبارك 1448 هـ</div>
+1286-    <div class="darb-ramadan-grid" id="darb-ramadan-grid">
+
+============================================================
+3) وجود eval / document.write / insertAdjacentHTML
+============================================================
+1305:        grid.outerHTML = now < ramadanEnd
+
+============================================================
+4) روابط fetch / XMLHttpRequest / خارجية
+============================================================
+8:  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+488:<link rel="preconnect" href="https://fonts.googleapis.com">
+489:<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+490:<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
+497:      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23d4af37' stroke-opacity='0.06' stroke-width='1'%3E%3Cpath d='M40 0L80 40L40 80L0 40Z'/%3E%3Ccircle cx='40' cy='40' r='16'/%3E%3C/g%3E%3C/svg%3E");
+675:          <a class="nav-cta" href="https://github.com/sonjinwoo10s-hash/-/releases/latest/download/rafiq-al-muslim.apk" download="rafiq-al-muslim.apk">تحميل الآن</a>
+686:          <a class="btn-primary dl-trigger" href="https://github.com/sonjinwoo10s-hash/-/releases/latest/download/rafiq-al-muslim.apk" download="rafiq-al-muslim.apk">
+893:  <a href="https://github.com/sonjinwoo10s-hash/rafiq-al-muslim-windows/releases/latest/download/RafiqAlMuslim-Setup.msi" onclick="showToast()"
+1147:      <a href="https://github.com/sonjinwoo10s-hash/rafiq-al-muslim-windows/releases/latest/download/RafiqAlMuslim-Setup.msi" onclick="showToast()" class="rm-win-hero-btn">
+1155:  const RM_WIN_URL = "https://github.com/sonjinwoo10s-hash/rafiq-al-muslim-windows/releases/latest/download/RafiqAlMuslim-Setup.msi";
+1258:    fetch("https://api.github.com/repos/sonjinwoo10s-hash/-/releases/latest")
+
+============================================================
+5) البحث عن أسرار محتملة (keys/tokens/passwords) في كل الملفات (بدون طباعة القيم)
+============================================================
+./package-lock.json:745 →     "node_modules/@tokenizer/inflate": {...
+./package-lock.json:747 →       "resolved": "https://registry.npmj...
+./package-lock.json:752 →         "token-types": "^6.1.1"...
+./package-lock.json:762 →     "node_modules/@tokenizer/token": {...
+./package-lock.json:764 →       "resolved": "https://registry.npmj...
+./package-lock.json:955 →         "@tokenizer/inflate": "^0.4.1",...
+./package-lock.json:957 →         "token-types": "^6.1.1",...
+./package-lock.json:1075 →         "@tokenizer/token": "^0.3.0",...
+./package-lock.json:1081 →         "token-types": "^6.1.2",...
+./package-lock.json:1337 →         "@tokenizer/token": "^0.3.0"...
+./package-lock.json:1359 →     "node_modules/token-types": {...
+./package-lock.json:1361 →       "resolved": "https://registry.npmj...
+./package-lock.json:1366 →         "@tokenizer/token": "^0.3.0",...
+./setup_wsbot.sh:19 → read -p ">> الصق توكن بوت تليجرام هنا وا...
+./setup_wsbot.sh:30 → const TG_TOKEN = process.env.TG_TOKEN;...
+./setup_wsbot.sh:34 → const bot = new TelegramBot(TG_TOKEN, { ...
+./setup_wsbot.sh:321 → export TG_TOKEN="$TG_TOKEN"...
+
+============================================================
+6) فحص setup_wsbot.sh للبحث عن أسرار (بدون طباعة القيم)
+============================================================
+الملف موجود. حجم: 330 سطر.
+15:npm install node-telegram-bot-api @whiskeysockets/baileys pino wa-sticker-formatter
+19:read -p ">> الصق توكن بوت تليجرام هنا واضغط Enter: " TG_TOKEN
+25:const { default: makeWASocket, useMultiFileAuthState, fetchLatestBaileysVersion, downloadMediaMessage } = require('@whiskeysockets/baileys');
+30:const TG_TOKEN = process.env.TG_TOKEN;
+34:const bot = new TelegramBot(TG_TOKEN, { polling: true });
+74:    const keyboard = {
+75:        inline_keyboard: [
+101:    return { caption, reply_markup: keyboard };
+242:        const remoteJid = m.key.remoteJid;
+271:        if (m.key.fromMe) return;
+275:            await sock.sendMessage(remoteJid, { react: { text: '❤️', key: m.key } });
+321:export TG_TOKEN="$TG_TOKEN"
+
+============================================================
+7) محتوى package.json
+============================================================
+{
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0",
+    "node-telegram-bot-api": "^2.5.0",
+    "pino": "^10.4.0"
+  }
+}
+
+============================================================
+8) وجود ملفات .env أو مفاتيح مكشوفة
+============================================================
+
+============================================================
+9) استخدام localStorage
+============================================================
+
+============================================================
+10) الروابط الخارجية في index.html (للتأكد من عدم وجود سكريبتات مشبوهة)
+============================================================
+8:  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+484:  <link rel="icon" href="app-icon.jpg">
+485:  <link rel="apple-touch-icon" href="app-icon.jpg">
+488:<link rel="preconnect" href="https://fonts.googleapis.com">
+489:<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+490:<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
+910:  <script>
+1154:<script>
+1219:<script id="darb-pro-script">
+1277:<script id="darb-ramadan-script">
+
+============================================================
+                    نهاية التقرير
+============================================================
