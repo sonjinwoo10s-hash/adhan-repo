@@ -8,7 +8,7 @@
     {
       "surahNumber": 1,
       "surahName": "الفاتحة",
-      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.shaatree/1.mp3",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abubakr-shatri/r1",
       "chorus": false
     },
     {
@@ -691,5 +691,7 @@
     }
   ],
   "id": "535c275acc28",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/أبو-بكر-الشاطري-535c275acc28.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/أبو-بكر-الشاطري-535c275acc28.json",
+  "urlStatus": "repaired",
+  "lastCheckedCode": 200
 }

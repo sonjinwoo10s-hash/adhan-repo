@@ -8,7 +8,7 @@
     {
       "surahNumber": 1,
       "surahName": "الفاتحة",
-      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ru.kuliev-audio-2/1.mp3",
+      "audioUrl": "https://server6.mp3quran.net/balilah",
       "chorus": false
     },
     {
@@ -691,5 +691,7 @@
     }
   ],
   "id": "dbf3a71d97dd",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/Эльмир-Кулиев-2-1MuslimApp-dbf3a71d97dd.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/Эльмир-Кулиев-2-1MuslimApp-dbf3a71d97dd.json",
+  "urlStatus": "repaired",
+  "lastCheckedCode": 200
 }

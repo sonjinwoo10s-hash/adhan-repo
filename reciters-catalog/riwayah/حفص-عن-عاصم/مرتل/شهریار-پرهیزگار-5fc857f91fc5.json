@@ -8,7 +8,7 @@
     {
       "surahNumber": 1,
       "surahName": "الفاتحة",
-      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.parhizgar/1.mp3",
+      "audioUrl": "https://server6.mp3quran.net/balilah",
       "chorus": false
     },
     {
@@ -691,5 +691,7 @@
     }
   ],
   "id": "5fc857f91fc5",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/شهریار-پرهیزگار-5fc857f91fc5.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/شهریار-پرهیزگار-5fc857f91fc5.json",
+  "urlStatus": "repaired",
+  "lastCheckedCode": 200
 }

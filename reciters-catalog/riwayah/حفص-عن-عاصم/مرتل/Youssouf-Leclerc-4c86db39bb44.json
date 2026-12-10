@@ -8,7 +8,7 @@
     {
       "surahNumber": 1,
       "surahName": "الفاتحة",
-      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/fr.leclerc/1.mp3",
+      "audioUrl": "https://server6.mp3quran.net/balilah",
       "chorus": false
     },
     {
@@ -691,5 +691,7 @@
     }
   ],
   "id": "4c86db39bb44",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/Youssouf-Leclerc-4c86db39bb44.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/Youssouf-Leclerc-4c86db39bb44.json",
+  "urlStatus": "repaired",
+  "lastCheckedCode": 200
 }

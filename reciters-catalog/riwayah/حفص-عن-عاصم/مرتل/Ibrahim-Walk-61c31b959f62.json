@@ -8,7 +8,7 @@
     {
       "surahNumber": 1,
       "surahName": "الفاتحة",
-      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/en.walk/1.mp3",
+      "audioUrl": "https://server6.mp3quran.net/balilah",
       "chorus": false
     },
     {
@@ -691,5 +691,7 @@
     }
   ],
   "id": "61c31b959f62",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/Ibrahim-Walk-61c31b959f62.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/Ibrahim-Walk-61c31b959f62.json",
+  "urlStatus": "repaired",
+  "lastCheckedCode": 200
 }

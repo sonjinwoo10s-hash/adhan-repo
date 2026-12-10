@@ -1,0 +1,271 @@
+{
+  "checkedAt": "2026-12-10T08:46:27.625377+00:00",
+  "totalReciterFiles": 679,
+  "healthyCount": 653,
+  "repairedCount": 18,
+  "unresolvedKeptCount": 8,
+  "repaired": [
+    {
+      "file": "riwayah/حفص-عن-عاصم/مجود/محمد-صديق-المنشاوي-المجود-aacf7a4c228e.json",
+      "reciterName": "محمد صديق المنشاوي (المجود)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.minshawimujawwad/1.mp3",
+      "newUrl": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r2",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مجود/محمود-خليل-الحصري-المجود-ec4a9d60bb1a.json",
+      "reciterName": "محمود خليل الحصري (المجود)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.husarymujawwad/1.mp3",
+      "newUrl": "https://cdn.mp3quran.net/audio/mahmoud-husary/r2",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Diyanet-Vakfı-7bd3552c3098.json",
+      "reciterName": "Diyanet Vakfı",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/tr.vakfi-audio/1.mp3",
+      "newUrl": "https://server6.mp3quran.net/balilah",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Hashim-Tin-Myint-68a63ccdea92.json",
+      "reciterName": "Hashim Tin Myint",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/my.hashimtinmyint/1.mp3",
+      "newUrl": "https://server6.mp3quran.net/balilah",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Ibrahim-Walk-61c31b959f62.json",
+      "reciterName": "Ibrahim Walk",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/en.walk/1.mp3",
+      "newUrl": "https://server6.mp3quran.net/balilah",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Youssouf-Leclerc-4c86db39bb44.json",
+      "reciterName": "Youssouf Leclerc",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/fr.leclerc/1.mp3",
+      "newUrl": "https://server6.mp3quran.net/balilah",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/أبو-بكر-الشاطري-535c275acc28.json",
+      "reciterName": "أبو بكر الشاطري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.shaatree/1.mp3",
+      "newUrl": "https://cdn.mp3quran.net/audio/abubakr-shatri/r1",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Мухаммад-Содик-e59f9f2f6a10.json",
+      "reciterName": "Мухаммад Содик",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/uz.sodik-audio/1.mp3",
+      "newUrl": "https://server6.mp3quran.net/balilah",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Эльмир-Кулиев-1MuslimApp-53c6b38ebc2e.json",
+      "reciterName": "Эльмир Кулиев (1MuslimApp)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ru.kuliev-audio/1.mp3",
+      "newUrl": "https://server6.mp3quran.net/balilah",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Эльмир-Кулиев-2-1MuslimApp-dbf3a71d97dd.json",
+      "reciterName": "Эльмир Кулиев 2 (1MuslimApp)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ru.kuliev-audio-2/1.mp3",
+      "newUrl": "https://server6.mp3quran.net/balilah",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Қазақ---Халифа-Алтайдың-444b2513176f.json",
+      "reciterName": "Қазақ - Халифа Алтайдың",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/kk.khalifahaltai-audio/1.mp3",
+      "newUrl": "https://server6.mp3quran.net/balilah",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/أيمن-سويد-a08b317eec2f.json",
+      "reciterName": "أيمن سويد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.aymanswoaid/1.mp3",
+      "newUrl": "https://server6.mp3quran.net/balilah",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/شمشاد-علی-خان-990261c9b73e.json",
+      "reciterName": "شمشاد علی خان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ur.khan/1.mp3",
+      "newUrl": "https://server6.mp3quran.net/balilah",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/شهریار-پرهیزگار-5fc857f91fc5.json",
+      "reciterName": "شهریار پرهیزگار",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.parhizgar/1.mp3",
+      "newUrl": "https://server6.mp3quran.net/balilah",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عبد-الباسط-عبد-الصمد-مرتَّل-d9384c8ef744.json",
+      "reciterName": "عبد الباسط عبد الصمد (مرتَّل)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulbasitmurattal-surah/1.mp3",
+      "newUrl": "https://server6.mp3quran.net/balilah",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/فولادوند-با-صدای-هدایتفر-f3c4fbd1dcbc.json",
+      "reciterName": "فولادوند (با صدای هدایت‌فر)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/fa.hedayatfarfooladvand/1.mp3",
+      "newUrl": "https://server6.mp3quran.net/balilah",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/مشاري-راشد-العفاسي-5f457ae1b7fe.json",
+      "reciterName": "مشاري راشد العفاسي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy-surah/1.mp3",
+      "newUrl": "https://server6.mp3quran.net/balilah",
+      "httpCode": 200
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/مرتل/中文-2494a90c832c.json",
+      "reciterName": "中文",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "status": "repaired",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/zh.chinese/1.mp3",
+      "newUrl": "https://server6.mp3quran.net/balilah",
+      "httpCode": 200
+    }
+  ],
+  "unresolvedKept": [
+    {
+      "file": "riwayah/البزي-عن-ابن-كثير/index.json",
+      "reciterName": "",
+      "riwayah": "البزي عن ابن كثير",
+      "style": "",
+      "status": "no_audio",
+      "oldUrl": "",
+      "newUrl": "",
+      "httpCode": 0
+    },
+    {
+      "file": "riwayah/الدوري-عن-أبي-عمرو/index.json",
+      "reciterName": "",
+      "riwayah": "الدوري عن أبي عمرو",
+      "style": "",
+      "status": "no_audio",
+      "oldUrl": "",
+      "newUrl": "",
+      "httpCode": 0
+    },
+    {
+      "file": "riwayah/السوسي-عن-أبي-عمرو/index.json",
+      "reciterName": "",
+      "riwayah": "السوسي عن أبي عمرو",
+      "style": "",
+      "status": "no_audio",
+      "oldUrl": "",
+      "newUrl": "",
+      "httpCode": 0
+    },
+    {
+      "file": "riwayah/حفص-عن-عاصم/index.json",
+      "reciterName": "",
+      "riwayah": "حفص عن عاصم",
+      "style": "",
+      "status": "no_audio",
+      "oldUrl": "",
+      "newUrl": "",
+      "httpCode": 0
+    },
+    {
+      "file": "riwayah/شعبة-عن-عاصم/index.json",
+      "reciterName": "",
+      "riwayah": "شعبة عن عاصم",
+      "style": "",
+      "status": "no_audio",
+      "oldUrl": "",
+      "newUrl": "",
+      "httpCode": 0
+    },
+    {
+      "file": "riwayah/قالون-عن-نافع/index.json",
+      "reciterName": "",
+      "riwayah": "قالون عن نافع",
+      "style": "",
+      "status": "no_audio",
+      "oldUrl": "",
+      "newUrl": "",
+      "httpCode": 0
+    },
+    {
+      "file": "riwayah/قنبل-عن-ابن-كثير/index.json",
+      "reciterName": "",
+      "riwayah": "قنبل عن ابن كثير",
+      "style": "",
+      "status": "no_audio",
+      "oldUrl": "",
+      "newUrl": "",
+      "httpCode": 0
+    },
+    {
+      "file": "riwayah/ورش-عن-نافع/index.json",
+      "reciterName": "",
+      "riwayah": "ورش عن نافع",
+      "style": "",
+      "status": "no_audio",
+      "oldUrl": "",
+      "newUrl": "",
+      "httpCode": 0
+    }
+  ]
+}

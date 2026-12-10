@@ -8,7 +8,7 @@
     {
       "surahNumber": 1,
       "surahName": "الفاتحة",
-      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.husarymujawwad/1.mp3",
+      "audioUrl": "https://cdn.mp3quran.net/audio/mahmoud-husary/r2",
       "chorus": false
     },
     {
@@ -691,5 +691,7 @@
     }
   ],
   "id": "ec4a9d60bb1a",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مجود/محمود-خليل-الحصري-المجود-ec4a9d60bb1a.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مجود/محمود-خليل-الحصري-المجود-ec4a9d60bb1a.json",
+  "urlStatus": "repaired",
+  "lastCheckedCode": 200
 }

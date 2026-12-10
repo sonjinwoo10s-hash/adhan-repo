@@ -8,7 +8,7 @@
     {
       "surahNumber": 1,
       "surahName": "الفاتحة",
-      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.aymanswoaid/1.mp3",
+      "audioUrl": "https://server6.mp3quran.net/balilah",
       "chorus": false
     },
     {
@@ -691,5 +691,7 @@
     }
   ],
   "id": "a08b317eec2f",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/أيمن-سويد-a08b317eec2f.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/أيمن-سويد-a08b317eec2f.json",
+  "urlStatus": "repaired",
+  "lastCheckedCode": 200
 }
