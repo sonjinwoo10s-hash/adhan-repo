@@ -4,7 +4,7 @@
     "name": "أذان الفجر - عام",
     "muezzin": "أذان الفجر - عام",
     "title": "أذان الفجر - عام",
-    "region": "أخرى",
+    "region": "أذان الفجر",
     "isFajr": true,
     "source": "Verified-Adhan",
     "url": "https://archive.org/download/adhan-fajr-afasy/Adhan-Fajr-Afasy.mp3"
@@ -14,7 +14,7 @@
     "name": "أذان الفجر - الشيخ محمد بن ماجد حكيم",
     "muezzin": "أذان الفجر - الشيخ محمد بن ماجد حكيم",
     "title": "أذان الفجر - الشيخ محمد بن ماجد حكيم",
-    "region": "أخرى",
+    "region": "أذان الفجر",
     "isFajr": true,
     "source": "Verified-Adhan",
     "url": "https://archive.org/download/adhan_by_sheikh_muhammad_bin_majid_hakim_fajr/adhan_by_sheikh_muhammad_bin_majid_hakim_fajr.mp3"
@@ -24,7 +24,7 @@
     "name": "أذان الفجر - الدوحة (قطر)",
     "muezzin": "أذان الفجر - الدوحة (قطر)",
     "title": "أذان الفجر - الدوحة (قطر)",
-    "region": "الخليج",
+    "region": "أذان الفجر",
     "isFajr": true,
     "source": "Verified-Adhan",
     "url": "https://archive.org/download/adhan-doha-qatar-01-fajr-adhan-1/Adhan_Doha_Qatar_01_Fajr_Adhan%20%281%29.mp3"
@@ -34,7 +34,7 @@
     "name": "أذان الفجر - المسجد الحرام (الشيخ يونس خوج)",
     "muezzin": "أذان الفجر - المسجد الحرام (الشيخ يونس خوج)",
     "title": "أذان الفجر - المسجد الحرام (الشيخ يونس خوج)",
-    "region": "أخرى",
+    "region": "أذان الفجر",
     "isFajr": true,
     "source": "Verified-Adhan",
     "url": "https://archive.org/download/MakkahAdhanAl-fajr5-9-13SheikhYunusKhoja/MakkahAdhanAl-fajr5-9-13SheikhYunusKhoja.mp3"
@@ -44,7 +44,7 @@
     "name": "أذان الفجر - تسجيل 1",
     "muezzin": "أذان الفجر - تسجيل 1",
     "title": "أذان الفجر - تسجيل 1",
-    "region": "أخرى",
+    "region": "أذان الفجر",
     "isFajr": true,
     "source": "Verified-Adhan",
     "url": "https://archive.org/download/AlharamAlmakki_20150607/AdhanAlFajr20-8-1436.mp3"
@@ -54,7 +54,7 @@
     "name": "أذان الفجر - المسجد النبوي (الشيخ عصام سنبل)",
     "muezzin": "أذان الفجر - المسجد النبوي (الشيخ عصام سنبل)",
     "title": "أذان الفجر - المسجد النبوي (الشيخ عصام سنبل)",
-    "region": "الحرمين",
+    "region": "أذان الفجر",
     "isFajr": true,
     "source": "Verified-Adhan",
     "url": "https://archive.org/download/31813MadinahFajrAdhanSheikhSunbul/31-8-13%20Madinah%20Fajr%20Adhan%20Sheikh%20Sunbul.mp3"
@@ -64,7 +64,7 @@
     "name": "أذان الفجر - منصور الزهراني",
     "muezzin": "أذان الفجر - منصور الزهراني",
     "title": "أذان الفجر - منصور الزهراني",
-    "region": "أخرى",
+    "region": "أذان الفجر",
     "isFajr": true,
     "source": "Verified-Adhan",
     "url": "https://archive.org/download/adhan_fajr_mansour_zahrani/adhan_fajr_mansour_zahrani.mp3"
@@ -74,7 +74,7 @@
     "name": "أذان الفجر - مشاري راشد العفاسي",
     "muezzin": "أذان الفجر - مشاري راشد العفاسي",
     "title": "أذان الفجر - مشاري راشد العفاسي",
-    "region": "أخرى",
+    "region": "أذان الفجر",
     "isFajr": true,
     "source": "Verified-Adhan",
     "url": "https://archive.org/download/adhan-call-to-prayer-mishary-rashid-alafasy-fajr-maqam-hijaz-hd-320-kbps-1/Adhan%20%28Call%20to%20prayer%29%20_%20Mishary%20Rashid%20Alafasy%20_%20Fajr%20_%20Maqam%20Hijaz%20%E1%B4%B4%E1%B4%B0%20%28320%20kbps%29%20%281%29.mp3"
@@ -214,7 +214,7 @@
     "name": "y2mate.com أذان المغرب للمؤذن عماد بقري الخميس 2 محرم 1445هـ",
     "muezzin": "y2mate.com أذان المغرب للمؤذن عماد بقري الخميس 2 محرم 1445هـ",
     "title": "y2mate.com أذان المغرب للمؤذن عماد بقري الخميس 2 محرم 1445هـ",
-    "region": "المغرب العربي",
+    "region": "أخرى",
     "isFajr": false,
     "source": "Verified-Adhan",
     "url": "https://archive.org/download/y-2mate.com-2-1445_20230722_0313/y2mate.com%20-%20%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%20%D9%84%D9%84%D9%85%D8%A4%D8%B0%D9%86%20%D8%B9%D9%85%D8%A7%D8%AF%20%D8%A8%D9%82%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3%202%20%D9%85%D8%AD%D8%B1%D9%85%201445%D9%87%D9%80.mp3"
@@ -234,7 +234,7 @@
     "name": "أذان الظهر للقارئ عبد الله الجزائري بمسجد قرية آيت علوان",
     "muezzin": "أذان الظهر للقارئ عبد الله الجزائري بمسجد قرية آيت علوان",
     "title": "أذان الظهر للقارئ عبد الله الجزائري بمسجد قرية آيت علوان",
-    "region": "المغرب العربي",
+    "region": "أخرى",
     "isFajr": false,
     "source": "Verified-Adhan",
     "url": "https://archive.org/download/adan06/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B8%D9%87%D8%B1%20%D9%84%D9%84%D9%82%D8%A7%D8%B1%D8%A6%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%20%D8%A8%D9%85%D8%B3%D8%AC%D8%AF%20%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A2%D9%8A%D8%AA%20%D8%B9%D9%84%D9%88%D8%A7%D9%86.mp3"
@@ -270,16 +270,6 @@
     "url": "https://archive.org/download/yt5s_io________8__1445_1080p/yt5s_io_%D8%A3%D8%B0%D8%A7%D9%86_%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%A1_%D9%84%D9%84%D9%85%D8%A4%D8%B0%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D9%85%D8%A7%D8%AC%D8%AF_%D8%AD%D9%83%D9%8A%D9%85_%D8%A7%D9%84%D8%A3%D8%AD%D8%AF_8_%D8%B4%D8%B9%D8%A8%D8%A7%D9%86_1445%D9%87%D9%80_1080p.mp3"
   },
   {
-    "id": "mz_20",
-    "name": "%D8%A3%D8%B0%D8%A7%D9%86 %D8%A8%D8%B5%D9%88%D8%AA %D8%AD%D9%85%D8%AF %D8%A7%D9%84%D8%AF%D8%BA%D8%B1%D9%8A%D8%B1%D9%8A",
-    "muezzin": "%D8%A3%D8%B0%D8%A7%D9%86 %D8%A8%D8%B5%D9%88%D8%AA %D8%AD%D9%85%D8%AF %D8%A7%D9%84%D8%AF%D8%BA%D8%B1%D9%8A%D8%B1%D9%8A",
-    "title": "%D8%A3%D8%B0%D8%A7%D9%86 %D8%A8%D8%B5%D9%88%D8%AA %D8%AD%D9%85%D8%AF %D8%A7%D9%84%D8%AF%D8%BA%D8%B1%D9%8A%D8%B1%D9%8A",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Verified-Adhan",
-    "url": "https://archive.org/download/tomuuh_gmail/%25D8%25A3%25D8%25B0%25D8%25A7%25D9%2586%20%25D8%25A8%25D8%25B5%25D9%2588%25D8%25AA%20%25D8%25AD%25D9%2585%25D8%25AF%20%25D8%25A7%25D9%2584%25D8%25AF%25D8%25BA%25D8%25B1%25D9%258A%25D8%25B1%25D9%258A.mp3"
-  },
-  {
     "id": "mz_21",
     "name": "أذان الشيخ رشاد الحبيشي",
     "muezzin": "أذان الشيخ رشاد الحبيشي",
@@ -294,7 +284,7 @@
     "name": "أذان بصوت أحمد العمادي .قطر 3",
     "muezzin": "أذان بصوت أحمد العمادي .قطر 3",
     "title": "أذان بصوت أحمد العمادي .قطر 3",
-    "region": "الخليج",
+    "region": "أخرى",
     "isFajr": false,
     "source": "Verified-Adhan",
     "url": "https://archive.org/download/AdanByAhmadAlemadiQatar/Adan%20by%20Ahmad%20Alemadi%20Qatar-%20%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A8%D8%B5%D9%88%D8%AA%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%AF%D9%8A%20%D9%82%D8%B7%D8%B1.mp3"
@@ -308,16 +298,6 @@
     "isFajr": false,
     "source": "Verified-Adhan",
     "url": "https://archive.org/download/yousef_elsisy2512_yahoo_201603/%D8%A3%D8%B0%D8%A7%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B2%D9%8A%D8%AF%D8%A7%D9%86.mp3"
-  },
-  {
-    "id": "mz_24",
-    "name": "www.TvQuran.com تكبير العيد",
-    "muezzin": "www.TvQuran.com تكبير العيد",
-    "title": "www.TvQuran.com تكبير العيد",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Verified-Adhan",
-    "url": "https://archive.org/download/alfirdwsiy1433_gm35856583568358356356858ail/%D8%B9%D9%84%D9%8A%20%D8%A3%D8%AD%D9%85%D8%AF%20%D9%85%D9%84%D8%A7%20-%20%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B9%20%D9%88%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20-%20%D8%AA%D9%8A%20%D9%81%D9%8A%20%D9%82%D8%B1%D8%A2%D9%86.MP3"
   },
   {
     "id": "mz_25",
@@ -430,16 +410,6 @@
     "url": "https://archive.org/download/AlharamAlmakki_20150701_1806/AdhanAlmaghrip14-9-1436.mp3"
   },
   {
-    "id": "mz_36",
-    "name": "Maghrip14 9 1436",
-    "muezzin": "Maghrip14 9 1436",
-    "title": "Maghrip14 9 1436",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Verified-Adhan",
-    "url": "https://archive.org/download/AlharamAlmakki_20150701_1806/Maghrip14-9-1436.mp3"
-  },
-  {
     "id": "mz_37",
     "name": "AdhanAlmaghrip21 9 1436",
     "muezzin": "AdhanAlmaghrip21 9 1436",
@@ -540,26 +510,6 @@
     "url": "https://archive.org/download/20191116_20191116_1307/%D8%A2%D8%B0%D8%A7%D9%86%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1%20%D8%AD%D8%B1%D9%83%20%D9%88%D9%87%D9%88%20%D8%B7%D8%A7%D9%84%D8%A8.mp3"
   },
   {
-    "id": "harak_20191116_20191116_1307_3",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "الشيخ عبد الناصر حرك مسجل",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/20191116_20191116_1307/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1%20%D8%AD%D8%B1%D9%83%20%D9%85%D8%B3%D8%AC%D9%84.mp3"
-  },
-  {
-    "id": "harak_20191116_20191116_1307_18",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "عبد الناصر حرك (0)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/20191116_20191116_1307/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B1%D9%83%20%280%29.mp3"
-  },
-  {
     "id": "harak_2-5-2015_69_1",
     "name": "الشيخ عبد الناصر حرك",
     "muezzin": "الشيخ عبد الناصر حرك",
@@ -570,16 +520,6 @@
     "url": "https://archive.org/download/2-5-2015_69/2-5-2015131436-1-5-2003.mp3"
   },
   {
-    "id": "harak_ah_kholy1435_1",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "احتفال الإذاعة بالعشر الأواخر من رمضان 1435 - الشيخ عبد الناصر حرك",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/ah_kholy1435/%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%20%D8%A7%D9%84%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9%20%D8%A8%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%20%D8%A7%D9%84%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D9%85%D9%86%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201435.mp3"
-  },
-  {
     "id": "harak_8-2-2015_587_1",
     "name": "الشيخ عبد الناصر حرك",
     "muezzin": "الشيخ عبد الناصر حرك",
@@ -588,16 +528,6 @@
     "isFajr": false,
     "source": "Archive.org",
     "url": "https://archive.org/download/8-2-2015_587/8-2-2015191436.mp3"
-  },
-  {
-    "id": "harak_a2512aaaaaaaaaaaaaaaa_10",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "010 10 جٍدِيَدِ 2020 قرآنْ فَجٍر سِوٌرة يِّوٌنِسِ آبْدِآع يَخـتٌرق آلُقلُۆبْ عبْدِآلُنْآصٍر حٍرگ - الشيخ عبد الناصر حرك",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/a2512aaaaaaaaaaaaaaaa/010%20%2010%20%20%D8%AC%D9%8D%D8%AF%D9%90%D9%8A%D9%8E%D8%AF%D9%90%202020%20%20%D9%82%D8%B1%D8%A2%D9%86%D9%92%20%D9%81%D9%8E%D8%AC%D9%8D%D8%B1%20%20%D8%B3%D9%90%D9%88%D9%8C%D8%B1%D8%A9%20%D9%8A%D9%90%D9%91%D9%88%D9%8C%D9%86%D9%90%D8%B3%D9%90%20%20%D8%A2%D8%A8%D9%92%D8%AF%D9%90%D8%A2%D8%B9%20%D9%8A%D9%8E%D8%AE%D9%80%D8%AA%D9%8C%D8%B1%D9%82%20%D8%A2%D9%84%D9%8F%D9%82%D9%84%D9%8F%DB%86%D8%A8%D9%92%20%20%D8%B9%D8%A8%D9%92%D8%AF%D9%90%D8%A2%D9%84%D9%8F%D9%86%D9%92%D8%A2%D8%B5%D9%8D%D8%B1%20%D8%AD%D9%8D%D8%B1%DA%AF.mp3"
   },
   {
     "id": "harak_24-6-2015_1",
@@ -750,16 +680,6 @@
     "url": "https://archive.org/download/2512016151437/7-3-2015161436.mp3"
   },
   {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (2)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak10.mp3"
-  },
-  {
     "id": "harak_7-3-2015_726_1",
     "name": "الشيخ عبد الناصر حرك",
     "muezzin": "الشيخ عبد الناصر حرك",
@@ -770,1106 +690,6 @@
     "url": "https://archive.org/download/7-3-2015_726/7-3-2015161436.mp3"
   },
   {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (5)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak102.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (4)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak101.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (1)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak1.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (3)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak100.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (6)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak103.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (7)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak104.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (9)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak106.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (8)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak105.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (12)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak109.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (10)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak107.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (14)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak110.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (13)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak11.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (11)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak108.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (15)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak111.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (16)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak12.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (17)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak13.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (18)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak14.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (19)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak15.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (20)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak16.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (21)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak17.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (24)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak2.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (22)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak18.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (23)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak19.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (25)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak20.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (26)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak21.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (27)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak22.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (29)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak24.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (28)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak23.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (30)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak25.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (31)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak26.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (32)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak27.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (33)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak28.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (34)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak29.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (35)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak3.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (36)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak30.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (37)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak31.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (39)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak33.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (42)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak36.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (43)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak37.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (45)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak39.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (44)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak38.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (38)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak32.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (46)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak4.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (40)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak34.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (41)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak35.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (47)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak40.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (48)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak41.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (49)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak42.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (50)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak43.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (51)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak44.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (52)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak45.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (53)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak46.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (54)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak47.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (55)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak48.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (56)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak49.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (57)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak5.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (59)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak51.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (60)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak52.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (61)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak53.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (62)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak54.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (63)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak55.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (58)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak50.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (64)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak56.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (65)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak57.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (66)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak58.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (67)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak59.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (68)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak6.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (69)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak60.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (71)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak62.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (70)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak61.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (72)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak63.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (73)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak64.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (74)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak65.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (75)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak66.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (76)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak67.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (77)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak68.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (78)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak69.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (79)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak7.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (80)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak70.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (81)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak71.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (82)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak72.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (83)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak73.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (84)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak74.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (85)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak75.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (86)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak76.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (87)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak77.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (88)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak78.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (89)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak79.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (90)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak8.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (92)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak81.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (91)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak80.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (94)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak83.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (93)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak82.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (96)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak85.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (95)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak84.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (97)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak86.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (98)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak87.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (99)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak88.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (100)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak89.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (101)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak9.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (102)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak90.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (103)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak91.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (104)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak92.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (105)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak93.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (106)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak94.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (107)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak95.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (108)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak96.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (109)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak97.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (110)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak98.mp3"
-  },
-  {
-    "id": "harak_3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---",
-    "name": "الشيخ عبد الناصر حرك",
-    "muezzin": "الشيخ عبد الناصر حرك",
-    "title": "أذان بصوت الشيخ عبد الناصر حرك (111)",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/3ABD-ALNASER-7ARAK-reeding-quran-____telawat--khashe3ah---7aflat-mogawwadah/Abd-alnaser-7arak99.mp3"
-  },
-  {
     "id": "harak_15-6-2015_780_1",
     "name": "الشيخ عبد الناصر حرك",
     "muezzin": "الشيخ عبد الناصر حرك",
@@ -1878,26 +698,6 @@
     "isFajr": false,
     "source": "Archive.org",
     "url": "https://archive.org/download/15-6-2015_780/15-6-2015281436.mp3"
-  },
-  {
-    "id": "trtel-alquran-tarawih-1419_001_mp3",
-    "name": "أئمة المسجد النبوي",
-    "muezzin": "أئمة المسجد النبوي",
-    "title": "الفاتحة",
-    "region": "الحرمين",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/trtel-alquran-tarawih-1419/001%20%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9.mp3"
-  },
-  {
-    "id": "trtel-alquran-tarawih-1439_001_mp3",
-    "name": "أئمة المسجد النبوي",
-    "muezzin": "أئمة المسجد النبوي",
-    "title": "الفاتحة",
-    "region": "الحرمين",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/trtel-alquran-tarawih-1439/001%20%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9.mp3"
   },
   {
     "id": "abum3aly_salah_AZAN_05_04_mp3",
@@ -2020,96 +820,6 @@
     "url": "https://archive.org/download/azan-almotjwel/audio-bhkdYNgHTG-AzanAlFagrFromAlmasjedAlkabeer-shAbdAltawab.mp3"
   },
   {
-    "id": "shaibatalhamd_drosmenalharamain_shaibatalhamd_drosmenalharamain_",
-    "name": "الموقع الرسمي للشيخ عبد القادر شيبة الحمد",
-    "muezzin": "الموقع الرسمي للشيخ عبد القادر شيبة الحمد",
-    "title": "دروس من الحرمين (3) بعض نعم الله",
-    "region": "الحرمين",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/shaibatalhamd_drosmenalharamain/shaibatalhamd_drosmenalharamain_03.mp3"
-  },
-  {
-    "id": "new_dourous_up_by_muslem_alkhtabaldawae_mp3",
-    "name": "تم رفع هذه المادة بواسطة مُسلم التونسي uP bY mUSLEm",
-    "muezzin": "تم رفع هذه المادة بواسطة مُسلم التونسي uP bY mUSLEm",
-    "title": "أولويات الخطاب الدعوي",
-    "region": "المغرب العربي",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/new_dourous_up_by_muslem/alkhtabaldawae.mp3"
-  },
-  {
-    "id": "new_dourous_up_by_muslem_akhlaq_alqebar_mp3",
-    "name": "تم رفع هذه المادة بواسطة مُسلم التونسي uP bY mUSLEm",
-    "muezzin": "تم رفع هذه المادة بواسطة مُسلم التونسي uP bY mUSLEm",
-    "title": "اخلاق الكبار",
-    "region": "المغرب العربي",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/new_dourous_up_by_muslem/akhlaq-alqebar.mp3"
-  },
-  {
-    "id": "new_dourous_up_by_muslem_aldasalmagous_mp3",
-    "name": "تم رفع هذه المادة بواسطة مُسلم التونسي uP bY mUSLEm",
-    "muezzin": "تم رفع هذه المادة بواسطة مُسلم التونسي uP bY mUSLEm",
-    "title": "الدس المجوسي في التشيع",
-    "region": "المغرب العربي",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/new_dourous_up_by_muslem/aldasalmagous.mp3"
-  },
-  {
-    "id": "new_dourous_up_by_muslem_alshbabalmobarak_mp3",
-    "name": "تم رفع هذه المادة بواسطة مُسلم التونسي uP bY mUSLEm",
-    "muezzin": "تم رفع هذه المادة بواسطة مُسلم التونسي uP bY mUSLEm",
-    "title": "الشباب المبارك",
-    "region": "المغرب العربي",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/new_dourous_up_by_muslem/alshbabalmobarak.mp3"
-  },
-  {
-    "id": "new_dourous_up_by_muslem_allahzaalakhera_mp3",
-    "name": "تم رفع هذه المادة بواسطة مُسلم التونسي uP bY mUSLEm",
-    "muezzin": "تم رفع هذه المادة بواسطة مُسلم التونسي uP bY mUSLEm",
-    "title": "اللحظات الأخيرة",
-    "region": "المغرب العربي",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/new_dourous_up_by_muslem/allahzaalakhera.mp3"
-  },
-  {
-    "id": "128---kb---mp3--1--part--quran-37--sora--by---saad---alghamdy--b",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128---kb---mp3--1--part--quran-37--sora--by---saad---alghamdy--by---teacher---/080.mp3"
-  },
-  {
-    "id": "128-kb--quran---mp3---full--114--sora---by---abd--alkareem---alh",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128-kb--quran---mp3---full--114--sora---by---abd--alkareem---alhazmi-1433--1434-/003_.mp3"
-  },
-  {
-    "id": "1421----alharam---almakki----makkah---mushaf---traweeh---mp3----",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1421----alharam---almakki----makkah---mushaf---traweeh---mp3----full---quran/001.mp3"
-  },
-  {
     "id": "1421----alharam---alnabawy---almadany-almadinah----mushaf---traw",
     "name": "شبكة ربيع الفردوس الاعلى",
     "muezzin": "شبكة ربيع الفردوس الاعلى",
@@ -2118,16 +828,6 @@
     "isFajr": false,
     "source": "Archive.org",
     "url": "https://archive.org/download/1421----alharam---alnabawy---almadany-almadinah----mushaf---traweeh---mp3----f/001.mp3"
-  },
-  {
-    "id": "1421----alharam---almakki----makkah---mushaf---traweeh---mp3----",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1421----alharam---almakki----makkah---mushaf---traweeh---mp3----full---quran/002.mp3"
   },
   {
     "id": "1421----alharam---alnabawy---almadany-almadinah----mushaf---traw",
@@ -2140,16 +840,6 @@
     "url": "https://archive.org/download/1421----alharam---alnabawy---almadany-almadinah----mushaf---traweeh---mp3----f/002.mp3"
   },
   {
-    "id": "1421----alharam---almakki----makkah---mushaf---traweeh---mp3----",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1421----alharam---almakki----makkah---mushaf---traweeh---mp3----full---quran/003.mp3"
-  },
-  {
     "id": "1421----alharam---alnabawy---almadany-almadinah----mushaf---traw",
     "name": "شبكة ربيع الفردوس الاعلى",
     "muezzin": "شبكة ربيع الفردوس الاعلى",
@@ -2158,16 +848,6 @@
     "isFajr": false,
     "source": "Archive.org",
     "url": "https://archive.org/download/1421----alharam---alnabawy---almadany-almadinah----mushaf---traweeh---mp3----f/003..mp3"
-  },
-  {
-    "id": "1421----alharam---almakki----makkah---mushaf---traweeh---mp3----",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1421----alharam---almakki----makkah---mushaf---traweeh---mp3----full---quran/004.mp3"
   },
   {
     "id": "1421----alharam---alnabawy---almadany-almadinah----mushaf---traw",
@@ -2180,16 +860,6 @@
     "url": "https://archive.org/download/1421----alharam---alnabawy---almadany-almadinah----mushaf---traweeh---mp3----f/004.mp3"
   },
   {
-    "id": "1421----alharam---almakki----makkah---mushaf---traweeh---mp3----",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1421----alharam---almakki----makkah---mushaf---traweeh---mp3----full---quran/005.mp3"
-  },
-  {
     "id": "1421----alharam---alnabawy---almadany-almadinah----mushaf---traw",
     "name": "شبكة ربيع الفردوس الاعلى",
     "muezzin": "شبكة ربيع الفردوس الاعلى",
@@ -2198,116 +868,6 @@
     "isFajr": false,
     "source": "Archive.org",
     "url": "https://archive.org/download/1421----alharam---alnabawy---almadany-almadinah----mushaf---traweeh---mp3----f/005.mp3"
-  },
-  {
-    "id": "1435__--___mp3------30----part----16---kb----full---quran---mush",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1435__--___mp3------30----part----16---kb----full---quran---mushaf---traweh---/01_-.mp3"
-  },
-  {
-    "id": "1435__--___mp3------30----part----16---kb----full---quran---mush",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1435__--___mp3------30----part----16---kb----full---quran---mushaf---traweh---/02_-.mp3"
-  },
-  {
-    "id": "1435__--___mp3------30----part----16---kb----full---quran---mush",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1435__--___mp3------30----part----16---kb----full---quran---mushaf---traweh---/03_-.mp3"
-  },
-  {
-    "id": "1435__--___mp3------30----part----16---kb----full---quran---mush",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1435__--___mp3------30----part----16---kb----full---quran---mushaf---traweh---/04_-.mp3"
-  },
-  {
-    "id": "128--kb---mp3-----quran------by----khalifa---alteneagy------by--",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128--kb---mp3-----quran------by----khalifa---alteneagy------by---teacher---by-_539/046.mp3"
-  },
-  {
-    "id": "128--kb---mp3-----quran------by----khalifa---alteneagy------by--",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128--kb---mp3-----quran------by----khalifa---alteneagy------by---teacher---by-_539/047.mp3"
-  },
-  {
-    "id": "128--kb---mp3-----quran------by----khalifa---alteneagy------by--",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128--kb---mp3-----quran------by----khalifa---alteneagy------by---teacher---by-_539/048.mp3"
-  },
-  {
-    "id": "128--kb---mp3-----quran------by----khalifa---alteneagy------by--",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128--kb---mp3-----quran------by----khalifa---alteneagy------by---teacher---by-_539/049.mp3"
-  },
-  {
-    "id": "1435__--___mp3------30----part----16---kb----full---quran---mush",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1435__--___mp3------30----part----16---kb----full---quran---mushaf---traweh---/05.mp3"
-  },
-  {
-    "id": "128--kb---mp3-----quran------by----khalifa---alteneagy------by--",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128--kb---mp3-----quran------by----khalifa---alteneagy------by---teacher---by-_539/050.mp3"
-  },
-  {
-    "id": "1427---1---part---full--mushaf---quran--alharam----alnabawy--alm",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1427---1---part---full--mushaf---quran--alharam----alnabawy--almadany---mushaf/1427.mp3"
   },
   {
     "id": "1---part----khaled---algaleel-------2014-----1435-----mp3-----16",
@@ -2320,256 +880,6 @@
     "url": "https://archive.org/download/1---part----khaled---algaleel-------2014-----1435-----mp3-----16--kb----mushaf/16kb---all---full--mushaf--by--khaled--algalil--1435---2014.mp3"
   },
   {
-    "id": "1---part----full----2014----1435____--tahajjod----mp3-32---kb---",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1---part----full----2014----1435____--tahajjod----mp3-32---kb----full---quran-/32--all--alnabawy.mp3"
-  },
-  {
-    "id": "1--part----quran---mushaf--koran-2--alharam--almaky---and----aln",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1--part----quran---mushaf--koran-2--alharam--almaky---and----alnabawy-----all-_156/ALMAKY---1407.mp3"
-  },
-  {
-    "id": "1--part----quran---mushaf--koran-2--alharam--almaky---and----aln",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1--part----quran---mushaf--koran-2--alharam--almaky---and----alnabawy-----all-_156/ALMAKY---1408.mp3"
-  },
-  {
-    "id": "1--part----quran---mushaf--koran-2--alharam--almaky---and----aln",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1--part----quran---mushaf--koran-2--alharam--almaky---and----alnabawy-----all-_156/ALMAKY---1414.mp3"
-  },
-  {
-    "id": "1--part----quran---mushaf--koran-2--alharam--almaky---and----aln",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1--part----quran---mushaf--koran-2--alharam--almaky---and----alnabawy-----all-_156/ALMAKY---1415.mp3"
-  },
-  {
-    "id": "1--part----quran---mushaf--koran-2--alharam--almaky---and----aln",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1--part----quran---mushaf--koran-2--alharam--almaky---and----alnabawy-----all-_156/ALMAKY---1416.mp3"
-  },
-  {
-    "id": "1430--1---part---full--mushaf---quran--alharam---almakky--mushaf",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1430--1---part---full--mushaf---quran--alharam---almakky--mushaf---traweeh---r/ALMAKY---1430.mp3"
-  },
-  {
-    "id": "128kb-----khalifa---alteneagy----mp3---quran---goza---amma-----b",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128kb-----khalifa---alteneagy----mp3---quran---goza---amma-----by--repeat---kids/Quran_Teacher_Khalifah_Altunijy_080.mp3"
-  },
-  {
-    "id": "128-kb--quran---mp3---full--114--sora---by---abd--alkareem---alh",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128-kb--quran---mp3---full--114--sora---by---abd--alkareem---alhazmi-1433--1434-/002_.mp3"
-  },
-  {
-    "id": "128-kb--quran---mp3---full--114--sora---by---abd--alkareem---alh",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128-kb--quran---mp3---full--114--sora---by---abd--alkareem---alhazmi-1433--1434-/001.mp3"
-  },
-  {
-    "id": "128---kb---mp3--1--part--quran-37--sora--by---saad---alghamdy--b",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128---kb---mp3--1--part--quran-37--sora--by---saad---alghamdy--by---teacher---/082.mp3"
-  },
-  {
-    "id": "128kb-----khalifa---alteneagy----mp3---quran---goza---amma-----b",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128kb-----khalifa---alteneagy----mp3---quran---goza---amma-----by--repeat---kids/Quran_Teacher_Khalifah_Altunijy_082.mp3"
-  },
-  {
-    "id": "128-kb--quran---mp3---full--114--sora---by---abd--alkareem---alh",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128-kb--quran---mp3---full--114--sora---by---abd--alkareem---alhazmi-1433--1434-/005_.mp3"
-  },
-  {
-    "id": "128kb-----khalifa---alteneagy----mp3---quran---goza---amma-----b",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128kb-----khalifa---alteneagy----mp3---quran---goza---amma-----by--repeat---kids/Quran_Teacher_Khalifah_Altunijy_078.mp3"
-  },
-  {
-    "id": "128kb-----khalifa---alteneagy----mp3---quran---goza---amma-----b",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128kb-----khalifa---alteneagy----mp3---quran---goza---amma-----by--repeat---kids/Quran_Teacher_Khalifah_Altunijy_079.mp3"
-  },
-  {
-    "id": "128-kb--quran---mp3---full--114--sora---by---abd--alkareem---alh",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128-kb--quran---mp3---full--114--sora---by---abd--alkareem---alhazmi-1433--1434-/004_.mp3"
-  },
-  {
-    "id": "128---kb---mp3--1--part--quran-37--sora--by---saad---alghamdy--b",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128---kb---mp3--1--part--quran-37--sora--by---saad---alghamdy--by---teacher---/081.mp3"
-  },
-  {
-    "id": "128kb-----khalifa---alteneagy----mp3---quran---goza---amma-----b",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128kb-----khalifa---alteneagy----mp3---quran---goza---amma-----by--repeat---kids/Quran_Teacher_Khalifah_Altunijy_081.mp3"
-  },
-  {
-    "id": "1435--------mp3------30----part---16--kb----full---quran---musha",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1435--------mp3------30----part---16--kb----full---quran---mushaf---traweh----_992/FormatFactory01-.mp3"
-  },
-  {
-    "id": "1435--------mp3------30----part---16--kb----full---quran---musha",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1435--------mp3------30----part---16--kb----full---quran---mushaf---traweh----_992/FormatFactory02_.mp3"
-  },
-  {
-    "id": "1435--------mp3------30----part---16--kb----full---quran---musha",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1435--------mp3------30----part---16--kb----full---quran---mushaf---traweh----_992/FormatFactory03_.mp3"
-  },
-  {
-    "id": "1435--------mp3------30----part---16--kb----full---quran---musha",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1435--------mp3------30----part---16--kb----full---quran---mushaf---traweh----_992/FormatFactory04_.mp3"
-  },
-  {
-    "id": "1435--------mp3------30----part---16--kb----full---quran---musha",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/1435--------mp3------30----part---16--kb----full---quran---mushaf---traweh----_992/FormatFactory05.mp3"
-  },
-  {
-    "id": "128---kb---mp3--1--part--quran-37--sora--by---saad---alghamdy--b",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128---kb---mp3--1--part--quran-37--sora--by---saad---alghamdy--by---teacher---/079-An-naziat.mp3"
-  },
-  {
-    "id": "128---kb---mp3--1--part--quran-37--sora--by---saad---alghamdy--b",
-    "name": "شبكة ربيع الفردوس الاعلى",
-    "muezzin": "شبكة ربيع الفردوس الاعلى",
-    "title": "أذان - شبكة ربيع الفردوس الاعلى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/128---kb---mp3--1--part--quran-37--sora--by---saad---alghamdy--by---teacher---/078-An-naba.mp3"
-  },
-  {
     "id": "fouad-fadel_hotmail_20161229_1913_mp3",
     "name": "فؤاد اذان",
     "muezzin": "فؤاد اذان",
@@ -2578,156 +888,6 @@
     "isFajr": false,
     "source": "Archive.org",
     "url": "https://archive.org/download/fouad-fadel_hotmail_20161229_1913/%C3%98%C2%A5%C3%99%C2%90%C3%99%E2%80%A0%C3%99%E2%80%98%C3%99%C5%BD%20-%20%C3%98%C2%A7%C3%99%E2%80%9E%C3%99%E2%80%9E%C3%99%E2%80%98%C3%99%C5%BD%C3%99%E2%80%A1%C3%99%C5%BD.mp3"
-  },
-  {
-    "id": "00010013_00020026_mp3",
-    "name": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "muezzin": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "title": "00020026صفة وضوء النبي صلى الله عليه وسلم",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/00010013/00020026.mp3"
-  },
-  {
-    "id": "00010013_00020027_mp3",
-    "name": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "muezzin": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "title": "00020027إذا توضأ أحدكم فليجعل في أنفه ماء",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/00010013/00020027.mp3"
-  },
-  {
-    "id": "00010013_00020028_mp3",
-    "name": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "muezzin": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "title": "00020028من توضأ فليستنثر ومن استجمر فليوتر",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/00010013/00020028.mp3"
-  },
-  {
-    "id": "00010013_00020029_mp3",
-    "name": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "muezzin": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "title": "00020029ويل للأعقاب من النار",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/00010013/00020029.mp3"
-  },
-  {
-    "id": "00010013_00020030_mp3",
-    "name": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "muezzin": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "title": "00020030حكم الاستنجاء بالماء",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/00010013/00020030.mp3"
-  },
-  {
-    "id": "00130409_00130409_d8_ae_d8_b1_d8_ac_d8_b1_d8_b3_d9_88_d9_84_d8_a",
-    "name": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "muezzin": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "title": "00130409خرج رسول الله الى المصلى فاستسقى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/00130409/00130409%25D8%25AE%25D8%25B1%25D8%25AC%20%25D8%25B1%25D8%25B3%25D9%2588%25D9%2584%20%25D8%25A7%25D9%2584%25D9%2584%25D9%2587%20%25D8%25A7%25D9%2584%25D9%2589%20%25D8%25A7%25D9%2584%25D9%2585%25D8%25B5%25D9%2584%25D9%2589%20%25D9%2581%25D8%25A7%25D8%25B3%25D8%25AA%25D8%25B3%25D9%2582%25D9%2589.mp3"
-  },
-  {
-    "id": "00130409_00130410_mp3",
-    "name": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "muezzin": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "title": "00130410فيصلي ركعتين ثم يخطب قائما",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/00130409/00130410.mp3"
-  },
-  {
-    "id": "00130409_00130411_mp3",
-    "name": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "muezzin": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "title": "00130411اللهم اسق عبادك وبهيمتك",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/00130409/00130411.mp3"
-  },
-  {
-    "id": "00130409_00130412_mp3",
-    "name": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "muezzin": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "title": "00130412اللهم ظهور الجبال والآكام",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/00130409/00130412.mp3"
-  },
-  {
-    "id": "00130409_00130413_mp3",
-    "name": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "muezzin": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "title": "00130413فأراد أن يصليها في المسجد",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/00130409/00130413.mp3"
-  },
-  {
-    "id": "00452038_00452038_d9_85_d8_a7_d8_ac_d8_a7_d8_a1_d9_81_d9_8a_d8_a",
-    "name": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "muezzin": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "title": "00452038ما جاء في أمر المدينة",
-    "region": "الحرمين",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/00452038/00452038%25D9%2585%25D8%25A7%20%25D8%25AC%25D8%25A7%25D8%25A1%20%25D9%2581%25D9%258A%20%25D8%25A3%25D9%2585%25D8%25B1%20%25D8%25A7%25D9%2584%25D9%2585%25D8%25AF%25D9%258A%25D9%2586%25D8%25A9.mp3"
-  },
-  {
-    "id": "00452038_00452038_mp3",
-    "name": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "muezzin": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "title": "00452038ما جاء في أمر المدينة",
-    "region": "الحرمين",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/00452038/00452038.mp3"
-  },
-  {
-    "id": "00452038_00452039_mp3",
-    "name": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "muezzin": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "title": "00452039حكم الطاعون في غير المدينة",
-    "region": "الحرمين",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/00452038/00452039.mp3"
-  },
-  {
-    "id": "00452038_00452040_mp3",
-    "name": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "muezzin": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "title": "00452040الطاعون رجز أرسل على طائفة من بني إسرائيل",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/00452038/00452040.mp3"
-  },
-  {
-    "id": "00452038_00452041_mp3",
-    "name": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "muezzin": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
-    "title": "00452041إذا سمعتم بالوبأ بأرض فلا تقدموا عليه",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/00452038/00452041.mp3"
   },
   {
     "id": "omarfalatah_01_12_1428_mp3",
@@ -8500,16 +6660,6 @@
     "url": "https://archive.org/download/Adhan-CallToPrayer/BlackMagic.mp3"
   },
   {
-    "id": "Adhan-CallToPrayer_bringthequranintoyourlife_mp3",
-    "name": "مؤذن",
-    "muezzin": "مؤذن",
-    "title": "أذان - مؤذن",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/Adhan-CallToPrayer/BringTheQuranIntoYourLife.mp3"
-  },
-  {
     "id": "egzon-ibrahimi-adhan-in-switzerland-live-mp-3-160-k_egzon_ibrahi",
     "name": "مؤذن",
     "muezzin": "مؤذن",
@@ -9150,16 +7300,6 @@
     "url": "https://archive.org/download/fajr_29-8-1436/fajr_29-8-1436.mp3"
   },
   {
-    "id": "4967969FullQ6atAltraweeh128kb_full_quran_by_alafasy_from_califor",
-    "name": "مؤذن",
-    "muezzin": "مؤذن",
-    "title": "أذان - مؤذن",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/4967969FullQ6atAltraweeh128kb/full%20quran%20by%20alafasy%20from%20california%20in%202009%20slaat%20altraweeh%20128kb.mp3"
-  },
-  {
     "id": "HalbaouiAzanSika_halbaouiazansika_mp3",
     "name": "مؤذن",
     "muezzin": "مؤذن",
@@ -9228,16 +7368,6 @@
     "isFajr": false,
     "source": "Archive.org",
     "url": "https://archive.org/download/rabieaaa2015_yahoo_S001777/mehanny__%20%2811%29.mp3"
-  },
-  {
-    "id": "mustufa__isma69694694694694679469649469_mustufa_isma3il_morattal",
-    "name": "مؤذن",
-    "muezzin": "مؤذن",
-    "title": "أذان - مؤذن",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/mustufa__isma69694694694694679469649469/mustufa__isma3il__morattal__128kb__full__koran.mp3"
   },
   {
     "id": "night1_1445_badr_alturki_night1_1445_mp3",
@@ -9900,16 +8030,6 @@
     "url": "https://archive.org/download/rabieaaa2016_yahoo_0194357/Alathan.mp3"
   },
   {
-    "id": "rabiea12512512451245154231_1432_mp3",
-    "name": "مؤذن",
-    "muezzin": "مؤذن",
-    "title": "التراويح والدعاء عبدالمحسن الضباح 1432 إذاعة بريدة",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/rabiea12512512451245154231/%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD%20%D9%88%D8%A7%D9%84%D8%AF%D8%B9%D8%A7%D8%A1%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%85%D8%AD%D8%B3%D9%86%20%D8%A7%D9%84%D8%B6%D8%A8%D8%A7%D8%AD%201432%20-%20%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9%20%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9.mp3"
-  },
-  {
     "id": "rabieaaa2016_yahoo_02178_0_end_mp3",
     "name": "مؤذن",
     "muezzin": "مؤذن",
@@ -9920,16 +8040,6 @@
     "url": "https://archive.org/download/rabieaaa2016_yahoo_02178/0-end.mp3"
   },
   {
-    "id": "rabiea12512512451245154231_mp3",
-    "name": "مؤذن",
-    "muezzin": "مؤذن",
-    "title": "الفاتحة والتوبة عبدالرحمن القصير إذاعة بريدة",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/rabiea12512512451245154231/%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20%D8%A7%D9%84%D9%82%D8%B5%D9%8A%D8%B1%20-%20%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9%20%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9.mp3"
-  },
-  {
     "id": "fouad-charif_hotmail_Mp3_mp3_mp3",
     "name": "مؤذن",
     "muezzin": "مؤذن",
@@ -9938,16 +8048,6 @@
     "isFajr": false,
     "source": "Archive.org",
     "url": "https://archive.org/download/fouad-charif_hotmail_Mp3/%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%A7%D9%86%D9%8A%20%D8%A7%D8%B3%D8%A3%D9%84%D9%83%20mp3.mp3"
-  },
-  {
-    "id": "rabieaaa2016_yahoo_02178_0_introduction_mp3",
-    "name": "مؤذن",
-    "muezzin": "مؤذن",
-    "title": "المقدمة",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/rabieaaa2016_yahoo_02178/0-Introduction.mp3"
   },
   {
     "id": "fouad-fadel_hotmail_20161229_mp3",
@@ -10228,36 +8328,6 @@
     "isFajr": false,
     "source": "Archive.org",
     "url": "https://archive.org/download/dleel.al66aleb/%D9%A1%D9%A3.%20%D8%B4%D8%B1%D8%AD%20%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8%20%D9%84%D9%86%D9%8A%D9%84%20%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D9%84%D8%A8%20%20%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%A3.%D8%AF%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D8%B4%D9%88%D9%8A%D8%B9%D8%B1.mp3"
-  },
-  {
-    "id": "shinqity_umdatAlFiqh_003_mp3",
-    "name": "محمد بن محمد المختار الشنقيطي",
-    "muezzin": "محمد بن محمد المختار الشنقيطي",
-    "title": "كتاب الطهارة أحكام المياه 1",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/shinqity_umdatAlFiqh/003_.mp3"
-  },
-  {
-    "id": "shinqity_umdatAlFiqh_004_mp3",
-    "name": "محمد بن محمد المختار الشنقيطي",
-    "muezzin": "محمد بن محمد المختار الشنقيطي",
-    "title": "كتاب الطهارة أحكام المياه 2 إذا بلغ الماء قلتين",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/shinqity_umdatAlFiqh/004_.mp3"
-  },
-  {
-    "id": "shinqity_umdatAlFiqh_005_mp3",
-    "name": "محمد بن محمد المختار الشنقيطي",
-    "muezzin": "محمد بن محمد المختار الشنقيطي",
-    "title": "كتاب الطهارة أحكام المياه 3 وإن خفي موضع النجاسة",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/shinqity_umdatAlFiqh/005_.mp3"
   },
   {
     "id": "presentation_20160925_2220_presentation_mp3",
@@ -12590,16 +10660,6 @@
     "url": "https://archive.org/download/clyde-1-airchecks-october-2024/HR-Glasgow-20241007-0100.m4a%253Fdirect%253Dtrue.mp3"
   },
   {
-    "id": "bbc-r-1-dance-radio-1s-essential-mix-rebekah-14.3.26_bbc_r1_danc",
-    "name": "مؤذن غير مسمّى",
-    "muezzin": "مؤذن غير مسمّى",
-    "title": "أذان - مؤذن غير مسمّى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/bbc-r-1-dance-radio-1s-essential-mix-rebekah-14.3.26/%5BBBC%20R1%20Dance%5D%20Radio%201%27s%20Essential%20Mix%20-%20Rebekah%2014.3.26.mp3"
-  },
-  {
     "id": "SLHub.com_l-44280_000_ash_sheikh_mimfaris_bakri_the_signific",
     "name": "مؤذن غير مسمّى",
     "muezzin": "مؤذن غير مسمّى",
@@ -12608,16 +10668,6 @@
     "isFajr": false,
     "source": "Archive.org",
     "url": "https://archive.org/download/SLHub.com_l-44280/000_ash-sheikh-mimfaris-bakri-_the-significance-virtues-manners-adhan-call-prayer_randenigama-jumuah-masjid-maho-_special_2020jan19_slhub%5Bdot%5Dcom.mp3"
-  },
-  {
-    "id": "sraa-radio-sanaa-january-22-2016_radiosana_a_11_860mhz_22jan",
-    "name": "مؤذن غير مسمّى",
-    "muezzin": "مؤذن غير مسمّى",
-    "title": "أذان - مؤذن غير مسمّى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/sraa-radio-sanaa-january-22-2016/RadioSana%27a-11.860MHz-22January2016-1330UTC.mp3"
   },
   {
     "id": "nauhay-1423-hijri-audio-mp3_ali_safdar_aahan_ya_zehra_sa_mp3",
@@ -12818,16 +10868,6 @@
     "isFajr": false,
     "source": "Archive.org",
     "url": "https://archive.org/download/slaah-algamal-cairosound-mp3-128kb-----------1411/005.mp3"
-  },
-  {
-    "id": "2013.07.28FrameworkRadio_framework_2013_07_28_mp3",
-    "name": "مؤذن غير مسمّى",
-    "muezzin": "مؤذن غير مسمّى",
-    "title": "أذان - مؤذن غير مسمّى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/2013.07.28FrameworkRadio/framework-2013.07.28.mp3"
   },
   {
     "id": "July312012MaghribAdhaan_sheikhsurayhi_maghrib_7_31_12_mp3",
@@ -13098,56 +11138,6 @@
     "isFajr": false,
     "source": "Archive.org",
     "url": "https://archive.org/download/Nirwahamum_Azan_Murai_Kalum_Masjid_Trusty_Board_By_Ash_Sheikh_Rilmy_Furqani_2012_01_27_www.TamilBaya/Nirwahamum_Azan_Murai_Kalum_Masjid_Trusty_Board_By_Ash_Sheikh_Rilmy_Furqani_2012_01_27_www.TamilBayanS.com_at_Muhiyaddeen_Jummah_Masjid_Kalutara.mp3"
-  },
-  {
-    "id": "persian-quran-translations-only_001_sura_al_fathiha_www_alqurant",
-    "name": "مؤذن غير مسمّى",
-    "muezzin": "مؤذن غير مسمّى",
-    "title": "أذان - مؤذن غير مسمّى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/persian-quran-translations-only/001%20%20Sura%20Al%20Fathiha%20%28www.alqurantranslation.com%29.mp3"
-  },
-  {
-    "id": "persian-quran-translations-only_002_sura_al_baqura_www_alqurantr",
-    "name": "مؤذن غير مسمّى",
-    "muezzin": "مؤذن غير مسمّى",
-    "title": "أذان - مؤذن غير مسمّى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/persian-quran-translations-only/002%20Sura%20Al%20%20Baqura%20%28www.alqurantranslation.com%29.mp3"
-  },
-  {
-    "id": "persian-quran-translations-only_004_sura_an_nesa_www_alqurantran",
-    "name": "مؤذن غير مسمّى",
-    "muezzin": "مؤذن غير مسمّى",
-    "title": "أذان - مؤذن غير مسمّى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/persian-quran-translations-only/004%20Sura%20An%20Nesa%20%28www.alqurantranslation.com%29.mp3"
-  },
-  {
-    "id": "persian-quran-translations-only_003_sura_al_imran_www_alqurantra",
-    "name": "مؤذن غير مسمّى",
-    "muezzin": "مؤذن غير مسمّى",
-    "title": "أذان - مؤذن غير مسمّى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/persian-quran-translations-only/003%20%20Sura%20Al%20Imran%20%28www.alqurantranslation.com%29.mp3"
-  },
-  {
-    "id": "persian-quran-translations-only_005_sura_al_ma_eda_www_alqurantr",
-    "name": "مؤذن غير مسمّى",
-    "muezzin": "مؤذن غير مسمّى",
-    "title": "أذان - مؤذن غير مسمّى",
-    "region": "أخرى",
-    "isFajr": false,
-    "source": "Archive.org",
-    "url": "https://archive.org/download/persian-quran-translations-only/005%20Sura%20Al%20Ma-eda%20%28www.alqurantranslation.com%29.mp3"
   },
   {
     "id": "peacefulmankind_Hisnul_Muslim_n1_mp3",
