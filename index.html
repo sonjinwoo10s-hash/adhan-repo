@@ -1,43 +1,52 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" class="pre">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>درب المسلم — سكينة وذكر وطمأنينة</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>درب المسلم — نور هادئ ورفقة يومية</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --emerald: #0f3d2e;
-      --emerald-deep: #09261d;
-      --gold: #d4af61;
-      --gold-soft: rgba(212, 175, 97, .22);
-      --cream: #f8f4ec;
-      --paper: #f4ede0;
-      --ink: #1b1714;
-      --muted: #5c5349;
-      --serif: 'Amiri', Georgia, serif;
-      --sans: 'Tajawal', system-ui, sans-serif;
+      --stage-dark: #181616;
+      --stage-2: #2a2723;
+      --amber: #e3a04a;
+      --panel-cream: #f3e7d5;
+      --ink: #1a140c;
+      --text-card: #221d18;
+      --photo-ph: #2a2320;
+      --u: min(100vw / 1440, 100vh / 900);
+      --navc: #1a140c;
+      --ct: 20%;
+      --cr: 40%;
+      --cb: 20%;
+      --cl: 40%;
+      --cr0: 8px;
+      --grow: 0;
+    }
+
+    @media (max-aspect-ratio: 1/1) {
+      :root {
+        --u: min(100vw / 390, 100vh / 844);
+      }
     }
 
     *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+      -webkit-tap-highlight-color: transparent;
     }
 
-    html {
-      scroll-behavior: smooth;
-      background: var(--emerald-deep);
-    }
-
-    body {
-      background: var(--paper);
-      color: var(--ink);
-      font-family: var(--sans);
-      -webkit-font-smoothing: antialiased;
+    html, body {
+      width: 100%;
+      min-height: 100%;
       overflow-x: hidden;
+      background-color: var(--panel-cream);
+      color: var(--ink);
+      font-family: 'Cairo', sans-serif;
+      -webkit-font-smoothing: antialiased;
     }
 
     a {
@@ -45,557 +54,1107 @@
       text-decoration: none;
     }
 
-    /* شريط علوي خفيف */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 14px 6%;
-      background: rgba(9, 38, 29, 0.92);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid rgba(212, 175, 97, 0.25);
-      color: var(--cream);
+    #spacer {
+      width: 100%;
+      height: 191vh;
+      pointer-events: none;
     }
 
-    .brand {
-      font-family: var(--serif);
-      font-size: clamp(1.35rem, 2.2vw, 1.8rem);
-      font-weight: 700;
-      color: var(--gold);
-      letter-spacing: 0.02em;
+    #stage {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100svh;
+      overflow: hidden;
+      background: var(--panel-cream);
+      z-index: 1;
     }
 
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: clamp(14px, 3vw, 32px);
-      font-size: clamp(0.9rem, 1.2vw, 1rem);
+    /* 1. Loader Glow */
+    .loader-glow {
+      position: absolute;
+      left: 50%;
+      top: 60%;
+      width: calc(620 * var(--u));
+      height: calc(620 * var(--u));
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: radial-gradient(closest-side, rgba(227, 160, 74, 0.52), rgba(227, 160, 74, 0.2) 45%, transparent 100%);
+      filter: blur(calc(18 * var(--u)));
+      z-index: 2;
+      pointer-events: none;
+      opacity: calc(max(0, 1 - var(--grow) * 1.6));
     }
 
-    .nav-links a {
-      opacity: 0.88;
-      transition: opacity 0.2s ease, color 0.2s ease;
-    }
-
-    .nav-links a:hover {
-      opacity: 1;
-      color: var(--gold);
-    }
-
-    .dl-pill {
-      padding: 8px 18px;
-      border-radius: 999px;
-      background: var(--gold);
-      color: var(--emerald-deep);
-      font-weight: 700;
-      font-size: 0.9rem;
-      transition: transform 0.2s ease, filter 0.2s ease;
-      white-space: nowrap;
-    }
-
-    .dl-pill:hover {
-      transform: translateY(-1px);
-      filter: brightness(1.05);
-    }
-
-    /* القسم الرئيسي Hero */
-    #hero {
-      position: relative;
-      min-height: 82vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+    /* 2. Loader Caption */
+    .loader-caption {
+      position: absolute;
+      top: 80.6%;
+      left: 0;
+      right: 0;
       text-align: center;
-      padding: 64px 6%;
-      background:
-        radial-gradient(circle at 50% 35%, rgba(212, 175, 97, 0.14), transparent 55%),
-        linear-gradient(160deg, var(--emerald) 0%, var(--emerald-deep) 100%);
-      color: var(--cream);
+      font-size: max(11px, calc(13 * var(--u)));
+      font-weight: 300;
+      letter-spacing: 0.01em;
+      color: rgba(26, 20, 12, 0.65);
+      z-index: 3;
+      pointer-events: none;
+      opacity: calc(max(0, 1 - var(--grow) * 2.2));
+    }
+
+    /* 3. Video / Forming Amber Vessel Layer */
+    .vid {
+      position: absolute;
+      inset: 0;
+      background: var(--stage-dark);
+      clip-path: inset(var(--ct) var(--cr) var(--cb) var(--cl) round var(--cr0));
+      z-index: 5;
       overflow: hidden;
     }
 
-    .geo-bg {
+    .vid::after {
+      content: '';
       position: absolute;
       inset: 0;
-      opacity: 0.11;
+      background: linear-gradient(90deg, rgba(14, 12, 11, 0.36), transparent 30%, transparent 62%, rgba(14, 12, 11, 0.36));
+      opacity: var(--grow);
       pointer-events: none;
-      background-image:
-        repeating-linear-gradient(45deg, var(--gold) 0, var(--gold) 1px, transparent 1px, transparent 44px),
-        repeating-linear-gradient(-45deg, var(--gold) 0, var(--gold) 1px, transparent 1px, transparent 44px);
     }
 
-    .hero-inner {
-      position: relative;
-      z-index: 2;
-      max-width: 780px;
+    .forming-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
     }
 
-    .basmala {
-      font-family: var(--serif);
-      font-size: clamp(1.5rem, 3vw, 2.3rem);
-      color: var(--gold);
-      margin-bottom: 14px;
+    /* 4. Nav */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: calc(72 * var(--u));
+      color: var(--navc);
+      z-index: 20;
+      transition: color 0.2s linear;
     }
 
-    .hero-title {
-      font-family: var(--serif);
-      font-size: clamp(2.6rem, 6vw, 4.6rem);
-      line-height: 1.15;
+    .nav-logo {
+      position: absolute;
+      left: calc(32 * var(--u));
+      top: calc(24 * var(--u));
+      font-family: 'Amiri', serif;
+      font-size: max(14px, calc(24 * var(--u)));
       font-weight: 700;
-      margin-bottom: 18px;
+      line-height: 1;
+      letter-spacing: 0.01em;
     }
 
-    .hero-sub {
-      font-size: clamp(1.05rem, 1.6vw, 1.3rem);
-      line-height: 1.8;
-      color: rgba(248, 244, 236, 0.86);
-      max-width: 620px;
-      margin: 0 auto 30px;
-      font-weight: 300;
-    }
-
-    .hero-actions {
+    .nav-links {
+      position: absolute;
+      left: 50%;
+      top: calc(28 * var(--u));
+      transform: translateX(-50%);
       display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 14px;
+      gap: calc(40 * var(--u));
+      font-size: max(11px, calc(13.5 * var(--u)));
+      font-weight: 600;
+      letter-spacing: 0.02em;
     }
 
-    .btn-primary {
-      padding: 13px 28px;
-      border-radius: 10px;
-      background: var(--gold);
-      color: var(--emerald-deep);
-      font-weight: 700;
-      font-size: 1rem;
-      transition: transform 0.2s ease;
+    .nav-links button {
+      background: none;
+      border: none;
+      color: inherit;
+      font-family: inherit;
+      font-size: inherit;
+      font-weight: inherit;
+      cursor: pointer;
     }
 
-    .btn-secondary {
-      padding: 13px 26px;
-      border-radius: 10px;
-      border: 1px solid rgba(248, 244, 236, 0.4);
-      color: var(--cream);
-      font-weight: 500;
-      font-size: 1rem;
-      transition: border-color 0.2s ease, background 0.2s ease;
-    }
-
-    .btn-secondary:hover {
-      border-color: var(--gold);
-      background: rgba(212, 175, 97, 0.12);
-    }
-
-    /* السلايدر التفاعلي السريع */
-    #slider-section {
-      padding: 72px 6%;
-      background: var(--paper);
-    }
-
-    .section-head {
+    .nav-menu-btn {
+      position: absolute;
+      right: calc(30 * var(--u));
+      top: calc(27 * var(--u));
+      width: calc(46 * var(--u));
+      height: calc(24 * var(--u));
+      min-width: 24px;
+      min-height: 24px;
+      background: none;
+      border: none;
+      color: inherit;
+      cursor: pointer;
       display: flex;
-      flex-wrap: wrap;
-      align-items: flex-end;
+      flex-direction: column;
       justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 28px;
+      padding: 4px 0;
     }
 
-    .eyebrow {
-      font-size: 0.9rem;
+    .nav-menu-btn span {
+      display: block;
+      width: 100%;
+      height: 1.5px;
+      background: currentColor;
+    }
+
+    .nav-hairline {
+      position: absolute;
+      left: calc(32 * var(--u));
+      right: calc(30 * var(--u));
+      top: calc(71 * var(--u));
+      height: 1px;
+      background: currentColor;
+      opacity: 0.55;
+    }
+
+    /* 5. Hero Side UI */
+    .hero-side {
+      position: fixed;
+      inset: 0;
+      color: #ffffff;
+      z-index: 11;
+      pointer-events: none;
+    }
+
+    html.pre .hero-side {
+      opacity: 0;
+    }
+
+    .side-note {
+      position: absolute;
+      left: 2.2%;
+      top: 12.9%;
+      pointer-events: auto;
+    }
+
+    .side-note-top {
+      display: flex;
+      align-items: center;
+      gap: calc(10 * var(--u));
+      font-size: max(11px, calc(13.5 * var(--u)));
+      font-weight: 600;
+    }
+
+    .est-pill {
+      font-size: max(11px, calc(12 * var(--u)));
       letter-spacing: 0.08em;
-      color: var(--emerald);
-      font-weight: 700;
-      margin-bottom: 6px;
+      padding: calc(3 * var(--u)) calc(12 * var(--u));
+      border: 1px solid rgba(227, 160, 74, 0.85);
+      border-radius: 999px;
+      color: var(--amber);
     }
 
-    .section-title {
-      font-family: var(--serif);
-      font-size: clamp(2rem, 4vw, 3rem);
+    .side-note-sub {
+      margin-top: calc(10 * var(--u));
+      font-size: max(11px, calc(13 * var(--u)));
+      line-height: 1.45;
+      opacity: 0.85;
+    }
+
+    .award-card {
+      position: absolute;
+      left: 2.3%;
+      top: 28.6%;
+      width: 22%;
+      height: 24.6%;
+      border: 1px solid rgba(227, 160, 74, 0.75);
+      border-radius: calc(16 * var(--u));
+      background: rgba(24, 22, 22, 0.52);
+      backdrop-filter: blur(6px);
+      text-align: center;
+      padding-top: calc(20 * var(--u));
+      pointer-events: auto;
+    }
+
+    .laurel-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: calc(12 * var(--u));
+    }
+
+    .laurel-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .laurel-since {
+      font-size: max(11px, calc(9.5 * var(--u)));
+      letter-spacing: 0.2em;
+      color: var(--amber);
+      font-weight: 600;
+    }
+
+    .laurel-year {
+      font-family: 'Amiri', serif;
+      font-size: calc(34 * var(--u));
+      font-weight: 700;
+      line-height: 1.05;
+      color: #f3e7d5;
+    }
+
+    .award-title {
+      margin-top: calc(12 * var(--u));
+      font-size: calc(20 * var(--u));
+      font-weight: 300;
+      color: #f3e7d5;
+    }
+
+    .award-copy {
+      margin-top: calc(6 * var(--u));
+      font-size: max(11px, calc(12.5 * var(--u)));
+      line-height: 1.45;
+      opacity: 0.82;
+      padding: 0 10px;
+    }
+
+    .award-arrow {
+      margin-top: calc(10 * var(--u));
+      font-size: 16px;
+      color: var(--amber);
+    }
+
+    .photo-card {
+      position: absolute;
+      left: 2.3%;
+      top: 55.6%;
+      width: 22%;
+      height: 31.8%;
+      border-radius: calc(14 * var(--u));
+      overflow: hidden;
+      background: var(--photo-ph);
+      border: 1px solid rgba(243, 231, 213, 0.18);
+      pointer-events: auto;
+    }
+
+    .montage-shot {
+      position: absolute;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      transform: scale(var(--k, 1));
+    }
+
+    .montage-shot.active {
+      display: flex;
+    }
+
+    /* 6. Shared Title Block */
+    .title-slot-ref {
+      position: fixed;
+      visibility: hidden;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .title-block {
+      position: fixed;
+      left: 69.1%;
+      top: 35.2%;
+      z-index: 12;
+      color: var(--navc);
+      transition: color 0.2s linear;
+    }
+
+    .title-block h1 {
+      font-family: 'Amiri', serif;
+      font-size: calc(104 * var(--u));
+      font-weight: 700;
+      line-height: 0.9;
+      letter-spacing: -0.01em;
+    }
+
+    .title-block p {
+      margin-top: calc(22 * var(--u));
+      width: calc(390 * var(--u));
+      max-width: 86vw;
+      font-size: max(12px, calc(16.5 * var(--u)));
+      line-height: 1.6;
+      opacity: 0.92;
+    }
+
+    /* 7. Hero Discover & APK Download CTA */
+    .hero-discover {
+      position: fixed;
+      left: 69.1%;
+      top: 64.5%;
+      z-index: 12;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      color: #ffffff;
+    }
+
+    html.pre .hero-discover {
+      opacity: 0;
+    }
+
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-size: max(12px, calc(14 * var(--u)));
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid rgba(243, 231, 213, 0.65);
+      background: rgba(24, 22, 22, 0.72);
+      color: #f3e7d5;
+      transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+    }
+
+    .btn-pill.apk {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: #1a140c;
+    }
+
+    .btn-pill:hover {
+      transform: translateY(-2px);
+      background: #f3e7d5;
+      color: #1a140c;
+    }
+
+    /* 8. Explore More */
+    .explore-more {
+      position: fixed;
+      top: 93.5%;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 12;
+      color: var(--navc);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: calc(8 * var(--u));
+      font-size: max(11px, calc(12.5 * var(--u)));
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      cursor: pointer;
+    }
+
+    .explore-more .v-line {
+      width: 1px;
+      height: calc(34 * var(--u));
+      background: currentColor;
+      opacity: 0.7;
+    }
+
+    /* 9. Cream Panel */
+    .panel {
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 91vh;
+      background: var(--panel-cream);
+      border-top-left-radius: calc(28 * var(--u));
+      border-top-right-radius: calc(28 * var(--u));
+      box-shadow: 0 -16px 40px rgba(26, 20, 12, 0.18);
+      z-index: 30;
+      overflow: hidden;
+    }
+
+    .panel-title {
+      position: absolute;
+      font-family: 'Amiri', serif;
+      font-size: calc(96 * var(--u));
+      font-weight: 700;
+      line-height: 0.85;
       color: var(--ink);
+      transform-origin: 0 0;
+      white-space: nowrap;
+    }
+
+    .panel-copy-wrap {
+      position: absolute;
+      width: calc(430 * var(--u));
+      max-width: 85vw;
+    }
+
+    .panel-copy {
+      font-size: max(12px, calc(14.5 * var(--u)));
+      line-height: 1.6;
+      color: rgba(26, 20, 12, 0.85);
+      transition: opacity 0.25s ease;
+    }
+
+    .panel-discover {
+      position: absolute;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: max(12px, calc(14 * var(--u)));
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .text-card {
+      position: absolute;
+      background: var(--text-card);
+      color: var(--panel-cream);
+      border-radius: calc(14 * var(--u));
+      padding: calc(26 * var(--u));
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    .text-card h3 {
+      font-family: 'Amiri', serif;
+      font-size: calc(30 * var(--u));
+      font-weight: 700;
       line-height: 1.2;
     }
 
-    .slide-card {
-      background: #fffdf9;
-      border: 1px solid rgba(15, 61, 46, 0.14);
-      border-radius: 18px;
-      padding: clamp(24px, 4vw, 44px);
-      box-shadow: 0 12px 30px rgba(27, 23, 20, 0.06);
-      display: grid;
-      grid-template-columns: 1.3fr 0.7fr;
-      gap: 28px;
-      align-items: center;
-      will-change: transform, opacity;
+    .text-card p {
+      font-size: max(11.5px, calc(13.5 * var(--u)));
+      line-height: 1.55;
+      opacity: 0.85;
+      max-width: 330px;
     }
 
-    .slide-num {
-      display: inline-block;
-      font-family: var(--serif);
-      font-size: 1.2rem;
-      color: var(--emerald);
-      border-bottom: 2px solid var(--gold);
-      padding-bottom: 2px;
-      margin-bottom: 12px;
-    }
-
-    .slide-heading {
-      font-family: var(--serif);
-      font-size: clamp(1.8rem, 3.2vw, 2.6rem);
-      color: var(--emerald-deep);
-      margin-bottom: 12px;
-    }
-
-    .slide-text {
-      font-size: clamp(1.02rem, 1.4vw, 1.2rem);
-      line-height: 1.85;
-      color: var(--muted);
-      margin-bottom: 20px;
-    }
-
-    .slide-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .tag {
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: rgba(15, 61, 46, 0.07);
-      color: var(--emerald);
-      font-size: 0.9rem;
-      font-weight: 500;
-    }
-
-    .slide-box {
-      background: linear-gradient(145deg, var(--emerald), var(--emerald-deep));
-      color: var(--cream);
-      border-radius: 14px;
-      padding: 26px;
-      text-align: center;
-      border: 1px solid rgba(212, 175, 97, 0.35);
-    }
-
-    .slide-box .verse {
-      font-family: var(--serif);
-      font-size: clamp(1.3rem, 2.2vw, 1.75rem);
-      color: var(--gold);
-      line-height: 1.7;
-      margin-bottom: 10px;
-    }
-
-    .slide-box .source {
-      font-size: 0.92rem;
-      opacity: 0.82;
-    }
-
-    .controls {
+    .text-card-footer {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-top: 20px;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .dots {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .dot-btn {
-      padding: 7px 14px;
-      border-radius: 8px;
-      border: 1px solid rgba(15, 61, 46, 0.25);
-      background: transparent;
-      color: var(--ink);
-      font-family: var(--sans);
-      font-size: 0.9rem;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .dot-btn.active {
-      background: var(--emerald);
-      color: var(--cream);
-      border-color: var(--emerald);
-      font-weight: 700;
-    }
-
-    .arrows {
-      display: flex;
       gap: 10px;
+      flex-wrap: wrap;
     }
 
-    .arr-btn {
-      padding: 8px 18px;
-      border-radius: 8px;
-      border: 1px solid var(--emerald);
-      background: #fff;
-      color: var(--emerald);
-      font-family: var(--sans);
+    .learn-more-link {
+      font-size: max(11.5px, calc(13 * var(--u)));
       font-weight: 700;
+      color: var(--amber);
+      border-bottom: 1px solid currentColor;
+      padding-bottom: 2px;
       cursor: pointer;
-      transition: background 0.2s ease, color 0.2s ease;
     }
 
-    .arr-btn:hover {
-      background: var(--emerald);
-      color: var(--cream);
+    .photo-tile {
+      position: absolute;
+      border-radius: calc(14 * var(--u));
+      overflow: hidden;
+      box-shadow: 0 calc(10 * var(--u)) calc(30 * var(--u)) rgba(26, 20, 12, 0.18);
+      background: var(--photo-ph);
+      container-type: size;
     }
 
-    /* شبكة الأقسام (المنيو) */
-    #pillars {
-      padding: 20px 6% 84px;
-      background: var(--paper);
+    .tile-badge {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      width: max(24px, calc(28 * var(--u)));
+      height: max(24px, calc(28 * var(--u)));
+      border-radius: 50%;
+      border: 1px solid #ffffff;
+      background: rgba(24, 22, 22, 0.55);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      z-index: 4;
     }
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 20px;
-      margin-top: 24px;
-    }
-
-    .p-card {
-      background: #fffdf9;
-      border: 1px solid rgba(15, 61, 46, 0.14);
-      border-radius: 16px;
-      padding: 24px;
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
-    }
-
-    .p-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 24px rgba(27, 23, 20, 0.07);
-    }
-
-    .p-card h3 {
-      font-family: var(--serif);
-      font-size: 1.55rem;
-      color: var(--emerald-deep);
-      margin-bottom: 8px;
-    }
-
-    .p-card p {
-      color: var(--muted);
-      line-height: 1.75;
-      font-size: 1rem;
-    }
-
-    footer {
-      background: var(--emerald-deep);
-      color: rgba(248, 244, 236, 0.8);
-      text-align: center;
-      padding: 28px 6%;
-      font-size: 0.95rem;
-      border-top: 1px solid rgba(212, 175, 97, 0.25);
-    }
-
-    @media (max-width: 860px) {
-      .slide-card {
-        grid-template-columns: 1fr;
-      }
-      .grid {
-        grid-template-columns: 1fr;
-      }
+    /* Portrait overrides */
+    @media (max-aspect-ratio: 1/1) {
       .nav-links {
         display: none;
+      }
+
+      .nav-logo {
+        left: calc(20 * var(--u));
+        top: calc(20 * var(--u));
+        font-size: max(14px, calc(19 * var(--u)));
+      }
+
+      .nav-menu-btn {
+        right: calc(20 * var(--u));
+        top: calc(18 * var(--u));
+        width: calc(30 * var(--u));
+      }
+
+      .nav-hairline {
+        left: calc(20 * var(--u));
+        right: calc(20 * var(--u));
+        top: calc(58 * var(--u));
+      }
+
+      .side-note {
+        display: none;
+      }
+
+      .award-card {
+        left: 4.6%;
+        bottom: 10.4%;
+        top: auto;
+        width: 44%;
+        height: auto;
+        padding: calc(14 * var(--u)) calc(10 * var(--u)) calc(12 * var(--u));
+      }
+
+      .award-title {
+        font-size: calc(16 * var(--u));
+      }
+
+      .award-copy {
+        font-size: 11px;
+      }
+
+      .photo-card {
+        right: 4.6%;
+        left: auto;
+        bottom: 10.4%;
+        top: auto;
+        width: 44%;
+        height: calc(168 * var(--u));
+      }
+
+      .title-block {
+        left: 50% !important;
+        top: 12.2% !important;
+        transform: translateX(-50%) !important;
+        text-align: center;
+        width: 92vw;
+      }
+
+      .title-block h1 {
+        font-size: calc(64 * var(--u));
+      }
+
+      .title-block p {
+        width: calc(320 * var(--u));
+        max-width: 90vw;
+        margin: calc(12 * var(--u)) auto 0;
+        font-size: max(12px, calc(13.5 * var(--u)));
+      }
+
+      .hero-discover {
+        left: 50% !important;
+        top: 33% !important;
+        transform: translateX(-50%) !important;
+        justify-content: center;
+        width: 92vw;
+      }
+
+      .loader-caption {
+        top: 77%;
+      }
+
+      .loader-glow {
+        width: calc(420 * var(--u));
+        height: calc(420 * var(--u));
       }
     }
   </style>
 </head>
 <body>
-  <header class="topbar">
-    <a href="#hero" class="brand">درب المسلم</a>
-    <nav class="nav-links">
-      <a href="#hero">البداية</a>
-      <a href="#slider-section">محطات الذكر</a>
-      <a href="#pillars">أركان التطبيق</a>
+  <div id="spacer"></div>
+
+  <div id="stage">
+    <div class="loader-glow" id="loaderGlow"></div>
+    <div class="loader-caption" id="loaderCaption">حيث تبدأ السكينة والضياء.</div>
+
+    <!-- Video / Forming Amber Vessel Layer -->
+    <div class="vid" id="vidLayer">
+      <canvas id="vesselCanvas" class="forming-canvas"></canvas>
+    </div>
+
+    <!-- Top Navigation -->
+    <nav id="topNav">
+      <a class="nav-logo" href="#top" id="logoLink">درب المسلم</a>
+      <div class="nav-links">
+        <button type="button" data-step="0">الواجهة</button>
+        <button type="button" data-step="1">المعاينة</button>
+        <button type="button" data-step="2">المعرض</button>
+      </div>
+      <button type="button" class="nav-menu-btn" id="stepCycleBtn" aria-label="تبديل الحالة" title="تبديل المشهد">
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-hairline"></div>
     </nav>
-    <a class="dl-pill" href="https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk" download>تحميل APK</a>
-  </header>
 
-  <section id="hero">
-    <div class="geo-bg"></div>
-    <div class="hero-inner">
-      <div class="basmala">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-      <h1 class="hero-title">سكينة القلب في كل خطوة</h1>
-      <p class="hero-sub">
-        تجربة هادئة وسريعة تجمع بين مواقيت الصلاة، والقرآن الكريم، والأذكار اليومية في واجهة عربية واضحة ومريحة للعين.
-      </p>
-      <div class="hero-actions">
-        <a class="btn-primary" href="https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk" download>تنزيل تطبيق أندرويد (v1.36)</a>
-        <a class="btn-secondary" href="#slider-section">استعراض المحطات</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="slider-section">
-    <div class="section-head">
-      <div>
-        <div class="eyebrow">محطات يومية متجددة</div>
-        <h2 class="section-title">زاد اليوم والليلة</h2>
-      </div>
-    </div>
-
-    <div class="slide-card" id="slideCard">
-      <div>
-        <span class="slide-num" id="slideNum">01 / 04</span>
-        <h3 class="slide-heading" id="slideHeading">أذكار الصباح وطمأنينة البداية</h3>
-        <p class="slide-text" id="slideText">
-          ابدأ يومك بكلمات تحفظ القلب وتشرح الصدر، وتضبط إيقاع وقتك على ذكر الله قبل الانشغال بأعباء الحياة.
-        </p>
-        <div class="slide-tags" id="slideTags"></div>
+    <!-- Hero Side UI -->
+    <div class="hero-side" id="heroSide">
+      <div class="side-note" id="sideNote">
+        <div class="side-note-top">
+          <span>اكتشف عالم درب المسلم</span>
+          <span class="est-pill">إصدار v1.36</span>
+        </div>
+        <div class="side-note-sub">مواقيت الصلاة، القرآن، والأذكار<br>في تجربة متقنة بلا إعلانات.</div>
       </div>
 
-      <div class="slide-box">
-        <div class="verse" id="slideVerse">«أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ»</div>
-        <div class="source" id="slideSource">سورة الرعد — الآية 28</div>
+      <div class="award-card" id="awardCard">
+        <div class="laurel-row">
+          <svg width="36" height="48" viewBox="0 0 46 62" fill="none">
+            <path d="M23 56C12 45 9 26 16 10" stroke="#f3e7d5" stroke-width="1.3"/>
+            <path d="M14 44C9 42 7 37 10 34C13 36 15 40 14 44Z" stroke="#e3a04a" stroke-width="1.2"/>
+            <path d="M12 31C7 28 6 23 10 20C13 23 14 27 12 31Z" stroke="#e3a04a" stroke-width="1.2"/>
+            <path d="M13 18C9 15 10 10 14 8C16 11 16 15 13 18Z" stroke="#e3a04a" stroke-width="1.2"/>
+          </svg>
+          <div class="laurel-center">
+            <span class="laurel-since">منذ</span>
+            <span class="laurel-year">1872</span>
+          </div>
+          <svg width="36" height="48" viewBox="0 0 46 62" fill="none" style="transform:scaleX(-1)">
+            <path d="M23 56C12 45 9 26 16 10" stroke="#f3e7d5" stroke-width="1.3"/>
+            <path d="M14 44C9 42 7 37 10 34C13 36 15 40 14 44Z" stroke="#e3a04a" stroke-width="1.2"/>
+            <path d="M12 31C7 28 6 23 10 20C13 23 14 27 12 31Z" stroke="#e3a04a" stroke-width="1.2"/>
+            <path d="M13 18C9 15 10 10 14 8C16 11 16 15 13 18Z" stroke="#e3a04a" stroke-width="1.2"/>
+          </svg>
+        </div>
+        <div class="award-title">فن الطمأنينة</div>
+        <div class="award-copy">تصميم هادئ. محتوى موثوق.<br>لأيام أصفى وأقرب إلى الله.</div>
+        <div class="award-arrow">←</div>
+      </div>
+
+      <div class="photo-card" id="photoCard">
+        <div class="montage-shot active" id="shot0" style="background:linear-gradient(145deg,#3a2d22,#1f1812);color:#f3e7d5;flex-direction:column;gap:8px;padding:16px;text-align:center;">
+          <span style="font-family:'Amiri',serif;font-size:26px;color:#e3a04a;">القرآن الكريم</span>
+          <span style="font-size:12px;opacity:0.85;">مصحف وتفسير وتلاوات</span>
+        </div>
+        <div class="montage-shot" id="shot1" style="background:linear-gradient(145deg,#24332b,#141d18);color:#f3e7d5;flex-direction:column;gap:8px;padding:16px;text-align:center;">
+          <span style="font-family:'Amiri',serif;font-size:26px;color:#e3a04a;">الأذان والمواقيت</span>
+          <span style="font-size:12px;opacity:0.85;">أصوات مؤذنين متعددة</span>
+        </div>
+        <div class="montage-shot" id="shot2" style="background:radial-gradient(circle at 50% 45%,#4b3620,#1c150f);color:#f3e7d5;flex-direction:column;gap:8px;padding:16px;text-align:center;">
+          <span style="font-family:'Amiri',serif;font-size:26px;color:#e3a04a;">الدورات العلمية</span>
+          <span style="font-size:12px;opacity:0.85;">سلاسل علمية وتربوية</span>
+        </div>
       </div>
     </div>
 
-    <div class="controls">
-      <div class="dots" id="dots"></div>
-      <div class="arrows">
-        <button type="button" class="arr-btn" id="prevBtn">السابق</button>
-        <button type="button" class="arr-btn" id="nextBtn">التالي</button>
+    <!-- Shared Title Block -->
+    <div class="title-block" id="titleBlock">
+      <h1>درب المسلم</h1>
+      <p>أكثر من مجرد تطبيق للصلاة. درب المسلم يجمع بين المواقيت الدقيقة، والقرآن، والأذكار، والدورات العلمية بصفاء وهدوء.</p>
+    </div>
+
+    <!-- Hero CTA Buttons -->
+    <div class="hero-discover" id="heroDiscover">
+      <a class="btn-pill apk" id="heroApkBtn" href="https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk" target="_blank" rel="noopener noreferrer">تحميل التطبيق (APK) ←</a>
+      <button type="button" class="btn-pill" id="heroPeekBtn">استعراض اللوحة ↓</button>
+    </div>
+
+    <!-- Explore More Indicator -->
+    <button type="button" class="explore-more" id="exploreMoreBtn" style="background:none;border:none;">
+      <span>اكتشف المزيد</span>
+      <span class="v-line"></span>
+    </button>
+
+    <!-- Cream Panel -->
+    <section class="panel" id="panel">
+      <div class="panel-title" id="panelTitle">منهجنا اليومي</div>
+
+      <div class="panel-copy-wrap" id="panelCopyWrap">
+        <p class="panel-copy" id="panelCopy">خطوات ثابتة وورد يومي منظم. درب المسلم يحوّل أوقات اليوم إلى محطات ذكر وعلم وطمأنينة متواصلة.</p>
       </div>
-    </div>
-  </section>
 
-  <section id="pillars">
-    <div class="eyebrow">المحتوى والخدمات</div>
-    <h2 class="section-title">أركان التجربة</h2>
-    <div class="grid">
-      <article class="p-card">
-        <h3>مواقيت الصلاة</h3>
-        <p>متابعة دقيقة لأوقات الصلوات الخمس مع تنبيهات هادئة تساعدك على الحفاظ على وقتك بخشوع.</p>
-      </article>
-      <article class="p-card">
-        <h3>القرآن الكريم</h3>
-        <p>تلاوة وتدبر ميسر في أي وقت مع تصميم مريح للقراءة دون تشتيت أو إبطاء.</p>
-      </article>
-      <article class="p-card">
-        <h3>الأذكار والأدعية</h3>
-        <p>أذكار الصباح والمساء وبعد الصلاة وأدعية السفر والسكينة منظمة وسهلة الوصول.</p>
-      </article>
-      <article class="p-card">
-        <h3>السبحة والذكر</h3>
-        <p>عداد ذكر بسيط وسريع الاستجابة يعينك على المداومة على التسبيح والاستغفار.</p>
-      </article>
-      <article class="p-card">
-        <h3>التقويم الهجري</h3>
-        <p>ربط يومك بالتاريخ الهجري والمناسبات والأيام الفاضلة بوضوح.</p>
-      </article>
-      <article class="p-card">
-        <h3>نسخة الأندرويد المباشرة</h3>
-        <p>تحميل مباشر وسريع لملف التثبيت <a href="https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk" style="color:var(--emerald);font-weight:700;text-decoration:underline;">rafiq-al-muslim.apk</a> من الإصدار v1.36.</p>
-      </article>
-    </div>
-  </section>
+      <button type="button" class="panel-discover" id="panelNextBtn" style="background:none;border:none;">
+        <span>الخطوة التالية</span>
+        <span>←</span>
+      </button>
 
-  <footer>
-    درب المسلم — واجهة خفيفة وسريعة • <a href="https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk" style="color:var(--gold);text-decoration:underline;">تحميل التطبيق</a>
-  </footer>
+      <div class="text-card" id="textCard">
+        <div>
+          <h3>ما سرّ المواظبة<br>الهادئة اليومية؟</h3>
+          <p style="margin-top:10px;">هي الوقفة الصادقة بين مشاغل اليوم، وذكر الله، والسكينة التي ترافق قلبك في كل وقت.</p>
+        </div>
+        <div class="text-card-footer">
+          <a class="learn-more-link" id="panelApkLink" href="https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk" target="_blank" rel="noopener noreferrer">تحميل نسخة الأندرويد (v1.36) ←</a>
+          <button type="button" class="learn-more-link" id="backTopBtn" style="background:none;border-top:none;border-left:none;border-right:none;color:#f3e7d5;">العودة للأعلى ↑</button>
+        </div>
+      </div>
+
+      <div class="photo-tile" id="tileL" style="background:linear-gradient(135deg,#2c2219,#19130e);color:#f3e7d5;display:flex;align-items:center;justify-content:center;padding:20px;text-align:center;">
+        <div>
+          <div style="font-family:'Amiri',serif;font-size:28px;color:#e3a04a;">مكتبة الصوتيات</div>
+          <div style="font-size:13px;opacity:0.82;margin-top:6px;">استماع وتشغيل دون انقطاع</div>
+        </div>
+        <div class="tile-badge">↗</div>
+      </div>
+
+      <div class="photo-tile" id="tileR" style="background:linear-gradient(135deg,#202b24,#121814);color:#f3e7d5;display:flex;align-items:center;justify-content:center;padding:20px;text-align:center;">
+        <div>
+          <div style="font-family:'Amiri',serif;font-size:26px;color:#e3a04a;">رفيق متكامل</div>
+          <div style="font-size:13px;opacity:0.82;margin-top:6px;">تحديثات مستمرة وأداء سلس</div>
+        </div>
+        <div class="tile-badge">←</div>
+      </div>
+    </section>
+  </div>
 
   <script>
     (() => {
-      const SLIDES = [
-        {
-          num: '01 / 04',
-          heading: 'أذكار الصباح وطمأنينة البداية',
-          text: 'ابدأ يومك بكلمات تحفظ القلب وتشرح الصدر، وتضبط إيقاع وقتك على ذكر الله قبل الانشغال بأعباء الحياة.',
-          tags: ['أذكار الصباح', 'حفظ وسكينة', 'بداية يوم هادئة'],
-          verse: '«فَسَبِّحْ بِحَمْدِ رَبِّكَ وَكُن مِّنَ السَّاجِدِينَ»',
-          source: 'سورة الحجر — الآية 98'
-        },
-        {
-          num: '02 / 04',
-          heading: 'إقامة الصلاة في وقتها',
-          text: 'الصلاة عماد الوقت والسكينة، ومحطة تجديد النية بين مراحل اليوم المتلاحقة.',
-          tags: ['مواقيت الصلاة', 'خشوع', 'تنظيم الوقت'],
-          verse: '«إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَّوْقُوتًا»',
-          source: 'سورة النساء — الآية 103'
-        },
-        {
-          num: '03 / 04',
-          heading: 'صحبة القرآن وتدبر المعاني',
-          text: 'ورد يومي ثابت يصفّي الذهن ويمنح القلب نورًا وهداية مهما تسارعت الأحداث.',
-          tags: ['القرآن الكريم', 'ورد يومي', 'تدبر'],
-          verse: '«وَنُنَزِّلُ مِنَ الْقُرْآنِ مَا هُوَ شِفَاءٌ وَرَحْمَةٌ لِّلْمُؤْمِنِينَ»',
-          source: 'سورة الإسراء — الآية 82'
-        },
-        {
-          num: '04 / 04',
-          heading: 'أذكار المساء وختام اليوم',
-          text: 'اختم يومك بالاستغفار والذكر لتنام بقلب مطمئن ونفس راضية.',
-          tags: ['أذكار المساء', 'استغفار', 'راحة البال'],
-          verse: '«أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ»',
-          source: 'سورة الرعد — الآية 28'
-        }
-      ];
+      const APK_URL = 'https://github.com/sonjinwoo10s-hash/-/releases/download/v1.36/rafiq-al-muslim.apk';
+      const canvas = document.getElementById('vesselCanvas');
+      const ctx = canvas.getContext('2d');
+      const vidLayer = document.getElementById('vidLayer');
+      const panel = document.getElementById('panel');
+      const panelTitle = document.getElementById('panelTitle');
+      const panelCopyWrap = document.getElementById('panelCopyWrap');
+      const panelNextBtn = document.getElementById('panelNextBtn');
+      const textCard = document.getElementById('textCard');
+      const tileL = document.getElementById('tileL');
+      const tileR = document.getElementById('tileR');
+      const titleBlock = document.getElementById('titleBlock');
+      const heroDiscover = document.getElementById('heroDiscover');
+      const exploreMoreBtn = document.getElementById('exploreMoreBtn');
+      const sideNote = document.getElementById('sideNote');
+      const awardCard = document.getElementById('awardCard');
+      const photoCard = document.getElementById('photoCard');
+      const spacer = document.getElementById('spacer');
 
-      let idx = 0;
-      const card = document.getElementById('slideCard');
-      const numEl = document.getElementById('slideNum');
-      const headingEl = document.getElementById('slideHeading');
-      const textEl = document.getElementById('slideText');
-      const tagsEl = document.getElementById('slideTags');
-      const verseEl = document.getElementById('slideVerse');
-      const sourceEl = document.getElementById('slideSource');
-      const dotsEl = document.getElementById('dots');
+      let vw = window.innerWidth;
+      let vh = window.innerHeight;
+      let startTime = performance.now();
+      let introDone = false;
+      let currentStep = 0; // 0: hero, 1: peek (0.375H), 2: grid (0.91H)
+      let targetScroll = 0;
+      let smoothScroll = 0;
 
-      SLIDES.forEach((s, i) => {
-        const b = document.createElement('button');
-        b.type = 'button';
-        b.className = 'dot-btn' + (i === 0 ? ' active' : '');
-        b.textContent = `محطة ${i + 1}`;
-        b.addEventListener('click', () => renderSlide(i));
-        dotsEl.appendChild(b);
-      });
+      // Particles for forming amber vessel
+      const particles = Array.from({ length: 140 }, (_, i) => ({
+        angle: (i / 140) * Math.PI * 2,
+        rNorm: 0.25 + (i % 7) * 0.11,
+        yNorm: (i % 25) / 25,
+        speed: 0.4 + (i % 5) * 0.15,
+        size: 1.5 + (i % 3)
+      }));
 
-      const dotButtons = Array.from(dotsEl.querySelectorAll('.dot-btn'));
+      function clamp(v, min, max) {
+        return Math.max(min, Math.min(max, v));
+      }
 
-      function renderSlide(nextIdx) {
-        idx = ((nextIdx % SLIDES.length) + SLIDES.length) % SLIDES.length;
-        const item = SLIDES[idx];
+      function lerp(a, b, t) {
+        return a + (b - a) * t;
+      }
 
-        numEl.textContent = item.num;
-        headingEl.textContent = item.heading;
-        textEl.textContent = item.text;
-        verseEl.textContent = item.verse;
-        sourceEl.textContent = item.source;
+      function easeOutCubic(t) {
+        return 1 - Math.pow(1 - t, 3);
+      }
 
-        tagsEl.innerHTML = '';
-        item.tags.forEach((t) => {
-          const span = document.createElement('span');
-          span.className = 'tag';
-          span.textContent = t;
-          tagsEl.appendChild(span);
-        });
+      function easeInOutCubic(t) {
+        return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+      }
 
-        dotButtons.forEach((d, i) => d.classList.toggle('active', i === idx));
+      function resizeAll() {
+        vw = window.innerWidth;
+        vh = window.innerHeight;
+        canvas.width = vw;
+        canvas.height = vh;
+        spacer.style.height = (vh + 0.91 * vh) + 'px';
+        layoutPanelElements(clamp((smoothScroll - 0.375 * vh) / (0.535 * vh), 0, 1));
+      }
 
-        if (card.animate) {
-          card.animate([
-            { opacity: 0.35, transform: 'translateY(8px)' },
-            { opacity: 1, transform: 'translateY(0)' }
-          ], {
-            duration: 280,
-            easing: 'ease-out'
-          });
+      function layoutPanelElements(g) {
+        const isPortrait = (vw / vh) <= 1;
+        const u = isPortrait ? Math.min(vw / 390, vh / 844) : Math.min(vw / 1440, vh / 900);
+        const panelH = 0.91 * vh;
+
+        if (isPortrait) {
+          panelTitle.style.left = (16 * u) + 'px';
+          panelTitle.style.top = lerp(0.08 * vh, 18 * u, g) + 'px';
+          panelTitle.style.transform = `scale(${lerp(0.85, 0.62, g)})`;
+
+          panelCopyWrap.style.left = (16 * u) + 'px';
+          panelCopyWrap.style.top = lerp(0.08 * vh + 58 * u, 76 * u, g) + 'px';
+          panelCopyWrap.style.right = 'auto';
+
+          panelNextBtn.style.left = (16 * u) + 'px';
+          panelNextBtn.style.top = lerp(0.08 * vh + 150 * u, 174 * u, g) + 'px';
+
+          const topTileTop = lerp(0.08 * vh + 140 * u, 206 * u, g);
+          const bottomY = panelH - (0.33 * panelH + 16 * u);
+
+          tileL.style.left = lerp(14 * u, 16 * u, g) + 'px';
+          tileL.style.top = topTileTop + 'px';
+          tileL.style.width = lerp(76 * u, vw - 32 * u, g) + 'px';
+          tileL.style.height = lerp(76 * u, Math.max(120, bottomY - topTileTop - 12 * u), g) + 'px';
+
+          textCard.style.left = '16px';
+          textCard.style.bottom = '16px';
+          textCard.style.width = (vw / 2 - 22 * u) + 'px';
+          textCard.style.height = (0.33 * panelH - 12 * u) + 'px';
+          textCard.style.transform = `translateX(${(1 - easeOutCubic(clamp((g - 0.25) / 0.65, 0, 1))) * (vw * 0.6)}px)`;
+
+          tileR.style.left = 'auto';
+          tileR.style.right = lerp(14 * u, 16 * u, g) + 'px';
+          tileR.style.top = lerp(0.08 * vh + 162 * u, panelH - 0.33 * panelH + 4 * u, g) + 'px';
+          tileR.style.width = lerp(76 * u, vw / 2 - 22 * u, g) + 'px';
+          tileR.style.height = lerp(76 * u, 0.33 * panelH - 12 * u, g) + 'px';
+        } else {
+          // Desktop / Tablet Landscape
+          const t1X = vw / 2 - panelTitle.offsetWidth * 0.44;
+          const t1Y = 0.092 * vh;
+          const t2X = 24 * u;
+          const t2Y = 22 * u;
+          panelTitle.style.left = lerp(t1X, t2X, g) + 'px';
+          panelTitle.style.top = lerp(t1Y, t2Y, g) + 'px';
+          panelTitle.style.transform = `scale(${lerp(88 / 96, 104 / 96, g)})`;
+
+          const c1X = vw / 2 - panelCopyWrap.offsetWidth / 2;
+          const c1Y = 0.092 * vh + 96 * u;
+          const c2X = vw - panelCopyWrap.offsetWidth - 170 * u;
+          const c2Y = 20 * u;
+          panelCopyWrap.style.left = lerp(c1X, c2X, g) + 'px';
+          panelCopyWrap.style.top = lerp(c1Y, c2Y, g) + 'px';
+
+          const d1X = vw / 2 - 50 * u;
+          const d1Y = 0.092 * vh + 192 * u;
+          const d2X = c2X;
+          const d2Y = 92 * u;
+          panelNextBtn.style.left = lerp(d1X, d2X, g) + 'px';
+          panelNextBtn.style.top = lerp(d1Y, d2Y, g) + 'px';
+
+          const l1X = 0.125 * vw - 72 * u;
+          const l1Y = 0.137 * vh - 72 * u;
+          const l2X = 24 * u;
+          const l2Y = 128 * u;
+          tileL.style.left = lerp(l1X, l2X, g) + 'px';
+          tileL.style.top = lerp(l1Y, l2Y, g) + 'px';
+          tileL.style.width = lerp(144 * u, 0.56 * vw - 32 * u, g) + 'px';
+          tileL.style.height = lerp(144 * u, panelH - 128 * u - 16 * u, g) + 'px';
+
+          const cardW = 0.44 * vw - 32 * u;
+          const cardH = 0.42 * (panelH - 160 * u);
+          const cardX = vw - cardW - 24 * u;
+          textCard.style.left = cardX + 'px';
+          textCard.style.top = (128 * u) + 'px';
+          textCard.style.width = cardW + 'px';
+          textCard.style.height = cardH + 'px';
+          const kCard = easeOutCubic(clamp((g - 0.25) / 0.65, 0, 1));
+          textCard.style.transform = `translateX(${(1 - kCard) * (vw - cardX + 40)}px)`;
+
+          const r1X = 0.897 * vw - 72 * u;
+          const r1Y = 0.225 * vh - 72 * u;
+          const r2X = cardX;
+          const r2Y = panelH - (0.58 * (panelH - 160 * u) - 16 * u) - 16 * u;
+          tileR.style.left = lerp(r1X, r2X, g) + 'px';
+          tileR.style.top = lerp(r1Y, r2Y, g) + 'px';
+          tileR.style.width = lerp(144 * u, cardW, g) + 'px';
+          tileR.style.height = lerp(144 * u, 0.58 * (panelH - 160 * u) - 16 * u, g) + 'px';
         }
       }
 
-      document.getElementById('prevBtn').addEventListener('click', () => renderSlide(idx - 1));
-      document.getElementById('nextBtn').addEventListener('click', () => renderSlide(idx + 1));
-      renderSlide(0);
+      function drawFormingVessel(tSec, growProgress) {
+        ctx.clearRect(0, 0, vw, vh);
+        ctx.fillStyle = '#181616';
+        ctx.fillRect(0, 0, vw, vh);
+
+        const isPortrait = (vw / vh) <= 1;
+        const cx = isPortrait ? vw * 0.5 : vw * 0.305;
+        const cy = isPortrait ? vh * 0.44 : vh * 0.52;
+        const jarW = Math.min(vw * 0.22, vh * 0.26, 220);
+        const jarH = jarW * 1.35;
+
+        // Condensation progress from 0 (particle cloud) to 1 (solid amber vessel + flame)
+        const formP = clamp((tSec - 1.2) / 2.6, 0, 1);
+        const flameP = clamp((tSec - 2.0) / 1.0, 0, 1);
+
+        // Ambient golden glow
+        const gradGlow = ctx.createRadialGradient(cx, cy, 10, cx, cy, jarH * 0.9);
+        gradGlow.addColorStop(0, `rgba(227, 160, 74, ${0.22 + flameP * 0.22})`);
+        gradGlow.addColorStop(1, 'rgba(24, 22, 22, 0)');
+        ctx.fillStyle = gradGlow;
+        ctx.fillRect(0, 0, vw, vh);
+
+        // Shimmering amber particles
+        particles.forEach((p, idx) => {
+          const driftY = ((p.yNorm + tSec * 0.08 * p.speed) % 1);
+          const spread = (1 - formP) * 90;
+          const px = cx + Math.cos(p.angle + tSec * 0.6) * (jarW * 0.42 * p.rNorm + spread * Math.sin(idx));
+          const py = (cy - jarH * 0.5) + driftY * jarH;
+          ctx.beginPath();
+          ctx.arc(px, py, p.size, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(227, 160, 74, ${0.35 + (1 - formP) * 0.55})`;
+          ctx.fill();
+        });
+
+        // Solid amber vessel outline & fill
+        if (formP > 0.05) {
+          ctx.save();
+          ctx.globalAlpha = formP;
+          const x0 = cx - jarW / 2;
+          const y0 = cy - jarH / 2;
+          ctx.beginPath();
+          ctx.roundRect(x0, y0, jarW, jarH, 24);
+          const bodyGrad = ctx.createLinearGradient(x0, y0, x0 + jarW, y0 + jarH);
+          bodyGrad.addColorStop(0, 'rgba(227, 160, 74, 0.25)');
+          bodyGrad.addColorStop(0.5, 'rgba(184, 122, 46, 0.45)');
+          bodyGrad.addColorStop(1, 'rgba(92, 58, 20, 0.72)');
+          ctx.fillStyle = bodyGrad;
+          ctx.fill();
+          ctx.lineWidth = 2;
+          ctx.strokeStyle = 'rgba(243, 231, 213, 0.75)';
+          ctx.stroke();
+
+          // Cream label band
+          ctx.fillStyle = 'rgba(243, 231, 213, 0.9)';
+          ctx.fillRect(x0 + 14, cy - 18, jarW - 28, 42);
+          ctx.fillStyle = '#1a140c';
+          ctx.font = 'bold 14px Cairo, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText('درب المسلم', cx, cy + 8);
+          ctx.restore();
+        }
+
+        // Flame at top rim
+        if (flameP > 0) {
+          ctx.save();
+          ctx.globalAlpha = flameP;
+          const fy = cy - jarH / 2 - 14 + Math.sin(tSec * 8) * 2;
+          ctx.beginPath();
+          ctx.moveTo(cx, fy - 18);
+          ctx.quadraticCurveTo(cx + 11, fy, cx, fy + 8);
+          ctx.quadraticCurveTo(cx - 11, fy, cx, fy - 18);
+          ctx.fillStyle = '#ffd27d';
+          ctx.fill();
+          ctx.restore();
+        }
+      }
+
+      // Photo card hard-cuts every ~2.08s
+      const shots = [
+        document.getElementById('shot0'),
+        document.getElementById('shot1'),
+        document.getElementById('shot2')
+      ];
+
+      function updateMontage(tSec) {
+        if (tSec < 1.168) return;
+        const elapsed = tSec - 1.168;
+        const cycle = 2.08;
+        const shotIdx = Math.floor(elapsed / cycle) % shots.length;
+        const within = (elapsed % cycle) / cycle;
+        shots.forEach((s, i) => {
+          s.classList.toggle('active', i === shotIdx);
+          if (i === shotIdx) {
+            s.style.setProperty('--k', (1 + 0.06 * within).toFixed(4));
+          }
+        });
+      }
+
+      function goToStep(stepIdx) {
+        currentStep = ((stepIdx % 3) + 3) % 3;
+        if (currentStep === 0) targetScroll = 0;
+        else if (currentStep === 1) targetScroll = 0.375 * vh;
+        else targetScroll = 0.91 * vh;
+      }
+
+      // Bind APK links
+      [document.getElementById('heroApkBtn'), document.getElementById('panelApkLink')].forEach(el => {
+        if (!el) return;
+        el.href = APK_URL;
+        el.addEventListener('click', (e) => {
+          if (window.Android && typeof window.Android.onDownloadClick === 'function') {
+            e.preventDefault();
+            window.Android.onDownloadClick(APK_URL);
+          }
+        });
+      });
+
+      // Click / Tap controls
+      document.getElementById('stepCycleBtn').addEventListener('click', (e) => {
+        e.stopPropagation();
+        goToStep(currentStep + 1);
+      });
+      document.getElementById('heroPeekBtn').addEventListener('click', (e) => {
+        e.stopPropagation();
+        goToStep(1);
+      });
+      document.getElementById('exploreMoreBtn').addEventListener('click', (e) => {
+        e.stopPropagation();
+        goToStep(1);
+      });
+      panelNextBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        goToStep(currentStep + 1);
+      });
+      document.getElementById('backTopBtn').addEventListener('click', (e) => {
+        e.stopPropagation();
+        goToStep(0);
+      });
+      document.querySelectorAll('.nav-links button').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          goToStep(Number(btn.dataset.step));
+        });
+      });
+
+      window.addEventListener('scroll', () => {
+        targetScroll = window.scrollY || 0;
+      }, { passive: true });
+
+      window.addEventListener('resize', resizeAll);
+
+      // Start intro immediately
+      setTimeout(() => {
+        document.documentElement.classList.remove('pre');
+        introDone = true;
+      }, 150);
+
+      function frame(now) {
+        const tSec = (now - startTime) / 1000;
+        const grow = clamp((tSec - 0.592) / 0.896, 0, 1);
+        const easedGrow = easeInOutCubic(grow);
+
+        const isPortrait = (vw / vh) <= 1;
+        const tileW = isPortrait ? 0.5 * vw : 0.183 * vw;
+        const tileH = isPortrait ? 0.32 * vh : 0.36 * vh;
+        const insetX = Math.max(0, (vw - tileW) / 2);
+        const insetTop = Math.max(0, 0.6 * vh - tileH / 2);
+        const insetBottom = Math.max(0, vh - (insetTop + tileH));
+
+        const ct = lerp(insetTop, 0, easedGrow);
+        const cb = lerp(insetBottom, 0, easedGrow);
+        const cl = lerp(insetX, 0, easedGrow);
+        const cr = lerp(insetX, 0, easedGrow);
+
+        vidLayer.style.setProperty('--ct', ct + 'px');
+        vidLayer.style.setProperty('--cb', cb + 'px');
+        vidLayer.style.setProperty('--cl', cl + 'px');
+        vidLayer.style.setProperty('--cr', cr + 'px');
+        vidLayer.style.setProperty('--cr0', lerp(8, 0, easedGrow) + 'px');
+        document.documentElement.style.setProperty('--grow', easedGrow.toFixed(4));
+
+        // Nav & title color transition from ink (26,20,12) to white (255,255,255)
+        const cMix = clamp(easedGrow * 1.4, 0, 1);
+        const rgbVal = Math.round(lerp(26, 255, cMix));
+        document.documentElement.style.setProperty('--navc', `rgb(${rgbVal}, ${rgbVal}, ${rgbVal})`);
+
+        // Smooth scroll progression
+        smoothScroll += (targetScroll - smoothScroll) * 0.12;
+        const s = smoothScroll;
+        const panelTop = Math.max(vh - s, 0.09 * vh);
+        panel.style.transform = `translateY(${panelTop}px)`;
+
+        // Hero elements move up with scroll
+        titleBlock.style.transform = `translateY(${-s}px)`;
+        heroDiscover.style.transform = `translateY(${-s}px)`;
+        sideNote.style.transform = `translateY(${-s}px)`;
+        awardCard.style.transform = `translateY(${-s}px)`;
+        photoCard.style.transform = `translateY(${-s}px)`;
+
+        const g = clamp((s - 0.375 * vh) / (0.535 * vh), 0, 1);
+        layoutPanelElements(g);
+        drawFormingVessel(tSec, easedGrow);
+        updateMontage(tSec);
+
+        requestAnimationFrame(frame);
+      }
+
+      resizeAll();
+      requestAnimationFrame(frame);
     })();
   </script>
 </body>
