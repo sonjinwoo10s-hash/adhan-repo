@@ -1,6 +1,6 @@
 {
   "riwayah": "الدوري عن أبي عمرو",
-  "count": 13,
+  "count": 14,
   "reciters": [
     {
       "reciterName": "Saber Abdulhakm",
@@ -49,6 +49,14 @@
       "source": "mp3quran_ar",
       "tracksCount": 114,
       "id": "591e0aaa74e2"
+    },
+    {
+      "reciterName": "عبد الرشيد صوفي (الدوري عن أبي عمرو)",
+      "riwayah": "الدوري عن أبي عمرو",
+      "style": "مرتل",
+      "source": "islamic_network_editions",
+      "tracksCount": 114,
+      "id": "0a13e73e7fa4"
     },
     {
       "reciterName": "عكاشة كميني",

@@ -1,6 +1,6 @@
 {
   "style": "مجود",
-  "count": 23,
+  "count": 27,
   "reciters": [
     {
       "reciterName": "Saber Abdulhakm",
@@ -99,6 +99,14 @@
       "id": "91354019683f"
     },
     {
+      "reciterName": "عبد الباسط عبد الصمد (مجوَّد)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "islamic_network_editions",
+      "tracksCount": 114,
+      "id": "fe99b7e9b8a1"
+    },
+    {
       "reciterName": "عبدالباسط عبدالصمد",
       "riwayah": "حفص عن عاصم",
       "style": "مجود",
@@ -131,12 +139,36 @@
       "id": "b724a019ab05"
     },
     {
+      "reciterName": "محمد صديق المنشاوي (المجود)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "islamic_network_editions",
+      "tracksCount": 114,
+      "id": "aacf7a4c228e"
+    },
+    {
+      "reciterName": "محمد صديق المنشاوي (مجوَّد)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "islamic_network_editions",
+      "tracksCount": 114,
+      "id": "2e5014fe6fed"
+    },
+    {
       "reciterName": "محمود خليل الحصري",
       "riwayah": "حفص عن عاصم",
       "style": "مجود",
       "source": "mp3quran_ar",
       "tracksCount": 114,
       "id": "ed0d71161fa5"
+    },
+    {
+      "reciterName": "محمود خليل الحصري (المجود)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "islamic_network_editions",
+      "tracksCount": 114,
+      "id": "ec4a9d60bb1a"
     },
     {
       "reciterName": "محمود علي البنا",

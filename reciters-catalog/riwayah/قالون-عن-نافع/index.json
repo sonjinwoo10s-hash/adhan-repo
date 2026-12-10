@@ -1,6 +1,6 @@
 {
   "riwayah": "قالون عن نافع",
-  "count": 28,
+  "count": 29,
   "reciters": [
     {
       "reciterName": "Saber Abdulhakm",
@@ -185,6 +185,14 @@
       "source": "mp3quran_ar",
       "tracksCount": 114,
       "id": "3e22239290cf"
+    },
+    {
+      "reciterName": "علي عبد الرحمن الحذيفي (قالون)",
+      "riwayah": "قالون عن نافع",
+      "style": "مرتل",
+      "source": "islamic_network_editions",
+      "tracksCount": 114,
+      "id": "2a0c6a61cb93"
     },
     {
       "reciterName": "محمد أبو سنينة",

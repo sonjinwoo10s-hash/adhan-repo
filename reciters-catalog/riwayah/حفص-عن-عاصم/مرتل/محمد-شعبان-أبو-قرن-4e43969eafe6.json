@@ -1,0 +1,694 @@
+{
+  "reciterName": "محمد شعبان أبو قرن",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "islamic_network_editions",
+  "tracksCount": 114,
+  "tracks": [
+    {
+      "surahNumber": 1,
+      "surahName": "الفاتحة",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/1.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 2,
+      "surahName": "البقرة",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/2.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 3,
+      "surahName": "آل عمران",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/3.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 4,
+      "surahName": "النساء",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/4.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 5,
+      "surahName": "المائدة",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/5.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 6,
+      "surahName": "الأنعام",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/6.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 7,
+      "surahName": "الأعراف",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/7.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 8,
+      "surahName": "الأنفال",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/8.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 9,
+      "surahName": "التوبة",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/9.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 10,
+      "surahName": "يونس",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/10.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 11,
+      "surahName": "هود",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/11.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 12,
+      "surahName": "يوسف",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/12.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 13,
+      "surahName": "الرعد",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/13.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 14,
+      "surahName": "إبراهيم",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/14.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 15,
+      "surahName": "الحجر",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/15.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 16,
+      "surahName": "النحل",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/16.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 17,
+      "surahName": "الإسراء",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/17.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 18,
+      "surahName": "الكهف",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/18.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 19,
+      "surahName": "مريم",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/19.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 20,
+      "surahName": "طه",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/20.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 21,
+      "surahName": "الأنبياء",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/21.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 22,
+      "surahName": "الحج",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/22.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 23,
+      "surahName": "المؤمنون",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/23.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 24,
+      "surahName": "النور",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/24.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 25,
+      "surahName": "الفرقان",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/25.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 26,
+      "surahName": "الشعراء",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/26.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 27,
+      "surahName": "النمل",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/27.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 28,
+      "surahName": "القصص",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/28.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 29,
+      "surahName": "العنكبوت",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/29.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 30,
+      "surahName": "الروم",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/30.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 31,
+      "surahName": "لقمان",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/31.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 32,
+      "surahName": "السجدة",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/32.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 33,
+      "surahName": "الأحزاب",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/33.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 34,
+      "surahName": "سبأ",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/34.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 35,
+      "surahName": "فاطر",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/35.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 36,
+      "surahName": "يس",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/36.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 37,
+      "surahName": "الصافات",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/37.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 38,
+      "surahName": "ص",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/38.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 39,
+      "surahName": "الزمر",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/39.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 40,
+      "surahName": "غافر",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/40.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 41,
+      "surahName": "فصلت",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/41.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 42,
+      "surahName": "الشورى",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/42.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 43,
+      "surahName": "الزخرف",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/43.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 44,
+      "surahName": "الدخان",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/44.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 45,
+      "surahName": "الجاثية",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/45.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 46,
+      "surahName": "الأحقاف",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/46.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 47,
+      "surahName": "محمد",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/47.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 48,
+      "surahName": "الفتح",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/48.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 49,
+      "surahName": "الحجرات",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/49.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 50,
+      "surahName": "ق",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/50.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 51,
+      "surahName": "الذاريات",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/51.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 52,
+      "surahName": "الطور",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/52.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 53,
+      "surahName": "النجم",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/53.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 54,
+      "surahName": "القمر",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/54.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 55,
+      "surahName": "الرحمن",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/55.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 56,
+      "surahName": "الواقعة",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/56.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 57,
+      "surahName": "الحديد",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/57.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 58,
+      "surahName": "المجادلة",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/58.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 59,
+      "surahName": "الحشر",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/59.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 60,
+      "surahName": "الممتحنة",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/60.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 61,
+      "surahName": "الصف",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/61.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 62,
+      "surahName": "الجمعة",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/62.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 63,
+      "surahName": "المنافقون",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/63.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 64,
+      "surahName": "التغابن",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/64.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 65,
+      "surahName": "الطلاق",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/65.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 66,
+      "surahName": "التحريم",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/66.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 67,
+      "surahName": "الملك",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/67.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 68,
+      "surahName": "القلم",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/68.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 69,
+      "surahName": "الحاقة",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/69.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 70,
+      "surahName": "المعارج",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/70.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 71,
+      "surahName": "نوح",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/71.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 72,
+      "surahName": "الجن",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/72.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 73,
+      "surahName": "المزمل",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/73.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 74,
+      "surahName": "المدثر",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/74.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 75,
+      "surahName": "القيامة",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/75.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 76,
+      "surahName": "الإنسان",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/76.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 77,
+      "surahName": "المرسلات",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/77.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 78,
+      "surahName": "النبأ",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/78.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 79,
+      "surahName": "النازعات",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/79.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 80,
+      "surahName": "عبس",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/80.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 81,
+      "surahName": "التكوير",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/81.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 82,
+      "surahName": "الانفطار",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/82.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 83,
+      "surahName": "المطففين",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/83.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 84,
+      "surahName": "الانشقاق",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/84.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 85,
+      "surahName": "البروج",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/85.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 86,
+      "surahName": "الطارق",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/86.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 87,
+      "surahName": "الأعلى",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/87.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 88,
+      "surahName": "الغاشية",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/88.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 89,
+      "surahName": "الفجر",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/89.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 90,
+      "surahName": "البلد",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/90.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 91,
+      "surahName": "الشمس",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/91.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 92,
+      "surahName": "الليل",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/92.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 93,
+      "surahName": "الضحى",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/93.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 94,
+      "surahName": "الشرح",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/94.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 95,
+      "surahName": "التين",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/95.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 96,
+      "surahName": "العلق",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/96.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 97,
+      "surahName": "القدر",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/97.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 98,
+      "surahName": "البينة",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/98.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 99,
+      "surahName": "الزلزلة",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/99.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 100,
+      "surahName": "العاديات",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/100.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 101,
+      "surahName": "القارعة",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/101.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 102,
+      "surahName": "التكاثر",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/102.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 103,
+      "surahName": "العصر",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/103.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 104,
+      "surahName": "الهمزة",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/104.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 105,
+      "surahName": "الفيل",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/105.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 106,
+      "surahName": "قريش",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/106.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 107,
+      "surahName": "الماعون",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/107.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 108,
+      "surahName": "الكوثر",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/108.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 109,
+      "surahName": "الكافرون",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/109.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 110,
+      "surahName": "النصر",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/110.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 111,
+      "surahName": "المسد",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/111.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 112,
+      "surahName": "الإخلاص",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/112.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 113,
+      "surahName": "الفلق",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/113.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 114,
+      "surahName": "الناس",
+      "audioUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/114.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "4e43969eafe6"
+}

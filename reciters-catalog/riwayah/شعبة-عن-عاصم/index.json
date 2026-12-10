@@ -1,6 +1,6 @@
 {
   "riwayah": "شعبة عن عاصم",
-  "count": 5,
+  "count": 6,
   "reciters": [
     {
       "reciterName": "Saber Abdulhakm",
@@ -25,6 +25,14 @@
       "source": "mp3quran_ar",
       "tracksCount": 114,
       "id": "95b21a79b2d0"
+    },
+    {
+      "reciterName": "عبد الرشيد صوفي (شعبة عن عاصم)",
+      "riwayah": "شعبة عن عاصم",
+      "style": "مرتل",
+      "source": "islamic_network_editions",
+      "tracksCount": 114,
+      "id": "03a570055acc"
     },
     {
       "reciterName": "علي بن عبدالرحمن الحذيفي",
