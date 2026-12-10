@@ -1,0 +1,196 @@
+{
+  "reciterName": "محمد رفعت",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 31,
+  "tracks": [
+    {
+      "surahNumber": 1,
+      "surahName": "الفاتحة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/001.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 10,
+      "surahName": "يونس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/010.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 11,
+      "surahName": "هود",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/011.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 12,
+      "surahName": "يوسف",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/012.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 17,
+      "surahName": "الإسراء",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/017.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 18,
+      "surahName": "الكهف",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/018.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 19,
+      "surahName": "مريم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/019.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 20,
+      "surahName": "طه",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/020.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 48,
+      "surahName": "الفتح",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/048.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 54,
+      "surahName": "القمر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/054.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 55,
+      "surahName": "الرحمن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/055.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 56,
+      "surahName": "الواقعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/056.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 69,
+      "surahName": "الحاقة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/069.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 72,
+      "surahName": "الجن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/072.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 73,
+      "surahName": "المزمل",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/073.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 75,
+      "surahName": "القيامة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/075.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 76,
+      "surahName": "الإنسان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/076.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 77,
+      "surahName": "المرسلات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/077.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 78,
+      "surahName": "النبأ",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/078.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 79,
+      "surahName": "النازعات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/079.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 81,
+      "surahName": "التكوير",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/081.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 82,
+      "surahName": "الانفطار",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/082.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 83,
+      "surahName": "المطففين",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/083.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 85,
+      "surahName": "البروج",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/085.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 86,
+      "surahName": "الطارق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/086.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 87,
+      "surahName": "الأعلى",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/087.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 88,
+      "surahName": "الغاشية",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/088.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 89,
+      "surahName": "الفجر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/089.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 96,
+      "surahName": "العلق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/096.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 98,
+      "surahName": "البينة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/098.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 100,
+      "surahName": "العاديات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-refaat/r1/100.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "4517e77f0084"
+}

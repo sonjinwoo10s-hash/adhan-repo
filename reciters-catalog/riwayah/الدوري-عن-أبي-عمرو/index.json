@@ -1,0 +1,110 @@
+{
+  "riwayah": "الدوري عن أبي عمرو",
+  "count": 13,
+  "reciters": [
+    {
+      "reciterName": "Saber Abdulhakm",
+      "riwayah": "الدوري عن أبي عمرو",
+      "style": "مجود",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "e7361376dc26"
+    },
+    {
+      "reciterName": "صابر عبدالحكم",
+      "riwayah": "الدوري عن أبي عمرو",
+      "style": "مجود",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "e9fcad0d4c93"
+    },
+    {
+      "reciterName": "Saber Abdulhakm",
+      "riwayah": "الدوري عن أبي عمرو",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "baf30cf86e19"
+    },
+    {
+      "reciterName": "أحمد ديبان",
+      "riwayah": "الدوري عن أبي عمرو",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 13,
+      "id": "6e9f76720d5c"
+    },
+    {
+      "reciterName": "الفاتح محمد الزبير",
+      "riwayah": "الدوري عن أبي عمرو",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "d65d2d884384"
+    },
+    {
+      "reciterName": "صابر عبدالحكم",
+      "riwayah": "الدوري عن أبي عمرو",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "591e0aaa74e2"
+    },
+    {
+      "reciterName": "عكاشة كميني",
+      "riwayah": "الدوري عن أبي عمرو",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 38,
+      "id": "bd83e9c40532"
+    },
+    {
+      "reciterName": "محمد عبدالحكيم سعيد العبدالله",
+      "riwayah": "الدوري عن أبي عمرو",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "8d272e60560a"
+    },
+    {
+      "reciterName": "محمود الشيمي",
+      "riwayah": "الدوري عن أبي عمرو",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "45541f9c9ffc"
+    },
+    {
+      "reciterName": "محمود خليل الحصري",
+      "riwayah": "الدوري عن أبي عمرو",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "f138c3bd0c4e"
+    },
+    {
+      "reciterName": "مشاري العفاسي",
+      "riwayah": "الدوري عن أبي عمرو",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 6,
+      "id": "e3fef948d034"
+    },
+    {
+      "reciterName": "مفتاح السلطني",
+      "riwayah": "الدوري عن أبي عمرو",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "7006e918556a"
+    },
+    {
+      "reciterName": "نورين محمد صديق",
+      "riwayah": "الدوري عن أبي عمرو",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "25a3d0ad3ec0"
+    }
+  ]
+}

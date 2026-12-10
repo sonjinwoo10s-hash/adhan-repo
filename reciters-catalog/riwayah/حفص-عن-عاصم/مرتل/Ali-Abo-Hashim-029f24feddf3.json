@@ -1,0 +1,94 @@
+{
+  "reciterName": "Ali Abo-Hashim",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_en",
+  "tracksCount": 14,
+  "tracks": [
+    {
+      "surahNumber": 11,
+      "surahName": "هود",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ali-abuhashim/r1/011.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 12,
+      "surahName": "يوسف",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ali-abuhashim/r1/012.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 18,
+      "surahName": "الكهف",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ali-abuhashim/r1/018.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 19,
+      "surahName": "مريم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ali-abuhashim/r1/019.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 21,
+      "surahName": "الأنبياء",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ali-abuhashim/r1/021.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 25,
+      "surahName": "الفرقان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ali-abuhashim/r1/025.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 50,
+      "surahName": "ق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ali-abuhashim/r1/050.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 51,
+      "surahName": "الذاريات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ali-abuhashim/r1/051.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 52,
+      "surahName": "الطور",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ali-abuhashim/r1/052.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 53,
+      "surahName": "النجم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ali-abuhashim/r1/053.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 54,
+      "surahName": "القمر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ali-abuhashim/r1/054.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 55,
+      "surahName": "الرحمن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ali-abuhashim/r1/055.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 56,
+      "surahName": "الواقعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ali-abuhashim/r1/056.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 57,
+      "surahName": "الحديد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ali-abuhashim/r1/057.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "029f24feddf3"
+}

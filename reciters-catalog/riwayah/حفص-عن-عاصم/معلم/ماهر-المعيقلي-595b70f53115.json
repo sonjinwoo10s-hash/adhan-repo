@@ -1,0 +1,238 @@
+{
+  "reciterName": "ماهر المعيقلي",
+  "riwayah": "حفص عن عاصم",
+  "style": "معلم",
+  "source": "mp3quran_ar",
+  "tracksCount": 38,
+  "tracks": [
+    {
+      "surahNumber": 1,
+      "surahName": "الفاتحة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/001.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 78,
+      "surahName": "النبأ",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/078.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 79,
+      "surahName": "النازعات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/079.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 80,
+      "surahName": "عبس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/080.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 81,
+      "surahName": "التكوير",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/081.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 82,
+      "surahName": "الانفطار",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/082.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 83,
+      "surahName": "المطففين",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/083.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 84,
+      "surahName": "الانشقاق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/084.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 85,
+      "surahName": "البروج",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/085.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 86,
+      "surahName": "الطارق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/086.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 87,
+      "surahName": "الأعلى",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/087.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 88,
+      "surahName": "الغاشية",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/088.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 89,
+      "surahName": "الفجر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/089.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 90,
+      "surahName": "البلد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/090.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 91,
+      "surahName": "الشمس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/091.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 92,
+      "surahName": "الليل",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/092.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 93,
+      "surahName": "الضحى",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/093.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 94,
+      "surahName": "الشرح",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/094.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 95,
+      "surahName": "التين",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/095.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 96,
+      "surahName": "العلق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/096.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 97,
+      "surahName": "القدر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/097.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 98,
+      "surahName": "البينة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/098.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 99,
+      "surahName": "الزلزلة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/099.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 100,
+      "surahName": "العاديات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/100.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 101,
+      "surahName": "القارعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/101.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 102,
+      "surahName": "التكاثر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/102.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 103,
+      "surahName": "العصر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/103.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 104,
+      "surahName": "الهمزة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/104.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 105,
+      "surahName": "الفيل",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/105.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 106,
+      "surahName": "قريش",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/106.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 107,
+      "surahName": "الماعون",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/107.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 108,
+      "surahName": "الكوثر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/108.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 109,
+      "surahName": "الكافرون",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/109.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 110,
+      "surahName": "النصر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/110.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 111,
+      "surahName": "المسد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/111.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 112,
+      "surahName": "الإخلاص",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/112.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 113,
+      "surahName": "الفلق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/113.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 114,
+      "surahName": "الناس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/maher-muaiqly/r2/114.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "595b70f53115"
+}

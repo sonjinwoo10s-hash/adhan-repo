@@ -1,0 +1,154 @@
+{
+  "reciterName": "محمد ديبيروف",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 24,
+  "tracks": [
+    {
+      "surahNumber": 2,
+      "surahName": "البقرة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/002.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 12,
+      "surahName": "يوسف",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/012.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 13,
+      "surahName": "الرعد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/013.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 17,
+      "surahName": "الإسراء",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/017.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 18,
+      "surahName": "الكهف",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/018.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 19,
+      "surahName": "مريم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/019.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 20,
+      "surahName": "طه",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/020.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 24,
+      "surahName": "النور",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/024.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 26,
+      "surahName": "الشعراء",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/026.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 27,
+      "surahName": "النمل",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/027.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 31,
+      "surahName": "لقمان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/031.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 32,
+      "surahName": "السجدة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/032.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 36,
+      "surahName": "يس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/036.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 37,
+      "surahName": "الصافات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/037.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 41,
+      "surahName": "فصلت",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/041.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 44,
+      "surahName": "الدخان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/044.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 53,
+      "surahName": "النجم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/053.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 55,
+      "surahName": "الرحمن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/055.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 56,
+      "surahName": "الواقعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/056.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 67,
+      "surahName": "الملك",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/067.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 70,
+      "surahName": "المعارج",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/070.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 72,
+      "surahName": "الجن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/072.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 76,
+      "surahName": "الإنسان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/076.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 79,
+      "surahName": "النازعات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/079.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "1c286524d639"
+}

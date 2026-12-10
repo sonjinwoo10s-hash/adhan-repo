@@ -1,0 +1,34 @@
+{
+  "reciterName": "رضية عبدالرحمن",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 4,
+  "tracks": [
+    {
+      "surahNumber": 3,
+      "surahName": "آل عمران",
+      "audioUrl": "https://cdn.mp3quran.net/audio/rodziah-abdulrahman/r1/003.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 8,
+      "surahName": "الأنفال",
+      "audioUrl": "https://cdn.mp3quran.net/audio/rodziah-abdulrahman/r1/008.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 33,
+      "surahName": "الأحزاب",
+      "audioUrl": "https://cdn.mp3quran.net/audio/rodziah-abdulrahman/r1/033.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 35,
+      "surahName": "فاطر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/rodziah-abdulrahman/r1/035.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "2e561d9cce35"
+}

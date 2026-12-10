@@ -1,0 +1,22 @@
+{
+  "riwayah": "السوسي عن أبي عمرو",
+  "count": 2,
+  "reciters": [
+    {
+      "reciterName": "أحمد ديبان",
+      "riwayah": "السوسي عن أبي عمرو",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 19,
+      "id": "620a4b645afc"
+    },
+    {
+      "reciterName": "عبدالرشيد صوفي",
+      "riwayah": "السوسي عن أبي عمرو",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "2f2b27762f5c"
+    }
+  ]
+}

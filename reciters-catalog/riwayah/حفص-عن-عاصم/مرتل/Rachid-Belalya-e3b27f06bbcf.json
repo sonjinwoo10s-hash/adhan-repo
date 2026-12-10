@@ -1,0 +1,40 @@
+{
+  "reciterName": "Rachid Belalya",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_en",
+  "tracksCount": 5,
+  "tracks": [
+    {
+      "surahNumber": 46,
+      "surahName": "الأحقاف",
+      "audioUrl": "https://cdn.mp3quran.net/audio/rachid-belalia/r2/046.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 47,
+      "surahName": "محمد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/rachid-belalia/r2/047.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 48,
+      "surahName": "الفتح",
+      "audioUrl": "https://cdn.mp3quran.net/audio/rachid-belalia/r2/048.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 49,
+      "surahName": "الحجرات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/rachid-belalia/r2/049.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 50,
+      "surahName": "ق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/rachid-belalia/r2/050.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "e3b27f06bbcf"
+}

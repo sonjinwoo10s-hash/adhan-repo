@@ -1,0 +1,76 @@
+{
+  "reciterName": "عبدالله المشعل",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 11,
+  "tracks": [
+    {
+      "surahNumber": 8,
+      "surahName": "الأنفال",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdullah-mishal/r1/008.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 14,
+      "surahName": "إبراهيم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdullah-mishal/r1/014.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 41,
+      "surahName": "فصلت",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdullah-mishal/r1/041.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 49,
+      "surahName": "الحجرات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdullah-mishal/r1/049.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 50,
+      "surahName": "ق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdullah-mishal/r1/050.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 51,
+      "surahName": "الذاريات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdullah-mishal/r1/051.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 52,
+      "surahName": "الطور",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdullah-mishal/r1/052.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 53,
+      "surahName": "النجم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdullah-mishal/r1/053.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 54,
+      "surahName": "القمر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdullah-mishal/r1/054.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 55,
+      "surahName": "الرحمن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdullah-mishal/r1/055.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 56,
+      "surahName": "الواقعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdullah-mishal/r1/056.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "65ef1d187b56"
+}

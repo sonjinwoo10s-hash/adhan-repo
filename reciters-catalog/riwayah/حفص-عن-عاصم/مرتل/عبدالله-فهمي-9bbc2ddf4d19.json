@@ -1,0 +1,34 @@
+{
+  "reciterName": "عبدالله فهمي",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 4,
+  "tracks": [
+    {
+      "surahNumber": 1,
+      "surahName": "الفاتحة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdullah-fahmi/r1/001.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 36,
+      "surahName": "يس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdullah-fahmi/r1/036.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 53,
+      "surahName": "النجم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdullah-fahmi/r1/053.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 75,
+      "surahName": "القيامة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdullah-fahmi/r1/075.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "9bbc2ddf4d19"
+}

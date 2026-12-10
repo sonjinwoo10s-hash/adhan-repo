@@ -1,0 +1,52 @@
+{
+  "reciterName": "صلاح الهاشم",
+  "riwayah": "قالون عن نافع",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 7,
+  "tracks": [
+    {
+      "surahNumber": 1,
+      "surahName": "الفاتحة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/salah-hashim/r2/001.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 12,
+      "surahName": "يوسف",
+      "audioUrl": "https://cdn.mp3quran.net/audio/salah-hashim/r2/012.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 40,
+      "surahName": "غافر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/salah-hashim/r2/040.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 50,
+      "surahName": "ق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/salah-hashim/r2/050.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 53,
+      "surahName": "النجم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/salah-hashim/r2/053.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 75,
+      "surahName": "القيامة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/salah-hashim/r2/075.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 76,
+      "surahName": "الإنسان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/salah-hashim/r2/076.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "f5c4cec195e8"
+}

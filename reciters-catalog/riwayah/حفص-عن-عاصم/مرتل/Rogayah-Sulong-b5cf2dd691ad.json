@@ -1,0 +1,16 @@
+{
+  "reciterName": "Rogayah Sulong",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_en",
+  "tracksCount": 1,
+  "tracks": [
+    {
+      "surahNumber": 36,
+      "surahName": "يس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/rogayah-sulong/r1/036.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "b5cf2dd691ad"
+}

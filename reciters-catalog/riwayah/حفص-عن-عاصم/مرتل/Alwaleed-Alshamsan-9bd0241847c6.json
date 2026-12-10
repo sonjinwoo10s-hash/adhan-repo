@@ -1,0 +1,436 @@
+{
+  "reciterName": "Alwaleed Alshamsan",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_en",
+  "tracksCount": 71,
+  "tracks": [
+    {
+      "surahNumber": 1,
+      "surahName": "الفاتحة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/001.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 8,
+      "surahName": "الأنفال",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/008.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 17,
+      "surahName": "الإسراء",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/017.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 19,
+      "surahName": "مريم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/019.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 20,
+      "surahName": "طه",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/020.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 24,
+      "surahName": "النور",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/024.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 25,
+      "surahName": "الفرقان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/025.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 26,
+      "surahName": "الشعراء",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/026.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 29,
+      "surahName": "العنكبوت",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/029.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 30,
+      "surahName": "الروم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/030.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 31,
+      "surahName": "لقمان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/031.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 32,
+      "surahName": "السجدة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/032.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 33,
+      "surahName": "الأحزاب",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/033.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 35,
+      "surahName": "فاطر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/035.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 36,
+      "surahName": "يس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/036.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 37,
+      "surahName": "الصافات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/037.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 41,
+      "surahName": "فصلت",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/041.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 42,
+      "surahName": "الشورى",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/042.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 43,
+      "surahName": "الزخرف",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/043.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 44,
+      "surahName": "الدخان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/044.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 45,
+      "surahName": "الجاثية",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/045.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 47,
+      "surahName": "محمد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/047.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 48,
+      "surahName": "الفتح",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/048.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 49,
+      "surahName": "الحجرات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/049.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 50,
+      "surahName": "ق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/050.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 51,
+      "surahName": "الذاريات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/051.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 52,
+      "surahName": "الطور",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/052.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 53,
+      "surahName": "النجم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/053.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 54,
+      "surahName": "القمر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/054.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 55,
+      "surahName": "الرحمن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/055.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 56,
+      "surahName": "الواقعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/056.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 57,
+      "surahName": "الحديد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/057.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 58,
+      "surahName": "المجادلة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/058.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 59,
+      "surahName": "الحشر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/059.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 60,
+      "surahName": "الممتحنة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/060.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 62,
+      "surahName": "الجمعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/062.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 63,
+      "surahName": "المنافقون",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/063.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 64,
+      "surahName": "التغابن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/064.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 65,
+      "surahName": "الطلاق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/065.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 66,
+      "surahName": "التحريم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/066.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 67,
+      "surahName": "الملك",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/067.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 68,
+      "surahName": "القلم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/068.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 70,
+      "surahName": "المعارج",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/070.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 75,
+      "surahName": "القيامة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/075.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 76,
+      "surahName": "الإنسان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/076.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 81,
+      "surahName": "التكوير",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/081.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 82,
+      "surahName": "الانفطار",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/082.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 85,
+      "surahName": "البروج",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/085.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 86,
+      "surahName": "الطارق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/086.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 93,
+      "surahName": "الضحى",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/093.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 94,
+      "surahName": "الشرح",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/094.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 95,
+      "surahName": "التين",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/095.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 96,
+      "surahName": "العلق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/096.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 97,
+      "surahName": "القدر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/097.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 98,
+      "surahName": "البينة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/098.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 99,
+      "surahName": "الزلزلة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/099.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 100,
+      "surahName": "العاديات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/100.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 101,
+      "surahName": "القارعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/101.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 102,
+      "surahName": "التكاثر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/102.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 103,
+      "surahName": "العصر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/103.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 104,
+      "surahName": "الهمزة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/104.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 105,
+      "surahName": "الفيل",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/105.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 106,
+      "surahName": "قريش",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/106.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 107,
+      "surahName": "الماعون",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/107.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 108,
+      "surahName": "الكوثر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/108.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 109,
+      "surahName": "الكافرون",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/109.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 110,
+      "surahName": "النصر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/110.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 111,
+      "surahName": "المسد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/111.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 112,
+      "surahName": "الإخلاص",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/112.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 113,
+      "surahName": "الفلق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/113.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 114,
+      "surahName": "الناس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/waleed-shamsan/r1/114.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "9bd0241847c6"
+}

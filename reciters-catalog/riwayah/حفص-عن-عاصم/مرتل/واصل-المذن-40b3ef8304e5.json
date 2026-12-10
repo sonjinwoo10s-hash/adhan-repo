@@ -1,0 +1,64 @@
+{
+  "reciterName": "واصل المذن",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 9,
+  "tracks": [
+    {
+      "surahNumber": 8,
+      "surahName": "الأنفال",
+      "audioUrl": "https://cdn.mp3quran.net/audio/wasel-methen/r1/008.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 9,
+      "surahName": "التوبة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/wasel-methen/r1/009.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 36,
+      "surahName": "يس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/wasel-methen/r1/036.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 38,
+      "surahName": "ص",
+      "audioUrl": "https://cdn.mp3quran.net/audio/wasel-methen/r1/038.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 42,
+      "surahName": "الشورى",
+      "audioUrl": "https://cdn.mp3quran.net/audio/wasel-methen/r1/042.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 45,
+      "surahName": "الجاثية",
+      "audioUrl": "https://cdn.mp3quran.net/audio/wasel-methen/r1/045.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 50,
+      "surahName": "ق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/wasel-methen/r1/050.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 59,
+      "surahName": "الحشر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/wasel-methen/r1/059.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 60,
+      "surahName": "الممتحنة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/wasel-methen/r1/060.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "40b3ef8304e5"
+}

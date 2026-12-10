@@ -1,0 +1,202 @@
+{
+  "reciterName": "صالح آل طالب",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 32,
+  "tracks": [
+    {
+      "surahNumber": 1,
+      "surahName": "الفاتحة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/001.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 25,
+      "surahName": "الفرقان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/025.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 34,
+      "surahName": "سبأ",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/034.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 38,
+      "surahName": "ص",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/038.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 39,
+      "surahName": "الزمر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/039.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 44,
+      "surahName": "الدخان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/044.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 45,
+      "surahName": "الجاثية",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/045.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 46,
+      "surahName": "الأحقاف",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/046.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 47,
+      "surahName": "محمد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/047.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 55,
+      "surahName": "الرحمن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/055.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 56,
+      "surahName": "الواقعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/056.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 57,
+      "surahName": "الحديد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/057.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 58,
+      "surahName": "المجادلة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/058.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 59,
+      "surahName": "الحشر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/059.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 60,
+      "surahName": "الممتحنة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/060.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 61,
+      "surahName": "الصف",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/061.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 70,
+      "surahName": "المعارج",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/070.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 72,
+      "surahName": "الجن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/072.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 73,
+      "surahName": "المزمل",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/073.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 74,
+      "surahName": "المدثر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/074.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 75,
+      "surahName": "القيامة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/075.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 76,
+      "surahName": "الإنسان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/076.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 77,
+      "surahName": "المرسلات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/077.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 78,
+      "surahName": "النبأ",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/078.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 79,
+      "surahName": "النازعات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/079.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 80,
+      "surahName": "عبس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/080.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 81,
+      "surahName": "التكوير",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/081.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 82,
+      "surahName": "الانفطار",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/082.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 83,
+      "surahName": "المطففين",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/083.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 84,
+      "surahName": "الانشقاق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/084.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 85,
+      "surahName": "البروج",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/085.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 86,
+      "surahName": "الطارق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/saleh-talib/r1/086.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "39ee6ad4d866"
+}

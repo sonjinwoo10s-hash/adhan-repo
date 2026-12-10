@@ -1,0 +1,124 @@
+{
+  "reciterName": "أحمد ديبان",
+  "riwayah": "السوسي عن أبي عمرو",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 19,
+  "tracks": [
+    {
+      "surahNumber": 1,
+      "surahName": "الفاتحة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/001.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 82,
+      "surahName": "الانفطار",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/082.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 86,
+      "surahName": "الطارق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/086.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 87,
+      "surahName": "الأعلى",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/087.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 88,
+      "surahName": "الغاشية",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/088.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 93,
+      "surahName": "الضحى",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/093.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 94,
+      "surahName": "الشرح",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/094.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 95,
+      "surahName": "التين",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/095.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 99,
+      "surahName": "الزلزلة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/099.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 102,
+      "surahName": "التكاثر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/102.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 103,
+      "surahName": "العصر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/103.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 106,
+      "surahName": "قريش",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/106.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 108,
+      "surahName": "الكوثر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/108.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 109,
+      "surahName": "الكافرون",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/109.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 110,
+      "surahName": "النصر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/110.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 111,
+      "surahName": "المسد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/111.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 112,
+      "surahName": "الإخلاص",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/112.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 113,
+      "surahName": "الفلق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/113.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 114,
+      "surahName": "الناس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/ahmad-deeban/r9/114.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "620a4b645afc"
+}

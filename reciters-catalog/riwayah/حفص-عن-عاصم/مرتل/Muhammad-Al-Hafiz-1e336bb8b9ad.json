@@ -1,0 +1,28 @@
+{
+  "reciterName": "Muhammad Al-Hafiz",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_en",
+  "tracksCount": 3,
+  "tracks": [
+    {
+      "surahNumber": 1,
+      "surahName": "الفاتحة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-hafiz/r1/001.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 19,
+      "surahName": "مريم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-hafiz/r1/019.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 31,
+      "surahName": "لقمان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-hafiz/r1/031.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "1e336bb8b9ad"
+}

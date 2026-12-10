@@ -1,0 +1,52 @@
+{
+  "reciterName": "زكريا حمامة",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 7,
+  "tracks": [
+    {
+      "surahNumber": 32,
+      "surahName": "السجدة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/zakaria-hamama/r1/032.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 36,
+      "surahName": "يس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/zakaria-hamama/r1/036.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 44,
+      "surahName": "الدخان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/zakaria-hamama/r1/044.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 56,
+      "surahName": "الواقعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/zakaria-hamama/r1/056.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 67,
+      "surahName": "الملك",
+      "audioUrl": "https://cdn.mp3quran.net/audio/zakaria-hamama/r1/067.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 76,
+      "surahName": "الإنسان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/zakaria-hamama/r1/076.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 85,
+      "surahName": "البروج",
+      "audioUrl": "https://cdn.mp3quran.net/audio/zakaria-hamama/r1/085.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "db21636782c2"
+}

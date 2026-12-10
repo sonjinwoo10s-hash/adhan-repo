@@ -1,0 +1,52 @@
+{
+  "reciterName": "Abdulmalik Alaskar",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_en",
+  "tracksCount": 7,
+  "tracks": [
+    {
+      "surahNumber": 30,
+      "surahName": "الروم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulmalik-askar/r1/030.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 36,
+      "surahName": "يس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulmalik-askar/r1/036.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 40,
+      "surahName": "غافر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulmalik-askar/r1/040.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 69,
+      "surahName": "الحاقة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulmalik-askar/r1/069.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 70,
+      "surahName": "المعارج",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulmalik-askar/r1/070.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 71,
+      "surahName": "نوح",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulmalik-askar/r1/071.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 75,
+      "surahName": "القيامة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulmalik-askar/r1/075.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "6566ef010141"
+}

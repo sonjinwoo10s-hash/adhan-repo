@@ -1,0 +1,40 @@
+{
+  "reciterName": "Mohammed Hafas Ali",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_en",
+  "tracksCount": 5,
+  "tracks": [
+    {
+      "surahNumber": 1,
+      "surahName": "الفاتحة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-ali/r1/001.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 9,
+      "surahName": "التوبة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-ali/r1/009.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 11,
+      "surahName": "هود",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-ali/r1/011.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 13,
+      "surahName": "الرعد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-ali/r1/013.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 67,
+      "surahName": "الملك",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-ali/r1/067.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "f7b2194db17e"
+}

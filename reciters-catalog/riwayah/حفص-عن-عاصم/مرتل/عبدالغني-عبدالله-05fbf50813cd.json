@@ -1,0 +1,88 @@
+{
+  "reciterName": "عبدالغني عبدالله",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 13,
+  "tracks": [
+    {
+      "surahNumber": 1,
+      "surahName": "الفاتحة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulghani-abdullah/r1/001.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 2,
+      "surahName": "البقرة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulghani-abdullah/r1/002.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 5,
+      "surahName": "المائدة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulghani-abdullah/r1/005.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 6,
+      "surahName": "الأنعام",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulghani-abdullah/r1/006.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 9,
+      "surahName": "التوبة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulghani-abdullah/r1/009.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 67,
+      "surahName": "الملك",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulghani-abdullah/r1/067.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 87,
+      "surahName": "الأعلى",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulghani-abdullah/r1/087.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 91,
+      "surahName": "الشمس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulghani-abdullah/r1/091.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 92,
+      "surahName": "الليل",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulghani-abdullah/r1/092.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 94,
+      "surahName": "الشرح",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulghani-abdullah/r1/094.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 95,
+      "surahName": "التين",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulghani-abdullah/r1/095.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 97,
+      "surahName": "القدر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulghani-abdullah/r1/097.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 114,
+      "surahName": "الناس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulghani-abdullah/r1/114.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "05fbf50813cd"
+}

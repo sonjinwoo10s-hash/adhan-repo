@@ -1,0 +1,30 @@
+{
+  "riwayah": "البزي عن ابن كثير",
+  "count": 3,
+  "reciters": [
+    {
+      "reciterName": "أحمد ديبان",
+      "riwayah": "البزي عن ابن كثير",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "dc4e964e05da"
+    },
+    {
+      "reciterName": "عكاشة كميني",
+      "riwayah": "البزي عن ابن كثير",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "1b4647ab4c85"
+    },
+    {
+      "reciterName": "محمد عبدالحكيم سعيد العبدالله",
+      "riwayah": "البزي عن ابن كثير",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "92dc67f4be55"
+    }
+  ]
+}

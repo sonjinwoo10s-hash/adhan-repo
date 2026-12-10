@@ -1,0 +1,34 @@
+{
+  "reciterName": "Muhammed Khairul Anuar",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_en",
+  "tracksCount": 4,
+  "tracks": [
+    {
+      "surahNumber": 1,
+      "surahName": "الفاتحة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-anuar/r1/001.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 12,
+      "surahName": "يوسف",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-anuar/r1/012.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 19,
+      "surahName": "مريم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-anuar/r1/019.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 31,
+      "surahName": "لقمان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muhammad-anuar/r1/031.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "90236425a445"
+}

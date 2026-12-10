@@ -1,0 +1,22 @@
+{
+  "reciterName": "Wishear Hayder Arbili",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_en",
+  "tracksCount": 2,
+  "tracks": [
+    {
+      "surahNumber": 55,
+      "surahName": "الرحمن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/wishear-arbili/r1/055.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 56,
+      "surahName": "الواقعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/wishear-arbili/r1/056.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "950b094fa212"
+}

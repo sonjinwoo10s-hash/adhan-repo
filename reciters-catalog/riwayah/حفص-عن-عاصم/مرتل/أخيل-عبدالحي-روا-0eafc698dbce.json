@@ -1,0 +1,34 @@
+{
+  "reciterName": "أخيل عبدالحي روا",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 4,
+  "tracks": [
+    {
+      "surahNumber": 50,
+      "surahName": "ق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/akhil-rawa/r1/050.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 51,
+      "surahName": "الذاريات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/akhil-rawa/r1/051.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 52,
+      "surahName": "الطور",
+      "audioUrl": "https://cdn.mp3quran.net/audio/akhil-rawa/r1/052.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 56,
+      "surahName": "الواقعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/akhil-rawa/r1/056.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "0eafc698dbce"
+}

@@ -1,0 +1,34 @@
+{
+  "reciterName": "عبدالمحسن العسكر",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 4,
+  "tracks": [
+    {
+      "surahNumber": 1,
+      "surahName": "الفاتحة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulmohsen-askar/r1/001.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 2,
+      "surahName": "البقرة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulmohsen-askar/r1/002.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 7,
+      "surahName": "الأعراف",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulmohsen-askar/r1/007.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 55,
+      "surahName": "الرحمن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdulmohsen-askar/r1/055.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "500517483707"
+}

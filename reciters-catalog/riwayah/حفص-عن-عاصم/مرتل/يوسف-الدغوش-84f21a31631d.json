@@ -1,0 +1,166 @@
+{
+  "reciterName": "يوسف الدغوش",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 26,
+  "tracks": [
+    {
+      "surahNumber": 1,
+      "surahName": "الفاتحة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/001.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 3,
+      "surahName": "آل عمران",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/003.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 55,
+      "surahName": "الرحمن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/055.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 67,
+      "surahName": "الملك",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/067.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 71,
+      "surahName": "نوح",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/071.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 73,
+      "surahName": "المزمل",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/073.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 75,
+      "surahName": "القيامة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/075.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 78,
+      "surahName": "النبأ",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/078.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 82,
+      "surahName": "الانفطار",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/082.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 85,
+      "surahName": "البروج",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/085.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 87,
+      "surahName": "الأعلى",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/087.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 88,
+      "surahName": "الغاشية",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/088.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 90,
+      "surahName": "البلد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/090.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 91,
+      "surahName": "الشمس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/091.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 92,
+      "surahName": "الليل",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/092.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 100,
+      "surahName": "العاديات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/100.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 105,
+      "surahName": "الفيل",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/105.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 106,
+      "surahName": "قريش",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/106.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 107,
+      "surahName": "الماعون",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/107.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 108,
+      "surahName": "الكوثر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/108.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 109,
+      "surahName": "الكافرون",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/109.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 110,
+      "surahName": "النصر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/110.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 111,
+      "surahName": "المسد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/111.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 112,
+      "surahName": "الإخلاص",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/112.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 113,
+      "surahName": "الفلق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/113.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 114,
+      "surahName": "الناس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/youssef-edghouch/r1/114.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "84f21a31631d"
+}

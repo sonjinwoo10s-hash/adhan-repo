@@ -1,0 +1,34 @@
+{
+  "reciterName": "Sapinah Mamat",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_en",
+  "tracksCount": 4,
+  "tracks": [
+    {
+      "surahNumber": 3,
+      "surahName": "آل عمران",
+      "audioUrl": "https://cdn.mp3quran.net/audio/sapinah-mamat/r1/003.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 14,
+      "surahName": "إبراهيم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/sapinah-mamat/r1/014.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 21,
+      "surahName": "الأنبياء",
+      "audioUrl": "https://cdn.mp3quran.net/audio/sapinah-mamat/r1/021.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 22,
+      "surahName": "الحج",
+      "audioUrl": "https://cdn.mp3quran.net/audio/sapinah-mamat/r1/022.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "6c8919ca93c8"
+}

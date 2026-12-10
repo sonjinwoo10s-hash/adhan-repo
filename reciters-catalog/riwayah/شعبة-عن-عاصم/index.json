@@ -1,0 +1,46 @@
+{
+  "riwayah": "شعبة عن عاصم",
+  "count": 5,
+  "reciters": [
+    {
+      "reciterName": "Saber Abdulhakm",
+      "riwayah": "شعبة عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "e96db3f6a77e"
+    },
+    {
+      "reciterName": "صابر عبدالحكم",
+      "riwayah": "شعبة عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "30972fa0fb1a"
+    },
+    {
+      "reciterName": "أحمد ديبان",
+      "riwayah": "شعبة عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "95b21a79b2d0"
+    },
+    {
+      "reciterName": "علي بن عبدالرحمن الحذيفي",
+      "riwayah": "شعبة عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "5b88e712a0aa"
+    },
+    {
+      "reciterName": "مفتاح السلطني",
+      "riwayah": "شعبة عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 77,
+      "id": "45de1afc9463"
+    }
+  ]
+}

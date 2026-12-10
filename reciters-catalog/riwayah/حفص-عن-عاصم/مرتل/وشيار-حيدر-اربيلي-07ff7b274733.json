@@ -1,0 +1,22 @@
+{
+  "reciterName": "وشيار حيدر اربيلي",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 2,
+  "tracks": [
+    {
+      "surahNumber": 55,
+      "surahName": "الرحمن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/wishear-arbili/r1/055.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 56,
+      "surahName": "الواقعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/wishear-arbili/r1/056.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "07ff7b274733"
+}

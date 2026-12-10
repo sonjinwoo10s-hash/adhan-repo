@@ -1,0 +1,58 @@
+{
+  "reciterName": "معمر الأندونيسي",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 8,
+  "tracks": [
+    {
+      "surahNumber": 36,
+      "surahName": "يس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muammar-za/r1/036.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 93,
+      "surahName": "الضحى",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muammar-za/r1/093.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 94,
+      "surahName": "الشرح",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muammar-za/r1/094.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 97,
+      "surahName": "القدر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muammar-za/r1/097.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 101,
+      "surahName": "القارعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muammar-za/r1/101.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 109,
+      "surahName": "الكافرون",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muammar-za/r1/109.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 110,
+      "surahName": "النصر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muammar-za/r1/110.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 111,
+      "surahName": "المسد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/muammar-za/r1/111.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "b92b897cffb6"
+}

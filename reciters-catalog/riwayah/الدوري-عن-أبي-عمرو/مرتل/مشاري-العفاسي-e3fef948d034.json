@@ -1,0 +1,46 @@
+{
+  "reciterName": "مشاري العفاسي",
+  "riwayah": "الدوري عن أبي عمرو",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 6,
+  "tracks": [
+    {
+      "surahNumber": 12,
+      "surahName": "يوسف",
+      "audioUrl": "https://cdn.mp3quran.net/audio/mishary-alafasy/r2/012.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 14,
+      "surahName": "إبراهيم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/mishary-alafasy/r2/014.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 25,
+      "surahName": "الفرقان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/mishary-alafasy/r2/025.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 87,
+      "surahName": "الأعلى",
+      "audioUrl": "https://cdn.mp3quran.net/audio/mishary-alafasy/r2/087.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 97,
+      "surahName": "القدر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/mishary-alafasy/r2/097.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 99,
+      "surahName": "الزلزلة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/mishary-alafasy/r2/099.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "e3fef948d034"
+}

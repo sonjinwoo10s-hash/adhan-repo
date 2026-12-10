@@ -1,0 +1,316 @@
+{
+  "reciterName": "Haroon Baqai",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_en",
+  "tracksCount": 51,
+  "tracks": [
+    {
+      "surahNumber": 1,
+      "surahName": "الفاتحة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/001.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 56,
+      "surahName": "الواقعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/056.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 62,
+      "surahName": "الجمعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/062.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 67,
+      "surahName": "الملك",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/067.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 68,
+      "surahName": "القلم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/068.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 69,
+      "surahName": "الحاقة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/069.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 70,
+      "surahName": "المعارج",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/070.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 71,
+      "surahName": "نوح",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/071.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 72,
+      "surahName": "الجن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/072.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 73,
+      "surahName": "المزمل",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/073.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 74,
+      "surahName": "المدثر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/074.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 75,
+      "surahName": "القيامة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/075.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 76,
+      "surahName": "الإنسان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/076.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 77,
+      "surahName": "المرسلات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/077.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 78,
+      "surahName": "النبأ",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/078.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 79,
+      "surahName": "النازعات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/079.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 80,
+      "surahName": "عبس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/080.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 81,
+      "surahName": "التكوير",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/081.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 82,
+      "surahName": "الانفطار",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/082.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 83,
+      "surahName": "المطففين",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/083.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 84,
+      "surahName": "الانشقاق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/084.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 85,
+      "surahName": "البروج",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/085.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 86,
+      "surahName": "الطارق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/086.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 87,
+      "surahName": "الأعلى",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/087.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 88,
+      "surahName": "الغاشية",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/088.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 89,
+      "surahName": "الفجر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/089.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 90,
+      "surahName": "البلد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/090.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 91,
+      "surahName": "الشمس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/091.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 92,
+      "surahName": "الليل",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/092.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 93,
+      "surahName": "الضحى",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/093.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 94,
+      "surahName": "الشرح",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/094.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 95,
+      "surahName": "التين",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/095.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 96,
+      "surahName": "العلق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/096.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 97,
+      "surahName": "القدر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/097.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 98,
+      "surahName": "البينة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/098.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 99,
+      "surahName": "الزلزلة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/099.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 100,
+      "surahName": "العاديات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/100.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 101,
+      "surahName": "القارعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/101.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 102,
+      "surahName": "التكاثر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/102.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 103,
+      "surahName": "العصر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/103.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 104,
+      "surahName": "الهمزة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/104.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 105,
+      "surahName": "الفيل",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/105.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 106,
+      "surahName": "قريش",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/106.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 107,
+      "surahName": "الماعون",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/107.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 108,
+      "surahName": "الكوثر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/108.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 109,
+      "surahName": "الكافرون",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/109.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 110,
+      "surahName": "النصر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/110.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 111,
+      "surahName": "المسد",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/111.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 112,
+      "surahName": "الإخلاص",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/112.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 113,
+      "surahName": "الفلق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/113.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 114,
+      "surahName": "الناس",
+      "audioUrl": "https://cdn.mp3quran.net/audio/haroon-baqai/r1/114.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "ac452e27b158"
+}

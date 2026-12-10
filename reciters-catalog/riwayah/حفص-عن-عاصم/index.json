@@ -1,0 +1,3766 @@
+{
+  "riwayah": "حفص عن عاصم",
+  "count": 470,
+  "reciters": [
+    {
+      "reciterName": "Abdulbasit Abdulsamad",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "8dbf79dc9015"
+    },
+    {
+      "reciterName": "Maher Al Meaqli",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "9d8df36e46ec"
+    },
+    {
+      "reciterName": "Mahmoud Ali  Albanna",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "b2f51edccf19"
+    },
+    {
+      "reciterName": "Mahmoud Khalil Al-Hussary",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "0771e728a608"
+    },
+    {
+      "reciterName": "Mohammad Al-Tablaway",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "56b0c57efa9b"
+    },
+    {
+      "reciterName": "Mohammed Siddiq Al-Minshawi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "c2c165ca8b72"
+    },
+    {
+      "reciterName": "Mustafa Ismail",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "d3096e86fa7b"
+    },
+    {
+      "reciterName": "Saber Abdulhakm",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "4467710337b5"
+    },
+    {
+      "reciterName": "صابر عبدالحكم",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "e303b125799d"
+    },
+    {
+      "reciterName": "صديق المنشاوي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "curated_bridge",
+      "tracksCount": 114,
+      "id": "91354019683f"
+    },
+    {
+      "reciterName": "عبدالباسط عبدالصمد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "11302e4b5824"
+    },
+    {
+      "reciterName": "ماهر المعيقلي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "744b6494510a"
+    },
+    {
+      "reciterName": "محمد الطبلاوي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "fef3bd0370d5"
+    },
+    {
+      "reciterName": "محمد صديق المنشاوي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "curated_bridge",
+      "tracksCount": 114,
+      "id": "b724a019ab05"
+    },
+    {
+      "reciterName": "محمود خليل الحصري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "ed0d71161fa5"
+    },
+    {
+      "reciterName": "محمود علي البنا",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "dc12cee1d8dc"
+    },
+    {
+      "reciterName": "مصطفى إسماعيل",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "1c3cd89120fc"
+    },
+    {
+      "reciterName": "Abdelbari Al-Toubayti",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "9ef424458226"
+    },
+    {
+      "reciterName": "Abdul Aziz Al-Ahmad",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f77e3bb67b7d"
+    },
+    {
+      "reciterName": "Abdul Rahman bin Abdul Razzaq Al Badr",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f9c1ceeed7e8"
+    },
+    {
+      "reciterName": "Abdulaziz Alasiri",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 72,
+      "id": "a03e3bc5dc40"
+    },
+    {
+      "reciterName": "Abdulaziz Alturki",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "167ba23d8cc3"
+    },
+    {
+      "reciterName": "Abdulaziz Az-Zahrani",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "ba03264845d3"
+    },
+    {
+      "reciterName": "Abdulbadi Ghailan",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "9fe9a7cab614"
+    },
+    {
+      "reciterName": "Abdulbari Mohammad",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 91,
+      "id": "ef94518c8a2f"
+    },
+    {
+      "reciterName": "Abdulbasit Abdulsamad",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "924b04e15529"
+    },
+    {
+      "reciterName": "Abdulelah bin Aoun",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "9f5fc0b5284f"
+    },
+    {
+      "reciterName": "Abdulghani Abdullah",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 13,
+      "id": "5ddc803b31ef"
+    },
+    {
+      "reciterName": "Abdulhadi Kanakeri",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "0a5dedb14398"
+    },
+    {
+      "reciterName": "Abdulkareem Alhazmi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "3945ac8febc7"
+    },
+    {
+      "reciterName": "Abdullah Abdal",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "d10b16f83efa"
+    },
+    {
+      "reciterName": "Abdullah Al-Burimi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 69,
+      "id": "f089e6973b45"
+    },
+    {
+      "reciterName": "Abdullah Al-Johany",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "b3816ad2a035"
+    },
+    {
+      "reciterName": "Abdullah Al-Kandari",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "de40351ac87c"
+    },
+    {
+      "reciterName": "Abdullah Al-Khalaf",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "8cf48cfa1941"
+    },
+    {
+      "reciterName": "Abdullah Al-Mattrod",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "cb035d1a5bf6"
+    },
+    {
+      "reciterName": "Abdullah Al-Mishal",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 11,
+      "id": "e486127e3136"
+    },
+    {
+      "reciterName": "Abdullah Al-Mousa",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 38,
+      "id": "e916612a2339"
+    },
+    {
+      "reciterName": "Abdullah Albuajan",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "491d81df33b4"
+    },
+    {
+      "reciterName": "Abdullah Alqarafi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "ad4488694a54"
+    },
+    {
+      "reciterName": "Abdullah Basfer",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "233d65079781"
+    },
+    {
+      "reciterName": "Abdullah Bukhari",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 79,
+      "id": "61aa78da0e0f"
+    },
+    {
+      "reciterName": "Abdullah Fahmi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 4,
+      "id": "25c7f0c8a0b2"
+    },
+    {
+      "reciterName": "Abdullah Kamel",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "d3420e5d53de"
+    },
+    {
+      "reciterName": "Abdullah Khayyat",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "cadf7314295b"
+    },
+    {
+      "reciterName": "Abdullah Qaulan",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "2f4cff793fee"
+    },
+    {
+      "reciterName": "Abdulmajeed Al-Arkani",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 49,
+      "id": "285cb8f2d6cd"
+    },
+    {
+      "reciterName": "Abdulmalik Alaskar",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 7,
+      "id": "6566ef010141"
+    },
+    {
+      "reciterName": "Abdulmohsen Al-Qasim",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "7e2832c6b14b"
+    },
+    {
+      "reciterName": "Abdulmohsin Al-Askar",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 4,
+      "id": "4ebf4b00a60f"
+    },
+    {
+      "reciterName": "Abdulmohsin Al-Harthy",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "fd80d3e1f370"
+    },
+    {
+      "reciterName": "Abdulmohsin Al-Obaikan",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "eb9104718107"
+    },
+    {
+      "reciterName": "Abdulrahman Al-Majed",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f302f5f36e02"
+    },
+    {
+      "reciterName": "Abdulrahman Aloosi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "b40c5cd2cd2b"
+    },
+    {
+      "reciterName": "Abdulrahman Alshahhat",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "260e9774ef13"
+    },
+    {
+      "reciterName": "Abdulrahman Alsudaes",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "81d9e41c3219"
+    },
+    {
+      "reciterName": "Abdulrahman Alsuwayid",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 113,
+      "id": "b632404cc7df"
+    },
+    {
+      "reciterName": "Abdulrasheed Soufi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "e53097126a79"
+    },
+    {
+      "reciterName": "Abdulwadood Haneef",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "a324e7e97939"
+    },
+    {
+      "reciterName": "Abdulwali Al-Arkani",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "bb456e174b30"
+    },
+    {
+      "reciterName": "Adel Al-Khalbany",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "57784be5f38b"
+    },
+    {
+      "reciterName": "Adel Ryyan",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "b597f76708e5"
+    },
+    {
+      "reciterName": "Ahmad Al Nufais",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "fdef33808d87"
+    },
+    {
+      "reciterName": "Ahmad Al-Ajmy",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "e456a9bc2eb3"
+    },
+    {
+      "reciterName": "Ahmad Al-Hawashi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "0c710029cf6f"
+    },
+    {
+      "reciterName": "Ahmad Alhuthaifi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 110,
+      "id": "84b3d7e6ec2d"
+    },
+    {
+      "reciterName": "Ahmad Deban",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 11,
+      "id": "0d7f1899b925"
+    },
+    {
+      "reciterName": "Ahmad Issa Al Maasaraawi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 64,
+      "id": "984fddb7a1c9"
+    },
+    {
+      "reciterName": "Ahmad Nauina",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "fb19dca64a19"
+    },
+    {
+      "reciterName": "Ahmad Saber",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "569c845d66ee"
+    },
+    {
+      "reciterName": "Ahmad Saud",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 30,
+      "id": "fe904efce2f6"
+    },
+    {
+      "reciterName": "Ahmad Shaheen",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "054d46f7fcfa"
+    },
+    {
+      "reciterName": "Ahmad Talib bin Humaid",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 107,
+      "id": "5b438a09f3b0"
+    },
+    {
+      "reciterName": "Ahmed Al-Swailem",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "bf39fe4f33c9"
+    },
+    {
+      "reciterName": "Ahmed Al-trabulsi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "b7ec2763200c"
+    },
+    {
+      "reciterName": "Ahmed Amer",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "4f6b73927380"
+    },
+    {
+      "reciterName": "Akhil Abdulhayy Rawa",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 4,
+      "id": "ccf3f6542ef0"
+    },
+    {
+      "reciterName": "Akram Alalaqmi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "60238d40fd3f"
+    },
+    {
+      "reciterName": "Alashri Omran",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 113,
+      "id": "a700066b869b"
+    },
+    {
+      "reciterName": "Alfateh Alzubair",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "c77f9bb4d09e"
+    },
+    {
+      "reciterName": "Alhusayni Al-Azazi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 57,
+      "id": "587f2ead7347"
+    },
+    {
+      "reciterName": "Ali Abo-Hashim",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 14,
+      "id": "029f24feddf3"
+    },
+    {
+      "reciterName": "Ali Alhuthaifi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "ca031ab50277"
+    },
+    {
+      "reciterName": "Ali Hajjaj Alsouasi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f94e4ffca4df"
+    },
+    {
+      "reciterName": "Ali Jaber",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "87e1c3e426e8"
+    },
+    {
+      "reciterName": "Alijon Qori",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "5fe6ac57a375"
+    },
+    {
+      "reciterName": "Alwaleed Alshamsan",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 71,
+      "id": "9bd0241847c6"
+    },
+    {
+      "reciterName": "Alzain Mohammad Ahmad",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "92255bc4b73c"
+    },
+    {
+      "reciterName": "Anas Alemadi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "5d444ac8e0ce"
+    },
+    {
+      "reciterName": "Asim Al-Luhaidan",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "33cd70ed47eb"
+    },
+    {
+      "reciterName": "Ayman Rushdi Swaid",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "8ef733eff9bc"
+    },
+    {
+      "reciterName": "Bader Alturki",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "38c0fa75d47c"
+    },
+    {
+      "reciterName": "Bandar Balilah",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "620c917cdd5b"
+    },
+    {
+      "reciterName": "Dawood Hamza",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "bf5496922389"
+    },
+    {
+      "reciterName": "Emad Hafez",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "2a3c9c98a0ac"
+    },
+    {
+      "reciterName": "Fahad Al-Kandari",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 77,
+      "id": "b69460400589"
+    },
+    {
+      "reciterName": "Fahad Al-Otaibi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 8,
+      "id": "9505e8a5d27a"
+    },
+    {
+      "reciterName": "Faisal Al-Hajry",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "b9c946a56a90"
+    },
+    {
+      "reciterName": "Fares Abbad",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f5836f33a758"
+    },
+    {
+      "reciterName": "Fawaz Alkabi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 49,
+      "id": "898fdbf8ae64"
+    },
+    {
+      "reciterName": "Fouad Alkhamery",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "9c57c4f81d98"
+    },
+    {
+      "reciterName": "Haitham Aldukhain",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "92f884fe91a4"
+    },
+    {
+      "reciterName": "Hamad Al Daghriri",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 88,
+      "id": "c859b8b701af"
+    },
+    {
+      "reciterName": "Hani Arrifai",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "86c405849bda"
+    },
+    {
+      "reciterName": "Haroon Baqai",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 51,
+      "id": "ac452e27b158"
+    },
+    {
+      "reciterName": "Hasan Saleh",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "6d299d7e41f5"
+    },
+    {
+      "reciterName": "Hashim Abu Dalal",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "e2fe34154fb0"
+    },
+    {
+      "reciterName": "Hassan Aldaghriri",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "26f39d9b87f1"
+    },
+    {
+      "reciterName": "Hatem Fareed Alwaer",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "4f0c232a36d2"
+    },
+    {
+      "reciterName": "Hazza Al-Balushi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 91,
+      "id": "a2ef37c00a83"
+    },
+    {
+      "reciterName": "Hitham Aljadani",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 101,
+      "id": "4ee92435580f"
+    },
+    {
+      "reciterName": "Hussain Alshaik",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 59,
+      "id": "7c99332f2c8a"
+    },
+    {
+      "reciterName": "Ibrahem Assadan",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 50,
+      "id": "99b5e6b51c39"
+    },
+    {
+      "reciterName": "Ibrahim Al-Akdar",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "229c9d0e4336"
+    },
+    {
+      "reciterName": "Ibrahim Al-Asiri",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f223258949df"
+    },
+    {
+      "reciterName": "Ibrahim Al-Jebreen",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 107,
+      "id": "05427b843696"
+    },
+    {
+      "reciterName": "Ibrahim Al-Shahri",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "66e4de0c46a0"
+    },
+    {
+      "reciterName": "Ibrahim Aldosari",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "c96fea2e327c"
+    },
+    {
+      "reciterName": "Ibrahim Aljormy",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "47837a58af22"
+    },
+    {
+      "reciterName": "Idrees Abkr",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "51a3febadc9a"
+    },
+    {
+      "reciterName": "Islam Sobhi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 109,
+      "id": "ae997931bb42"
+    },
+    {
+      "reciterName": "Issa Omar Sanankoua",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "a9ab51354b72"
+    },
+    {
+      "reciterName": "Jamaan Alosaimi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "9d3433e1013f"
+    },
+    {
+      "reciterName": "Jamal Addeen Alzailaie",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 8,
+      "id": "2ecdf4ed0091"
+    },
+    {
+      "reciterName": "Jamal Shaker Abdullah",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "96b4209bd6df"
+    },
+    {
+      "reciterName": "Junaid Adam Abdullah",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f5dc02b77b78"
+    },
+    {
+      "reciterName": "Khaled Al-Qahtani",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "0eaf63c9c5d6"
+    },
+    {
+      "reciterName": "Khalid Abdulkafi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "0a1edeb97494"
+    },
+    {
+      "reciterName": "Khalid Al-Jileel",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "3edee8ec61a7"
+    },
+    {
+      "reciterName": "Khalid Al-Shoraimy",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 73,
+      "id": "fd1bdcd93011"
+    },
+    {
+      "reciterName": "Khalid Al-Wehabi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 25,
+      "id": "f23f7f4a0dd6"
+    },
+    {
+      "reciterName": "Khalid Algamdi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 102,
+      "id": "2a67c919d32a"
+    },
+    {
+      "reciterName": "Khalid Almohana",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "0bb59746720f"
+    },
+    {
+      "reciterName": "Khalid Alsharekh",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 64,
+      "id": "65413a9d735a"
+    },
+    {
+      "reciterName": "Khalid Alziyadi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "4d22e7ff76c7"
+    },
+    {
+      "reciterName": "Khalid Mohammadi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "445b3d94892c"
+    },
+    {
+      "reciterName": "Khalifa Altunaiji",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "49475b766390"
+    },
+    {
+      "reciterName": "Lafi Al-Oni",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 84,
+      "id": "6a9900592863"
+    },
+    {
+      "reciterName": "Maher Al Meaqli",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 38,
+      "id": "ed091ba5b80a"
+    },
+    {
+      "reciterName": "Maher Shakhashero",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "3c6e01571611"
+    },
+    {
+      "reciterName": "Mahmood Al rifai",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "a45474fd7407"
+    },
+    {
+      "reciterName": "Mahmood AlSheimy",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "7ce2f0ce376a"
+    },
+    {
+      "reciterName": "Mahmoud Abdul Hakam",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "363c852b7529"
+    },
+    {
+      "reciterName": "Mahmoud Ali  Albanna",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "5170a73bd6cb"
+    },
+    {
+      "reciterName": "Mahmoud Harfoush",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f9ffc066ccf7"
+    },
+    {
+      "reciterName": "Mahmoud Khalil Al-Hussary",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "582319ab507c"
+    },
+    {
+      "reciterName": "Majed Al-Enezi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 113,
+      "id": "f5fcb5378ee6"
+    },
+    {
+      "reciterName": "Majed Al-Zamil",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f66a59ba8e60"
+    },
+    {
+      "reciterName": "Mal-Allah Abdulrhman Aljaber",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "a5eb1233a061"
+    },
+    {
+      "reciterName": "Mansour Al-Salemi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f73ac8a14c43"
+    },
+    {
+      "reciterName": "Mishary Alafasi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 6,
+      "id": "1f2f2f5d372d"
+    },
+    {
+      "reciterName": "Moeedh Alharthi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "cfb32627c007"
+    },
+    {
+      "reciterName": "Mohammad Abdullkarem",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "40ba4df09b9b"
+    },
+    {
+      "reciterName": "Mohammad Al-Abdullah",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "d43c0ebea6a5"
+    },
+    {
+      "reciterName": "Mohammad Al-Tablaway",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f94c7c8bd504"
+    },
+    {
+      "reciterName": "Mohammad AlMonshed",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 110,
+      "id": "0a75c52685e2"
+    },
+    {
+      "reciterName": "Mohammad Albukheet",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f3c667e9a6df"
+    },
+    {
+      "reciterName": "Mohammad Dibirov",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 24,
+      "id": "34cde867d13a"
+    },
+    {
+      "reciterName": "Mohammad Khalil Al-Qari",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "079fa98de7b0"
+    },
+    {
+      "reciterName": "Mohammad Rashad Alshareef",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "d40dbf97c16d"
+    },
+    {
+      "reciterName": "Mohammad Refat",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 31,
+      "id": "8f6298f409af"
+    },
+    {
+      "reciterName": "Mohammad Saleh Alim Shah",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "2927badcf287"
+    },
+    {
+      "reciterName": "Mohammed Al-Barrak",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 63,
+      "id": "c8c220a9363b"
+    },
+    {
+      "reciterName": "Mohammed Al-Lohaidan",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "28a4e811677f"
+    },
+    {
+      "reciterName": "Mohammed Al-Muhasny",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f38cb131308b"
+    },
+    {
+      "reciterName": "Mohammed Al-Zubaidi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "5701093dc557"
+    },
+    {
+      "reciterName": "Mohammed Ayyub",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "e4961c9d1c5c"
+    },
+    {
+      "reciterName": "Mohammed Hafas Ali",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 5,
+      "id": "f7b2194db17e"
+    },
+    {
+      "reciterName": "Mohammed Jibreel",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f35f3249594a"
+    },
+    {
+      "reciterName": "Mohammed Osman Khan",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "18d4407e21a9"
+    },
+    {
+      "reciterName": "Mohammed Siddiq Al-Minshawi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "88a15e38fec3"
+    },
+    {
+      "reciterName": "Mousa Bilal",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "2f2783d57a54"
+    },
+    {
+      "reciterName": "Muamar (From Indonesia)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 8,
+      "id": "190307c32f81"
+    },
+    {
+      "reciterName": "Muftah Alsaltany",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "a30b3ababb38"
+    },
+    {
+      "reciterName": "Muhammad Al Faqih",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "8b21e72c20de"
+    },
+    {
+      "reciterName": "Muhammad Al-Hafiz",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 3,
+      "id": "1e336bb8b9ad"
+    },
+    {
+      "reciterName": "Muhammad Burhaji",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "886c8c0b91e8"
+    },
+    {
+      "reciterName": "Muhammed Khairul Anuar",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 4,
+      "id": "90236425a445"
+    },
+    {
+      "reciterName": "Mukhtar Al-Haj",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "d84020731a0f"
+    },
+    {
+      "reciterName": "Mustafa Al-Lahoni",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "48347cf056c1"
+    },
+    {
+      "reciterName": "Mustafa Ismail",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "c25ab90115a6"
+    },
+    {
+      "reciterName": "Mustafa raad Alazawy",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "3dfc16e8ce58"
+    },
+    {
+      "reciterName": "Nabil Al Rifay",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "3cc790717e22"
+    },
+    {
+      "reciterName": "Nasser Al obaid",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 67,
+      "id": "190f295bb75b"
+    },
+    {
+      "reciterName": "Nasser Almajed",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "c6d86934f7ed"
+    },
+    {
+      "reciterName": "Nasser Alosfor",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "5ddba9af31cd"
+    },
+    {
+      "reciterName": "Nasser Alqatami",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f63a6e016aee"
+    },
+    {
+      "reciterName": "Nathier Almalki",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "9bbb984a94d8"
+    },
+    {
+      "reciterName": "Neamah Al-Hassan",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "1623ca075e8c"
+    },
+    {
+      "reciterName": "Noreen Mohammad Siddiq",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "c2e161c78b45"
+    },
+    {
+      "reciterName": "Okasha Kameny",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "a0a8b480508e"
+    },
+    {
+      "reciterName": "Omar Al Darweez",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f99668d10b84"
+    },
+    {
+      "reciterName": "Othman Al-Ansary",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 76,
+      "id": "1ae13a359341"
+    },
+    {
+      "reciterName": "Peshawa Qadr Al-Kurdi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "16f0ae816b41"
+    },
+    {
+      "reciterName": "Raad Al Kurdi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "097db68ae71a"
+    },
+    {
+      "reciterName": "Rachid Belalya",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 5,
+      "id": "e3b27f06bbcf"
+    },
+    {
+      "reciterName": "Ramadan Shakoor",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 65,
+      "id": "d0963d98e27c"
+    },
+    {
+      "reciterName": "Rami Aldeais",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "11dfaa9f2ff4"
+    },
+    {
+      "reciterName": "Rodziah Abdulrahman",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 4,
+      "id": "f1351cc6c763"
+    },
+    {
+      "reciterName": "Rogayah Sulong",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 1,
+      "id": "b5cf2dd691ad"
+    },
+    {
+      "reciterName": "Saad Al-Ghamdi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "03153dbe5f6a"
+    },
+    {
+      "reciterName": "Saad Almqren",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "2927e916f161"
+    },
+    {
+      "reciterName": "Saber Abdulhakm",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "8c0dfe90fd90"
+    },
+    {
+      "reciterName": "Sahl Yassin",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "16c8912adc07"
+    },
+    {
+      "reciterName": "Saidin Abdulrahman",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 4,
+      "id": "125eae6536c5"
+    },
+    {
+      "reciterName": "Salah Albudair",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "4db92be3a033"
+    },
+    {
+      "reciterName": "Salah Alhashim",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "19ee476fb4ec"
+    },
+    {
+      "reciterName": "Salah Musali",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 49,
+      "id": "f9f6a7546866"
+    },
+    {
+      "reciterName": "Saleh Al-Habdan",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "647496992b12"
+    },
+    {
+      "reciterName": "Saleh Al-Talib",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 32,
+      "id": "bd030cac9d4e"
+    },
+    {
+      "reciterName": "Saleh Alquraishi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "01a9fac75166"
+    },
+    {
+      "reciterName": "Saleh Alsahood",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "8eade62f5100"
+    },
+    {
+      "reciterName": "Saleh Alshamrani",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "80b0375751f8"
+    },
+    {
+      "reciterName": "Salman Alotaibi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 75,
+      "id": "24469268b335"
+    },
+    {
+      "reciterName": "Salman Alsadeiq",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "87485134415c"
+    },
+    {
+      "reciterName": "Sami Al-Dosari",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 53,
+      "id": "80cd44a8eca6"
+    },
+    {
+      "reciterName": "Sami Al-Hasn",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 28,
+      "id": "66d4432882cd"
+    },
+    {
+      "reciterName": "Sapinah Mamat",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 4,
+      "id": "6c8919ca93c8"
+    },
+    {
+      "reciterName": "Saud Al-Shuraim",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "547994f5bb46"
+    },
+    {
+      "reciterName": "Sayed Ahmad Hashemi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "43d155e542cc"
+    },
+    {
+      "reciterName": "Sayeed Ramadan",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "873974ea8500"
+    },
+    {
+      "reciterName": "Shaban Al-Sayiaad",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 65,
+      "id": "55ffce717f0b"
+    },
+    {
+      "reciterName": "Shaik Abu Bakr Al Shatri",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "8cd870761de6"
+    },
+    {
+      "reciterName": "Shirazad Taher",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "d383dcfb0f35"
+    },
+    {
+      "reciterName": "Slaah Bukhatir",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "e48a21f776e0"
+    },
+    {
+      "reciterName": "Tawfeeq As-Sayegh",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "39a27e1fcfb9"
+    },
+    {
+      "reciterName": "Ustaz Zamri",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 7,
+      "id": "bcd80f4abca0"
+    },
+    {
+      "reciterName": "Wadeea Al-Yamani",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "d4336ba5bd00"
+    },
+    {
+      "reciterName": "Walid Al-Dulaimi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 58,
+      "id": "0eabf1b0ee1d"
+    },
+    {
+      "reciterName": "Wasel Almethen",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 9,
+      "id": "be4ce227d034"
+    },
+    {
+      "reciterName": "Wishear Hayder Arbili",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 2,
+      "id": "950b094fa212"
+    },
+    {
+      "reciterName": "Yahya Hawwa",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "5d05202301c1"
+    },
+    {
+      "reciterName": "Yasser Al-Dosari",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "f7087536828b"
+    },
+    {
+      "reciterName": "Yasser Al-Faylakawi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 87,
+      "id": "bfae5b462d8b"
+    },
+    {
+      "reciterName": "Yasser Al-Mazroyee",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "459e4618945e"
+    },
+    {
+      "reciterName": "Yasser Al-Qurashi",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "5726691d010e"
+    },
+    {
+      "reciterName": "Yasser Salamah",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "286714b38528"
+    },
+    {
+      "reciterName": "Yousef Alshoaey",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "83c3fc744f2f"
+    },
+    {
+      "reciterName": "Yousef Bin Noah Ahmad",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "55269c7f0d80"
+    },
+    {
+      "reciterName": "Youssef Edghouch",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 26,
+      "id": "2ac2aef95cbb"
+    },
+    {
+      "reciterName": "Yusuf ALaidroos",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "431a3a64d0f7"
+    },
+    {
+      "reciterName": "Zakaria Hamamah",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 7,
+      "id": "885c968aec20"
+    },
+    {
+      "reciterName": "Zaki Daghistani",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "4625359bde33"
+    },
+    {
+      "reciterName": "أحمد الحذيفي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 110,
+      "id": "b013af071760"
+    },
+    {
+      "reciterName": "أحمد الحواشي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "3025a998228f"
+    },
+    {
+      "reciterName": "أحمد السويلم",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "9b27e1253c9e"
+    },
+    {
+      "reciterName": "أحمد الطرابلسي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "5a3983505392"
+    },
+    {
+      "reciterName": "أحمد النفيس",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "247791e971a8"
+    },
+    {
+      "reciterName": "أحمد بن علي العجمي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "851845a1ffca"
+    },
+    {
+      "reciterName": "أحمد خليل شاهين",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "57b76559ee1b"
+    },
+    {
+      "reciterName": "أحمد ديبان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 11,
+      "id": "a6c4d0228268"
+    },
+    {
+      "reciterName": "أحمد سعود",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 30,
+      "id": "a5caf23e6c2c"
+    },
+    {
+      "reciterName": "أحمد صابر",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "0ba47a6c37c2"
+    },
+    {
+      "reciterName": "أحمد طالب بن حميد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 107,
+      "id": "d645f682d933"
+    },
+    {
+      "reciterName": "أحمد عامر",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "791325f844f1"
+    },
+    {
+      "reciterName": "أحمد عيسى المعصراوي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 64,
+      "id": "f839dc07e323"
+    },
+    {
+      "reciterName": "أحمد نعينع",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "29e0a8a124f2"
+    },
+    {
+      "reciterName": "أخيل عبدالحي روا",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 4,
+      "id": "0eafc698dbce"
+    },
+    {
+      "reciterName": "أستاذ زامري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 7,
+      "id": "60010330171b"
+    },
+    {
+      "reciterName": "أكرم العلاقمي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "d1c598a9d65e"
+    },
+    {
+      "reciterName": "أنس العمادي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "1c49316a6c12"
+    },
+    {
+      "reciterName": "إبراهيم الأخضر",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "2ded662b9bd9"
+    },
+    {
+      "reciterName": "إبراهيم الجبرين",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 107,
+      "id": "93710bbd19a4"
+    },
+    {
+      "reciterName": "إبراهيم الجرمي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "b6113e4050b3"
+    },
+    {
+      "reciterName": "إبراهيم الدوسري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "dcc262f7848a"
+    },
+    {
+      "reciterName": "إبراهيم السعدان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 50,
+      "id": "e2f17e938d0d"
+    },
+    {
+      "reciterName": "إبراهيم الشهري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "1f9b567ebf3a"
+    },
+    {
+      "reciterName": "إبراهيم العسيري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "698e5379caa6"
+    },
+    {
+      "reciterName": "إدريس أبكر",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "ed347b3adb77"
+    },
+    {
+      "reciterName": "إسلام صبحي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 109,
+      "id": "fd1aa4adbfd2"
+    },
+    {
+      "reciterName": "الزين محمد أحمد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "83ef5dadf084"
+    },
+    {
+      "reciterName": "العشري عمران",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 113,
+      "id": "d40dc242cb45"
+    },
+    {
+      "reciterName": "الوليد الشمسان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 71,
+      "id": "9addcada721c"
+    },
+    {
+      "reciterName": "بدر التركي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "ee13d56fd004"
+    },
+    {
+      "reciterName": "بندر بليله",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "1a1a23db8b1a"
+    },
+    {
+      "reciterName": "بيشه وا قادر الكردي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "ab87f1e8d91b"
+    },
+    {
+      "reciterName": "توفيق الصايغ",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "a69fc195384c"
+    },
+    {
+      "reciterName": "جمال الدين الزيلعي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 8,
+      "id": "da0651a5607b"
+    },
+    {
+      "reciterName": "جمال شاكر عبدالله",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "63b46c8cf18c"
+    },
+    {
+      "reciterName": "جمعان العصيمي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "2a8c81174288"
+    },
+    {
+      "reciterName": "جنيد آدم عبدالله",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "d9437ab449a1"
+    },
+    {
+      "reciterName": "حاتم فريد الواعر",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "fe5fa2097a4b"
+    },
+    {
+      "reciterName": "حسن الدغريري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "510969a78116"
+    },
+    {
+      "reciterName": "حسن صالح",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "eec86916470d"
+    },
+    {
+      "reciterName": "حسين آل الشيخ",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 59,
+      "id": "4c8fb5d30251"
+    },
+    {
+      "reciterName": "حمد الدغريري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 88,
+      "id": "3283e0ad7af3"
+    },
+    {
+      "reciterName": "خالد الجليل",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "545c4772df3e"
+    },
+    {
+      "reciterName": "خالد الزيادي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "906af4111594"
+    },
+    {
+      "reciterName": "خالد الشارخ",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 64,
+      "id": "adaf5a948954"
+    },
+    {
+      "reciterName": "خالد الشريمي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 73,
+      "id": "0d7358926c3c"
+    },
+    {
+      "reciterName": "خالد الغامدي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 102,
+      "id": "a54eadce9aa7"
+    },
+    {
+      "reciterName": "خالد القحطاني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "06760e26b221"
+    },
+    {
+      "reciterName": "خالد المهنا",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "f597386bbfb3"
+    },
+    {
+      "reciterName": "خالد الوهيبي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 25,
+      "id": "87aa2c816f13"
+    },
+    {
+      "reciterName": "خالد عبدالكافي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "afbae8e8c422"
+    },
+    {
+      "reciterName": "خالد كريم محمدي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "9f19a0d142ca"
+    },
+    {
+      "reciterName": "خليفة الطنيجي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "84dc8179c521"
+    },
+    {
+      "reciterName": "داود حمزة",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "0f9d863d79bd"
+    },
+    {
+      "reciterName": "رامي الدعيس",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "69be6f497551"
+    },
+    {
+      "reciterName": "رشيد بلعالية",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 5,
+      "id": "294f523fb12b"
+    },
+    {
+      "reciterName": "رضية عبدالرحمن",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 4,
+      "id": "2e561d9cce35"
+    },
+    {
+      "reciterName": "رعد محمد الكردي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "e3dcb7eb2b76"
+    },
+    {
+      "reciterName": "رقية سولونق",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 1,
+      "id": "7ec1717d1de5"
+    },
+    {
+      "reciterName": "رمضان شكور",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 65,
+      "id": "78cefaaa88d9"
+    },
+    {
+      "reciterName": "زكريا حمامة",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 7,
+      "id": "db21636782c2"
+    },
+    {
+      "reciterName": "زكي داغستاني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "073e3ac249dd"
+    },
+    {
+      "reciterName": "سابينة مامات",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 4,
+      "id": "d95187a9876a"
+    },
+    {
+      "reciterName": "سامي الحسن",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 28,
+      "id": "e0d27781e25c"
+    },
+    {
+      "reciterName": "سامي الدوسري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 53,
+      "id": "1b9c6a245a13"
+    },
+    {
+      "reciterName": "سعد الغامدي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "0b05a0ede16e"
+    },
+    {
+      "reciterName": "سعد المقرن",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "93ac826dfe16"
+    },
+    {
+      "reciterName": "سعود الشريم",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "f9aea2bf7c6e"
+    },
+    {
+      "reciterName": "سلمان الصديق",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "f194fdaf19b0"
+    },
+    {
+      "reciterName": "سلمان العتيبي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 75,
+      "id": "09be05536984"
+    },
+    {
+      "reciterName": "سهل ياسين",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "a5f0c32518e1"
+    },
+    {
+      "reciterName": "سيد أحمد هاشمي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "3c4e920d6504"
+    },
+    {
+      "reciterName": "سيد رمضان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "614e47872dd2"
+    },
+    {
+      "reciterName": "سيدين عبدالرحمن",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 4,
+      "id": "e0163adb8d2f"
+    },
+    {
+      "reciterName": "شعبان الصياد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 65,
+      "id": "2f4d2caa2e39"
+    },
+    {
+      "reciterName": "شيخ أبو بكر الشاطري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "775226c38536"
+    },
+    {
+      "reciterName": "شيرزاد عبدالرحمن طاهر",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "36993cbfdbf7"
+    },
+    {
+      "reciterName": "صابر عبدالحكم",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "7d578b9c9a4f"
+    },
+    {
+      "reciterName": "صالح آل طالب",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 32,
+      "id": "39ee6ad4d866"
+    },
+    {
+      "reciterName": "صالح الشمراني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "0a52cbb6e76b"
+    },
+    {
+      "reciterName": "صالح الصاهود",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "02a3a932cea1"
+    },
+    {
+      "reciterName": "صالح القريشي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "33e14033050c"
+    },
+    {
+      "reciterName": "صالح الهبدان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "317b38cffefc"
+    },
+    {
+      "reciterName": "صديق المنشاوي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "curated_bridge",
+      "tracksCount": 114,
+      "id": "4d19aed2aaff"
+    },
+    {
+      "reciterName": "صلاح البدير",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "98d7d93b518f"
+    },
+    {
+      "reciterName": "صلاح الهاشم",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "c947add14b08"
+    },
+    {
+      "reciterName": "صلاح بو خاطر",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "aa4621149de6"
+    },
+    {
+      "reciterName": "صلاح مصلي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 49,
+      "id": "1d5893f91e2b"
+    },
+    {
+      "reciterName": "عادل الكلباني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "cd21c21944e2"
+    },
+    {
+      "reciterName": "عادل ريان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "0b83bcaeea6e"
+    },
+    {
+      "reciterName": "عاصم اللحیدان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "c47101cb3ea9"
+    },
+    {
+      "reciterName": "عبدالإله بن عون",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "5ca5f5d66ea4"
+    },
+    {
+      "reciterName": "عبدالبارئ الثبيتي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "bf5607ab1710"
+    },
+    {
+      "reciterName": "عبدالبارئ محمد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "a24568a3c720"
+    },
+    {
+      "reciterName": "عبدالباسط عبدالصمد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "07542065ec6f"
+    },
+    {
+      "reciterName": "عبدالبديع غيلان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "672c4da265a1"
+    },
+    {
+      "reciterName": "عبدالرحمن السديس",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "e806ecef0f23"
+    },
+    {
+      "reciterName": "عبدالرحمن السويّد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 113,
+      "id": "f335e7833108"
+    },
+    {
+      "reciterName": "عبدالرحمن الشحات",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "86b2a4764969"
+    },
+    {
+      "reciterName": "عبدالرحمن العوسي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "f95869200563"
+    },
+    {
+      "reciterName": "عبدالرحمن الماجد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "042fe2f13381"
+    },
+    {
+      "reciterName": "عبدالرحمن بن عبدالرزاق البدر",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "dd1c82367d6b"
+    },
+    {
+      "reciterName": "عبدالرشيد صوفي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "7d053967e9cf"
+    },
+    {
+      "reciterName": "عبدالعزيز الأحمد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "6441858a692f"
+    },
+    {
+      "reciterName": "عبدالعزيز التركي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "14a0a0328b89"
+    },
+    {
+      "reciterName": "عبدالعزيز الزهراني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "0b1e76425d61"
+    },
+    {
+      "reciterName": "عبدالعزيز العسيري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 72,
+      "id": "a70543751e1b"
+    },
+    {
+      "reciterName": "عبدالغني عبدالله",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 13,
+      "id": "05fbf50813cd"
+    },
+    {
+      "reciterName": "عبدالكريم الحازمي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "664306c6e095"
+    },
+    {
+      "reciterName": "عبدالله البريمي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 69,
+      "id": "75955ac25e00"
+    },
+    {
+      "reciterName": "عبدالله البعيجان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "7ddf0a290958"
+    },
+    {
+      "reciterName": "عبدالله الخلف",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "619b7d72e0c3"
+    },
+    {
+      "reciterName": "عبدالله القرافي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "1f17d22f0228"
+    },
+    {
+      "reciterName": "عبدالله الكندري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "15b59863122a"
+    },
+    {
+      "reciterName": "عبدالله المشعل",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 11,
+      "id": "65ef1d187b56"
+    },
+    {
+      "reciterName": "عبدالله المطرود",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "512a232a14d5"
+    },
+    {
+      "reciterName": "عبدالله الموسى",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "ed589bcd6e8b"
+    },
+    {
+      "reciterName": "عبدالله بخاري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 79,
+      "id": "ecb3ffb86b61"
+    },
+    {
+      "reciterName": "عبدالله بصفر",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "28094b6645ca"
+    },
+    {
+      "reciterName": "عبدالله خياط",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "19eb2b565588"
+    },
+    {
+      "reciterName": "عبدالله عبدل",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "6b272d267bc3"
+    },
+    {
+      "reciterName": "عبدالله عواد الجهني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "67e911add082"
+    },
+    {
+      "reciterName": "عبدالله غيلان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "bf8c0f1e5518"
+    },
+    {
+      "reciterName": "عبدالله فهمي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 4,
+      "id": "9bbc2ddf4d19"
+    },
+    {
+      "reciterName": "عبدالله كامل",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "cd246b867ddf"
+    },
+    {
+      "reciterName": "عبدالمجيد الأركاني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 49,
+      "id": "bb3c231a6f43"
+    },
+    {
+      "reciterName": "عبدالمحسن الحارثي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "cd0c507d9260"
+    },
+    {
+      "reciterName": "عبدالمحسن العبيكان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "bbba2e5431d2"
+    },
+    {
+      "reciterName": "عبدالمحسن العسكر",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 4,
+      "id": "500517483707"
+    },
+    {
+      "reciterName": "عبدالمحسن القاسم",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "c1df66bcebdf"
+    },
+    {
+      "reciterName": "عبدالملك العسكر",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 7,
+      "id": "568dfadb44b5"
+    },
+    {
+      "reciterName": "عبدالهادي أحمد كناكري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "5a37d429fcf6"
+    },
+    {
+      "reciterName": "عبدالودود حنيف",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "6a98e2730d77"
+    },
+    {
+      "reciterName": "عبدالولي الأركاني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "5fa13c3e81c0"
+    },
+    {
+      "reciterName": "عثمان الأنصاري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 76,
+      "id": "37ea6d3ded33"
+    },
+    {
+      "reciterName": "علي أبو هاشم",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 14,
+      "id": "f0d537fca43d"
+    },
+    {
+      "reciterName": "علي بن عبدالرحمن الحذيفي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "6ebe41e43841"
+    },
+    {
+      "reciterName": "علي جابر",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "601ebec84c12"
+    },
+    {
+      "reciterName": "علي حجاج السويسي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "5002627caed4"
+    },
+    {
+      "reciterName": "عليجان قوري حمدان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "09fb124004ce"
+    },
+    {
+      "reciterName": "عماد زهير حافظ",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "6bcb33ff6b53"
+    },
+    {
+      "reciterName": "عمر الدريويز",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "74c3f479a4a0"
+    },
+    {
+      "reciterName": "عيسى عمر سناكو",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "e25882d286ce"
+    },
+    {
+      "reciterName": "فؤاد الخامري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "ee34033c422c"
+    },
+    {
+      "reciterName": "فارس عباد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "da12fa2171c6"
+    },
+    {
+      "reciterName": "فهد العتيبي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 8,
+      "id": "6241c7e02308"
+    },
+    {
+      "reciterName": "فهد الكندري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 77,
+      "id": "1499e6300422"
+    },
+    {
+      "reciterName": "فواز الكعبي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 49,
+      "id": "d410573c6953"
+    },
+    {
+      "reciterName": "فيصل الهاجري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "e81eb40304f3"
+    },
+    {
+      "reciterName": "لافي العوني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 84,
+      "id": "2abc997d6353"
+    },
+    {
+      "reciterName": "ماجد الزامل",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "ce376bde13d0"
+    },
+    {
+      "reciterName": "ماجد العنزي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 113,
+      "id": "54c93c931b36"
+    },
+    {
+      "reciterName": "مال الله عبدالرحمن الجابر",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "47c5a5978387"
+    },
+    {
+      "reciterName": "ماهر المعيقلي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "311d5aafebcd"
+    },
+    {
+      "reciterName": "ماهر شخاشيرو",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "7f748272f497"
+    },
+    {
+      "reciterName": "محمد أيوب",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "e91213f9fe16"
+    },
+    {
+      "reciterName": "محمد البخيت",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "f216dfe9268c"
+    },
+    {
+      "reciterName": "محمد البراك",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 63,
+      "id": "a31bf7c0edcc"
+    },
+    {
+      "reciterName": "محمد الحافظ",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 3,
+      "id": "a808e5e879a8"
+    },
+    {
+      "reciterName": "محمد الزبيدي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "8b36a5f12ce1"
+    },
+    {
+      "reciterName": "محمد الطبلاوي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "2a644c5a315c"
+    },
+    {
+      "reciterName": "محمد الفقيه",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "f668afdd06a0"
+    },
+    {
+      "reciterName": "محمد اللحيدان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "b7b4556f1b13"
+    },
+    {
+      "reciterName": "محمد المحيسني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "25c7a63b049f"
+    },
+    {
+      "reciterName": "محمد المنشد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 110,
+      "id": "63ccd5dea74d"
+    },
+    {
+      "reciterName": "محمد برهجي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "4d2728cc24b9"
+    },
+    {
+      "reciterName": "محمد جبريل",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "93bd32960c69"
+    },
+    {
+      "reciterName": "محمد حفص علي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 5,
+      "id": "b22618681543"
+    },
+    {
+      "reciterName": "محمد خليل القارئ",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "034c98a378b3"
+    },
+    {
+      "reciterName": "محمد خير النور",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 4,
+      "id": "0268fe27d293"
+    },
+    {
+      "reciterName": "محمد ديبيروف",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 24,
+      "id": "1c286524d639"
+    },
+    {
+      "reciterName": "محمد رشاد الشريف",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "76b3f1071670"
+    },
+    {
+      "reciterName": "محمد رفعت",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 31,
+      "id": "4517e77f0084"
+    },
+    {
+      "reciterName": "محمد صالح عالم شاه",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "67a5e558a460"
+    },
+    {
+      "reciterName": "محمد صديق المنشاوي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "curated_bridge",
+      "tracksCount": 114,
+      "id": "64742ef2aaac"
+    },
+    {
+      "reciterName": "محمد عبدالكريم",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "68c07e75f72d"
+    },
+    {
+      "reciterName": "محمد عثمان خان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "132d44cfaf3f"
+    },
+    {
+      "reciterName": "محمود الرفاعي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "13270cb3c179"
+    },
+    {
+      "reciterName": "محمود حرفوش",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "ea85ea7a4d0d"
+    },
+    {
+      "reciterName": "محمود خليل الحصري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "05d906d49b47"
+    },
+    {
+      "reciterName": "محمود عبدالحكم",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "8ecfd815026b"
+    },
+    {
+      "reciterName": "محمود علي البنا",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "fe7dda23c606"
+    },
+    {
+      "reciterName": "مختار الحاج",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "5b7d03298ca3"
+    },
+    {
+      "reciterName": "مشاري العفاسي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "9d3cffcbe87d"
+    },
+    {
+      "reciterName": "مصطفى إسماعيل",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "3b5b5d8068bc"
+    },
+    {
+      "reciterName": "مصطفى اللاهوني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "69ec892b6296"
+    },
+    {
+      "reciterName": "مصطفى رعد العزاوي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "385bf1d591ba"
+    },
+    {
+      "reciterName": "معمر الأندونيسي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 8,
+      "id": "b92b897cffb6"
+    },
+    {
+      "reciterName": "معيض الحارثي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "085aa15ca149"
+    },
+    {
+      "reciterName": "مفتاح السلطني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "06738e947869"
+    },
+    {
+      "reciterName": "منصور السالمي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "f66cac0e4455"
+    },
+    {
+      "reciterName": "موسى بلال",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "ab186eb1c24c"
+    },
+    {
+      "reciterName": "ناصر العبيد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 67,
+      "id": "e0e8a4417439"
+    },
+    {
+      "reciterName": "ناصر العصفور",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "028360abe02a"
+    },
+    {
+      "reciterName": "ناصر القطامي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "fb508fb154e5"
+    },
+    {
+      "reciterName": "ناصر الماجد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "fab949bb2e82"
+    },
+    {
+      "reciterName": "نبيل الرفاعي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "aa98bfb63f07"
+    },
+    {
+      "reciterName": "نذير المالكي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "cdbd0ee469a9"
+    },
+    {
+      "reciterName": "نعمة الحسان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "cc0b7b1ce4f9"
+    },
+    {
+      "reciterName": "هارون بقائي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 51,
+      "id": "42c0c3b5357d"
+    },
+    {
+      "reciterName": "هاشم أبو دلال",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "662e140edc90"
+    },
+    {
+      "reciterName": "هاني الرفاعي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "cbe185f77020"
+    },
+    {
+      "reciterName": "هزاع البلوشي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 91,
+      "id": "fc119fb7e7ff"
+    },
+    {
+      "reciterName": "هيثم الجدعاني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 101,
+      "id": "cebd851b7f8c"
+    },
+    {
+      "reciterName": "هيثم الدخين",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "1b763d12a763"
+    },
+    {
+      "reciterName": "واصل المذن",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 9,
+      "id": "40b3ef8304e5"
+    },
+    {
+      "reciterName": "وديع اليمني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "be0a3629aa7f"
+    },
+    {
+      "reciterName": "وشيار حيدر اربيلي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 2,
+      "id": "07ff7b274733"
+    },
+    {
+      "reciterName": "وليد الدليمي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 58,
+      "id": "4150ac91d291"
+    },
+    {
+      "reciterName": "ياسر الدوسري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "57f228b490bf"
+    },
+    {
+      "reciterName": "ياسر الفيلكاوي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 87,
+      "id": "94fc96596f72"
+    },
+    {
+      "reciterName": "ياسر القرشي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "f23d314a8ca7"
+    },
+    {
+      "reciterName": "ياسر المزروعي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "61ccf27caf0e"
+    },
+    {
+      "reciterName": "ياسر سلامة",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "be41be38dc4a"
+    },
+    {
+      "reciterName": "يحيى حوا",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "2a5f396f1579"
+    },
+    {
+      "reciterName": "يوسف الدغوش",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 26,
+      "id": "84f21a31631d"
+    },
+    {
+      "reciterName": "يوسف الشويعي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "1f46d6576673"
+    },
+    {
+      "reciterName": "يوسف العيدروس",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "00cd0dd465e1"
+    },
+    {
+      "reciterName": "يوسف بن نوح أحمد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "066c091c3bf9"
+    },
+    {
+      "reciterName": "أيمن رشدي سويد",
+      "riwayah": "حفص عن عاصم",
+      "style": "معلم",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "c0cfb8b05956"
+    },
+    {
+      "reciterName": "الحسيني العزازي",
+      "riwayah": "حفص عن عاصم",
+      "style": "معلم",
+      "source": "mp3quran_ar",
+      "tracksCount": 57,
+      "id": "436c1779f13c"
+    },
+    {
+      "reciterName": "صابر عبدالحكم",
+      "riwayah": "حفص عن عاصم",
+      "style": "معلم",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "2ecc01898616"
+    },
+    {
+      "reciterName": "عبدالبارئ محمد",
+      "riwayah": "حفص عن عاصم",
+      "style": "معلم",
+      "source": "mp3quran_ar",
+      "tracksCount": 91,
+      "id": "a40b5d7c423f"
+    },
+    {
+      "reciterName": "عبدالله الموسى",
+      "riwayah": "حفص عن عاصم",
+      "style": "معلم",
+      "source": "mp3quran_ar",
+      "tracksCount": 38,
+      "id": "e3ee63572215"
+    },
+    {
+      "reciterName": "ماهر المعيقلي",
+      "riwayah": "حفص عن عاصم",
+      "style": "معلم",
+      "source": "mp3quran_ar",
+      "tracksCount": 38,
+      "id": "595b70f53115"
+    },
+    {
+      "reciterName": "محمد صديق المنشاوي",
+      "riwayah": "حفص عن عاصم",
+      "style": "معلم",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "5729bcafbe11"
+    }
+  ]
+}

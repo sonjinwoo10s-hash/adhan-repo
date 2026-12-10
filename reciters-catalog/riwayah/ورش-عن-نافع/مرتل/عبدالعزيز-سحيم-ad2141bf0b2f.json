@@ -1,0 +1,106 @@
+{
+  "reciterName": "عبدالعزيز سحيم",
+  "riwayah": "ورش عن نافع",
+  "style": "مرتل",
+  "source": "mp3quran_ar",
+  "tracksCount": 16,
+  "tracks": [
+    {
+      "surahNumber": 1,
+      "surahName": "الفاتحة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdelaziz-sheim/r1/001.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 18,
+      "surahName": "الكهف",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdelaziz-sheim/r1/018.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 19,
+      "surahName": "مريم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdelaziz-sheim/r1/019.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 31,
+      "surahName": "لقمان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdelaziz-sheim/r1/031.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 49,
+      "surahName": "الحجرات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdelaziz-sheim/r1/049.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 50,
+      "surahName": "ق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdelaziz-sheim/r1/050.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 51,
+      "surahName": "الذاريات",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdelaziz-sheim/r1/051.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 55,
+      "surahName": "الرحمن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdelaziz-sheim/r1/055.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 56,
+      "surahName": "الواقعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdelaziz-sheim/r1/056.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 66,
+      "surahName": "التحريم",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdelaziz-sheim/r1/066.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 67,
+      "surahName": "الملك",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdelaziz-sheim/r1/067.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 72,
+      "surahName": "الجن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdelaziz-sheim/r1/072.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 75,
+      "surahName": "القيامة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdelaziz-sheim/r1/075.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 87,
+      "surahName": "الأعلى",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdelaziz-sheim/r1/087.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 89,
+      "surahName": "الفجر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdelaziz-sheim/r1/089.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 112,
+      "surahName": "الإخلاص",
+      "audioUrl": "https://cdn.mp3quran.net/audio/abdelaziz-sheim/r1/112.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "ad2141bf0b2f"
+}

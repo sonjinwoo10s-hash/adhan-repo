@@ -1,0 +1,278 @@
+{
+  "riwayah": "ورش عن نافع",
+  "count": 34,
+  "reciters": [
+    {
+      "reciterName": "Abdelaziz sheim",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 16,
+      "id": "d741051cbb1c"
+    },
+    {
+      "reciterName": "Abdelmoujib Benkirane",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "4e42aae3c5b0"
+    },
+    {
+      "reciterName": "Abdulbasit Abdulsamad",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "5244e8d80fe6"
+    },
+    {
+      "reciterName": "Ahmad Deban",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "2b17f2019d23"
+    },
+    {
+      "reciterName": "Al-Qaria Yassen",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "6bc5245dbfbd"
+    },
+    {
+      "reciterName": "Aloyoon Al-Koshi",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "b8a566bcbba6"
+    },
+    {
+      "reciterName": "Hicham Lharraz",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 113,
+      "id": "5971ba1557de"
+    },
+    {
+      "reciterName": "Ibrahim Aldosari",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "3bdb80d0c187"
+    },
+    {
+      "reciterName": "Mahmoud Khalil Al-Hussary",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "ecefaec343b8"
+    },
+    {
+      "reciterName": "Mohammad Abdullkarem",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "275cbe537fb1"
+    },
+    {
+      "reciterName": "Mohammad Al-Airawy",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 111,
+      "id": "14bc6dba954e"
+    },
+    {
+      "reciterName": "Mohammad Saayed",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "3201b3ccddbc"
+    },
+    {
+      "reciterName": "Mustapha Gharbi",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "d615db125e88"
+    },
+    {
+      "reciterName": "Omar Al-Qazabri",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "94b545e8e01c"
+    },
+    {
+      "reciterName": "Rachid Belalya",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 114,
+      "id": "97bee2bedca0"
+    },
+    {
+      "reciterName": "Rasheed Ifrad",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 50,
+      "id": "70e8b0d0df5a"
+    },
+    {
+      "reciterName": "Younes Souilass",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_en",
+      "tracksCount": 65,
+      "id": "aa838c94e979"
+    },
+    {
+      "reciterName": "أحمد ديبان",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "bebe425f3f69"
+    },
+    {
+      "reciterName": "إبراهيم الدوسري",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "370e4ee5d1c8"
+    },
+    {
+      "reciterName": "العيون الكوشي",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "0e8534ed2ef2"
+    },
+    {
+      "reciterName": "القارئ ياسين",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "32f7bc062ad6"
+    },
+    {
+      "reciterName": "رشيد إفراد",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 50,
+      "id": "aea0a8385c78"
+    },
+    {
+      "reciterName": "رشيد بلعالية",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "b3c2a06ec366"
+    },
+    {
+      "reciterName": "عبد المجيب بنكيران",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "83abfc48aeb5"
+    },
+    {
+      "reciterName": "عبدالباسط عبدالصمد",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "ba213535ef41"
+    },
+    {
+      "reciterName": "عبدالعزيز سحيم",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 16,
+      "id": "ad2141bf0b2f"
+    },
+    {
+      "reciterName": "عمر القزابري",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "50fba9c593c0"
+    },
+    {
+      "reciterName": "محمد الأيراوي",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 111,
+      "id": "45e90d1e7fdc"
+    },
+    {
+      "reciterName": "محمد سايد",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "2536c7cf8495"
+    },
+    {
+      "reciterName": "محمد عبدالكريم",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "344c274e4de8"
+    },
+    {
+      "reciterName": "محمود خليل الحصري",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "4e588984d129"
+    },
+    {
+      "reciterName": "مصطفى غربي",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "8cbec468ae9c"
+    },
+    {
+      "reciterName": "هشام الهراز",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 113,
+      "id": "a3df9a5ea27d"
+    },
+    {
+      "reciterName": "يونس اسويلص",
+      "riwayah": "ورش عن نافع",
+      "style": "مرتل",
+      "source": "mp3quran_ar",
+      "tracksCount": 65,
+      "id": "2d19f8bd8e64"
+    }
+  ]
+}

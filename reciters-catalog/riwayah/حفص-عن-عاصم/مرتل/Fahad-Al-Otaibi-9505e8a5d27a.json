@@ -1,0 +1,58 @@
+{
+  "reciterName": "Fahad Al-Otaibi",
+  "riwayah": "حفص عن عاصم",
+  "style": "مرتل",
+  "source": "mp3quran_en",
+  "tracksCount": 8,
+  "tracks": [
+    {
+      "surahNumber": 50,
+      "surahName": "ق",
+      "audioUrl": "https://cdn.mp3quran.net/audio/fahad-otaibi/r1/050.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 56,
+      "surahName": "الواقعة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/fahad-otaibi/r1/056.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 69,
+      "surahName": "الحاقة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/fahad-otaibi/r1/069.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 72,
+      "surahName": "الجن",
+      "audioUrl": "https://cdn.mp3quran.net/audio/fahad-otaibi/r1/072.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 73,
+      "surahName": "المزمل",
+      "audioUrl": "https://cdn.mp3quran.net/audio/fahad-otaibi/r1/073.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 74,
+      "surahName": "المدثر",
+      "audioUrl": "https://cdn.mp3quran.net/audio/fahad-otaibi/r1/074.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 75,
+      "surahName": "القيامة",
+      "audioUrl": "https://cdn.mp3quran.net/audio/fahad-otaibi/r1/075.mp3",
+      "chorus": false
+    },
+    {
+      "surahNumber": 76,
+      "surahName": "الإنسان",
+      "audioUrl": "https://cdn.mp3quran.net/audio/fahad-otaibi/r1/076.mp3",
+      "chorus": false
+    }
+  ],
+  "id": "9505e8a5d27a"
+}

@@ -1,0 +1,62 @@
+{
+  "style": "معلم",
+  "count": 7,
+  "reciters": [
+    {
+      "reciterName": "أيمن رشدي سويد",
+      "riwayah": "حفص عن عاصم",
+      "style": "معلم",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "c0cfb8b05956"
+    },
+    {
+      "reciterName": "الحسيني العزازي",
+      "riwayah": "حفص عن عاصم",
+      "style": "معلم",
+      "source": "mp3quran_ar",
+      "tracksCount": 57,
+      "id": "436c1779f13c"
+    },
+    {
+      "reciterName": "صابر عبدالحكم",
+      "riwayah": "حفص عن عاصم",
+      "style": "معلم",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "2ecc01898616"
+    },
+    {
+      "reciterName": "عبدالبارئ محمد",
+      "riwayah": "حفص عن عاصم",
+      "style": "معلم",
+      "source": "mp3quran_ar",
+      "tracksCount": 91,
+      "id": "a40b5d7c423f"
+    },
+    {
+      "reciterName": "عبدالله الموسى",
+      "riwayah": "حفص عن عاصم",
+      "style": "معلم",
+      "source": "mp3quran_ar",
+      "tracksCount": 38,
+      "id": "e3ee63572215"
+    },
+    {
+      "reciterName": "ماهر المعيقلي",
+      "riwayah": "حفص عن عاصم",
+      "style": "معلم",
+      "source": "mp3quran_ar",
+      "tracksCount": 38,
+      "id": "595b70f53115"
+    },
+    {
+      "reciterName": "محمد صديق المنشاوي",
+      "riwayah": "حفص عن عاصم",
+      "style": "معلم",
+      "source": "mp3quran_ar",
+      "tracksCount": 114,
+      "id": "5729bcafbe11"
+    }
+  ]
+}
