@@ -1,39 +1,8 @@
 {
-  "solvedAt": "2026-12-10T08:58:51.504870+00:00",
-  "fixedCount": 5,
+  "solvedAt": "2026-12-10T08:59:22.668794+00:00",
+  "fixedCount": 0,
   "flaggedCount": 108,
-  "fixed": [
-    {
-      "reciterName": "عبد الباسط عبد الصمد (مجوَّد)",
-      "riwayah": "حفص عن عاصم",
-      "style": "مجود",
-      "newSurah1Url": "https://server7.mp3quran.net/basit/001.mp3"
-    },
-    {
-      "reciterName": "أبو بكر الشاطري",
-      "riwayah": "حفص عن عاصم",
-      "style": "مرتل",
-      "newSurah1Url": "https://server11.mp3quran.net/shatri/001.mp3"
-    },
-    {
-      "reciterName": "عبد الباسط عبد الصمد المرتل",
-      "riwayah": "حفص عن عاصم",
-      "style": "مرتل",
-      "newSurah1Url": "https://server7.mp3quran.net/basit/001.mp3"
-    },
-    {
-      "reciterName": "عبد الباسط عبد الصمد (مرتَّل)",
-      "riwayah": "حفص عن عاصم",
-      "style": "مرتل",
-      "newSurah1Url": "https://server7.mp3quran.net/basit/001.mp3"
-    },
-    {
-      "reciterName": "مشاري راشد العفاسي",
-      "riwayah": "حفص عن عاصم",
-      "style": "مرتل",
-      "newSurah1Url": "https://server8.mp3quran.net/afs/001.mp3"
-    }
-  ],
+  "fixed": [],
   "flagged": [
     {
       "reciterName": "عبد الرشيد صوفي (الدوري عن أبي عمرو)",
