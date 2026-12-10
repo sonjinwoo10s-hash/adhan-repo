@@ -1,0 +1,550 @@
+{
+  "cleanedAt": "2026-12-10T09:00:27.444110+00:00",
+  "linkedFromMp3QuranCount": 11,
+  "removedBlockedOrTranslationCount": 97,
+  "finalTotalEntries": 574,
+  "linked": [
+    {
+      "reciterName": "محمد صديق المنشاوي (مجوَّد)",
+      "server": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4",
+      "tracksCount": 114
+    },
+    {
+      "reciterName": "الحسيني العزازي",
+      "server": "https://cdn.mp3quran.net/audio/husayni-azazi/r1",
+      "tracksCount": 57
+    },
+    {
+      "reciterName": "الحسيني العزازي (مع الأطفال)",
+      "server": "https://cdn.mp3quran.net/audio/husayni-azazi/r1",
+      "tracksCount": 57
+    },
+    {
+      "reciterName": "العبيكان",
+      "server": "https://cdn.mp3quran.net/audio/abdulmohsen-obaikan/r1",
+      "tracksCount": 114
+    },
+    {
+      "reciterName": "العيون الكوشي",
+      "server": "https://cdn.mp3quran.net/audio/laayoun-kouchi/r1",
+      "tracksCount": 114
+    },
+    {
+      "reciterName": "الفاتح محمد الزبير",
+      "server": "https://cdn.mp3quran.net/audio/fateh-zubair/r1",
+      "tracksCount": 114
+    },
+    {
+      "reciterName": "بنكيران",
+      "server": "https://cdn.mp3quran.net/audio/abdelmoujib-benkirane/r1",
+      "tracksCount": 114
+    },
+    {
+      "reciterName": "حاتم فريد",
+      "server": "https://cdn.mp3quran.net/audio/hatem-waer/r1",
+      "tracksCount": 114
+    },
+    {
+      "reciterName": "عمر القزابري",
+      "server": "https://cdn.mp3quran.net/audio/omar-kazabri/r1",
+      "tracksCount": 114
+    },
+    {
+      "reciterName": "محمود الشيمي",
+      "server": "https://cdn.mp3quran.net/audio/mahmoud-sheimy/r1",
+      "tracksCount": 114
+    },
+    {
+      "reciterName": "مصطفى غربي",
+      "server": "https://server15.mp3quran.net/m-gharbi/Rewayat-Warsh-A-n-Nafi",
+      "tracksCount": 114
+    }
+  ],
+  "removed": [
+    {
+      "reciterName": "عبد الرشيد صوفي (الدوري عن أبي عمرو)",
+      "file": "riwayah/الدوري-عن-أبي-عمرو/مرتل/عبد-الرشيد-صوفي-الدوري-عن-أبي-عمرو-0a13e73e7fa4.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdurrasheedsufiaddoorianabiamr/1.mp3"
+    },
+    {
+      "reciterName": "عبد الرشيد صوفي (السوسي)",
+      "file": "riwayah/السوسي-عن-أبي-عمرو/مرتل/عبد-الرشيد-صوفي-السوسي-7879d087284c.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdurrasheedsufisoosi/1.mp3"
+    },
+    {
+      "reciterName": "Diyanet Vakfı",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Diyanet-Vakfı-7bd3552c3098.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/tr.vakfi-audio/1.mp3"
+    },
+    {
+      "reciterName": "Hashim Tin Myint",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Hashim-Tin-Myint-68a63ccdea92.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/my.hashimtinmyint/1.mp3"
+    },
+    {
+      "reciterName": "Ibrahim Walk",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Ibrahim-Walk-61c31b959f62.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/en.walk/1.mp3"
+    },
+    {
+      "reciterName": "Mishary Rashid Alafasy with Saheeh International translation (Ibrahim Walk)",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Mishary-Rashid-Alafasy-with-Saheeh-International-translation-Ibrahim-Walk-e7d4edd488b0.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/en.misharyrashidalafasyenglishtranslationsaheehibrahimwalk/1.mp3"
+    },
+    {
+      "reciterName": "Muhammad Ayyub with Muhsin Khan translation (Mikaal Waters)",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Muhammad-Ayyub-with-Muhsin-Khan-translation-Mikaal-Waters-aa7baed817e5.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/en.muhammadayyubenglishtranslationmuhsinkhanmikaalwaters/1.mp3"
+    },
+    {
+      "reciterName": "Sudais & Shuraym with Pickthall translation (Aslam Athar)",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Sudais-Shuraym-with-Pickthall-translation-Aslam-Athar-9773723ca507.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/en.sudaisandshuraymenglishtranslationpickthallaslamathar/1.mp3"
+    },
+    {
+      "reciterName": "Youssouf Leclerc",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Youssouf-Leclerc-4c86db39bb44.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/fr.leclerc/1.mp3"
+    },
+    {
+      "reciterName": "ar.oimaoqataris",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/aroimaoqataris-8e056ad2a253.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.oimaoqataris/1.mp3"
+    },
+    {
+      "reciterName": "Мухаммад Содик",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Мухаммад-Содик-e59f9f2f6a10.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/uz.sodik-audio/1.mp3"
+    },
+    {
+      "reciterName": "Эльмир Кулиев (1MuslimApp)",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Эльмир-Кулиев-1MuslimApp-53c6b38ebc2e.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ru.kuliev-audio/1.mp3"
+    },
+    {
+      "reciterName": "Эльмир Кулиев 2 (1MuslimApp)",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Эльмир-Кулиев-2-1MuslimApp-dbf3a71d97dd.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ru.kuliev-audio-2/1.mp3"
+    },
+    {
+      "reciterName": "Қазақ - Халифа Алтайдың",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/Қазақ---Халифа-Алтайдың-444b2513176f.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/kk.khalifahaltai-audio/1.mp3"
+    },
+    {
+      "reciterName": "أبو بكر الذهبي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/أبو-بكر-الذهبي-405fb3fb9f0b.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abubakraldhabi/1.mp3"
+    },
+    {
+      "reciterName": "أبو عبد الله منير التونسي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/أبو-عبد-الله-منير-التونسي-11a72e834c19.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abuabdullahmuniraltounsi/1.mp3"
+    },
+    {
+      "reciterName": "أحمد الحماد",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/أحمد-الحماد-bec67efd90ae.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.ahmedalhammad/1.mp3"
+    },
+    {
+      "reciterName": "أحمد العجمي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/أحمد-العجمي-8a362d941e52.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.ahmedalajmi/1.mp3"
+    },
+    {
+      "reciterName": "أحمد المصباحي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/أحمد-المصباحي-b799cdb73fb3.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.ahmedalmisbahi/1.mp3"
+    },
+    {
+      "reciterName": "أحمد خضر الطرابلسي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/أحمد-خضر-الطرابلسي-881cc69432ca.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.ahmadkhaderaltarabulsi/1.mp3"
+    },
+    {
+      "reciterName": "أحمد سليمان",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/أحمد-سليمان-a3ac8215372f.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.ahmadsulaiman/1.mp3"
+    },
+    {
+      "reciterName": "أحمد محمد سلامة",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/أحمد-محمد-سلامة-62cc6421a9c7.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.ahmedmohamedsalama/1.mp3"
+    },
+    {
+      "reciterName": "أسامة بن علي الغانم",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/أسامة-بن-علي-الغانم-feea51fce90f.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.osamabinalialghanim/1.mp3"
+    },
+    {
+      "reciterName": "أيمن سويد",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/أيمن-سويد-a08b317eec2f.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.aymanswoaid/1.mp3"
+    },
+    {
+      "reciterName": "إلهان توك",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/إلهان-توك-c94aa88a1c42.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.ilhantok/1.mp3"
+    },
+    {
+      "reciterName": "السديس والشريم (مع ترجمة نعيم سلطان)",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/السديس-والشريم-مع-ترجمة-نعيم-سلطان-28c479052db3.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.sudaisshuraymnaeemsultan/1.mp3"
+    },
+    {
+      "reciterName": "القرآن الكريم مترجمًا بالفرنسية",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/القرآن-الكريم-مترجمًا-بالفرنسية-650b8732b057.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.lesaintcorantraduitenfrancais/1.mp3"
+    },
+    {
+      "reciterName": "باسل عبد الرحمن الراوي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/باسل-عبد-الرحمن-الراوي-f3e8e3642c52.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.basselabdulrahmanraoui/1.mp3"
+    },
+    {
+      "reciterName": "تامر إسلام",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/تامر-إسلام-f3d5d7eb415c.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.tamerislam/1.mp3"
+    },
+    {
+      "reciterName": "تركي عبيد المري",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/تركي-عبيد-المري-f608356611d1.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.turkiebeidalmarri/1.mp3"
+    },
+    {
+      "reciterName": "جزاع الصويلح",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/جزاع-الصويلح-1f28ec983d45.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.jazzaalswaileh/1.mp3"
+    },
+    {
+      "reciterName": "جمال شاكر عبد الله",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/جمال-شاكر-عبد-الله-c6405aaf0d36.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.jamalshakerabdullah/1.mp3"
+    },
+    {
+      "reciterName": "حسن هاشم",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/حسن-هاشم-f9089b7e6194.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.hasanhashem/1.mp3"
+    },
+    {
+      "reciterName": "حمد سنان",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/حمد-سنان-b5b3261476f7.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.hamadsinan/1.mp3"
+    },
+    {
+      "reciterName": "حمدي السيد طلبة سعد",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/حمدي-السيد-طلبة-سعد-ce726ce93d13.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.hamdyalsayedtolbasaad/1.mp3"
+    },
+    {
+      "reciterName": "خالد بركات",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/خالد-بركات-5a2d97dd0b85.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.khaledbarakat/1.mp3"
+    },
+    {
+      "reciterName": "خالد عبد الكافي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/خالد-عبد-الكافي-cdd951ff36b9.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.khalidabdulkafi/1.mp3"
+    },
+    {
+      "reciterName": "درويش فرج درويش العطار",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/درويش-فرج-درويش-العطار-f30fa82e9d1f.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.darwishfarajdarwishalattar/1.mp3"
+    },
+    {
+      "reciterName": "سعيد الشعلان",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/سعيد-الشعلان-a9be2c1f39c1.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.saidalshaalan/1.mp3"
+    },
+    {
+      "reciterName": "سمير بلعشية",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/سمير-بلعشية-4ed745878835.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.samirbelaachya/1.mp3"
+    },
+    {
+      "reciterName": "شمشاد علی خان",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/شمشاد-علی-خان-990261c9b73e.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ur.khan/1.mp3"
+    },
+    {
+      "reciterName": "شهريار پرهيزگار",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/شهريار-پرهيزگار-bc244a2854cc.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.shahriarparhizgar/1.mp3"
+    },
+    {
+      "reciterName": "شهریار پرهیزگار",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/شهریار-پرهیزگار-5fc857f91fc5.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.parhizgar/1.mp3"
+    },
+    {
+      "reciterName": "صابر عبد الحكم",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/صابر-عبد-الحكم-44a0d4a7927d.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.saberabdulhakam/1.mp3"
+    },
+    {
+      "reciterName": "صداقت علي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/صداقت-علي-dee85cfab558.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.sadaqatali/1.mp3"
+    },
+    {
+      "reciterName": "صلاح باعثمان",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/صلاح-باعثمان-d3cdcd5695dc.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.salahbaothman/1.mp3"
+    },
+    {
+      "reciterName": "طارق عبد الغني دعوب",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/طارق-عبد-الغني-دعوب-757723935dd4.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.tareqabdulganidaawob/1.mp3"
+    },
+    {
+      "reciterName": "عبد الباري الثبيتي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عبد-الباري-الثبيتي-af609da30d6f.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulbariaththubaity/1.mp3"
+    },
+    {
+      "reciterName": "عبد الباري محمد",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عبد-الباري-محمد-819bbe708421.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulbarimohammed/1.mp3"
+    },
+    {
+      "reciterName": "عبد الرشيد صوفي (أبو الحارث عن الكسائي)",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عبد-الرشيد-صوفي-أبو-الحارث-عن-الكسائي-f73cfc5b0f25.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdurrasheedsufiabialhaarithanalkasaaee/1.mp3"
+    },
+    {
+      "reciterName": "عبد العزيز الزهراني",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عبد-العزيز-الزهراني-8fe1614b8db7.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulazizazzahrani/1.mp3"
+    },
+    {
+      "reciterName": "عبد الكريم الحازمي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عبد-الكريم-الحازمي-15e7a2ed018f.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulkareemalhazmi/1.mp3"
+    },
+    {
+      "reciterName": "عبد الله الخليفي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عبد-الله-الخليفي-6cce990789dc.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdullahkhulaifi/1.mp3"
+    },
+    {
+      "reciterName": "عبد الله المطرود",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عبد-الله-المطرود-c89c94ede90c.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdullahalmatrood/1.mp3"
+    },
+    {
+      "reciterName": "عبد الله بصفر",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عبد-الله-بصفر-0aa6bf9c1b80.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdullahbasfar/1.mp3"
+    },
+    {
+      "reciterName": "عبد الله خياط",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عبد-الله-خياط-9bb9f4ebef49.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdullahkhayat/1.mp3"
+    },
+    {
+      "reciterName": "عبد الله عواد الجهني",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عبد-الله-عواد-الجهني-4cf5675671c1.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdullahawadaljuhani/1.mp3"
+    },
+    {
+      "reciterName": "عبد المحسن الحارثي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عبد-المحسن-الحارثي-59849b7d5b5b.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulmohsenalharthy/1.mp3"
+    },
+    {
+      "reciterName": "عبد المنعم عبد المبدئ",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عبد-المنعم-عبد-المبدئ-febcb31a03e9.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulmunimabdulmubdi/1.mp3"
+    },
+    {
+      "reciterName": "عبد الودود حنيف",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عبد-الودود-حنيف-a614981eed11.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulwadoodhaneef/1.mp3"
+    },
+    {
+      "reciterName": "عزت صبري",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عزت-صبري-fcf4805381f2.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.ezzatsabri/1.mp3"
+    },
+    {
+      "reciterName": "عزيز عليلي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عزيز-عليلي-debda88a0cc7.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.azizalili/1.mp3"
+    },
+    {
+      "reciterName": "علي عبد الرحمن الحذيفي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/علي-عبد-الرحمن-الحذيفي-51cedef55c26.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.aliabdurrahmanalhuthaify/1.mp3"
+    },
+    {
+      "reciterName": "عماد المنصري",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/عماد-المنصري-b2196c44d8c1.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.emadalmansary/1.mp3"
+    },
+    {
+      "reciterName": "فولادوند (با صدای هدایت‌فر)",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/فولادوند-با-صدای-هدایتفر-f3c4fbd1dcbc.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/fa.hedayatfarfooladvand/1.mp3"
+    },
+    {
+      "reciterName": "كامل",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/كامل-e2fd956448c2.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.kamel/1.mp3"
+    },
+    {
+      "reciterName": "محمد أنور شحات",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/محمد-أنور-شحات-1a970a7ee56c.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.muhammadanwarshahat/1.mp3"
+    },
+    {
+      "reciterName": "محمد إسماعيل المقدم",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/محمد-إسماعيل-المقدم-7bbc4c863f60.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohammadismaeelalmuqaddim/1.mp3"
+    },
+    {
+      "reciterName": "محمد الجابري الحياني",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/محمد-الجابري-الحياني-ad1d3fd6d587.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedaljaberyalheyani/1.mp3"
+    },
+    {
+      "reciterName": "محمد السبيل",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/محمد-السبيل-d5645ac310c7.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.muhammadalsubayyil/1.mp3"
+    },
+    {
+      "reciterName": "محمد العالم الدوكالي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/محمد-العالم-الدوكالي-61fb63b45641.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.muhammadalaalimaldokali/1.mp3"
+    },
+    {
+      "reciterName": "محمد القنطاوي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/محمد-القنطاوي-0fdb19c5d772.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedelkantaoui/1.mp3"
+    },
+    {
+      "reciterName": "محمد بن صالح أبو زيد",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/محمد-بن-صالح-أبو-زيد-35079fe1115b.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohammedbinsalehabuzaid/1.mp3"
+    },
+    {
+      "reciterName": "محمد حسان",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/محمد-حسان-119fb093c0d4.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedhassan/1.mp3"
+    },
+    {
+      "reciterName": "محمد سليمان باتل",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/محمد-سليمان-باتل-721f08d33476.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.muhammadsulaimanpatel/1.mp3"
+    },
+    {
+      "reciterName": "محمد شعبان أبو قرن",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/محمد-شعبان-أبو-قرن-4e43969eafe6.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/1.mp3"
+    },
+    {
+      "reciterName": "محمد عبد الحكيم سعد العبد الله",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/محمد-عبد-الحكيم-سعد-العبد-الله-755a2163e019.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedabdelhakimsaadalabdullah/1.mp3"
+    },
+    {
+      "reciterName": "محمد عبد العزيز",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/محمد-عبد-العزيز-d117a0d65c89.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedabdelaziz/1.mp3"
+    },
+    {
+      "reciterName": "محمد عبد الكريم",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/محمد-عبد-الكريم-a355a539dc83.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.muhammadabdulkareem/1.mp3"
+    },
+    {
+      "reciterName": "محمد معبد",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/محمد-معبد-9b9fefed763c.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedmaabad/1.mp3"
+    },
+    {
+      "reciterName": "محمود سعد درويش",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/محمود-سعد-درويش-3b3386312b89.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mahmoudsaaddarouich/1.mp3"
+    },
+    {
+      "reciterName": "محمود سيد الطيب",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/محمود-سيد-الطيب-1e7595102bec.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mahmoudsayedeltayeb/1.mp3"
+    },
+    {
+      "reciterName": "نعمة الحسن",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/نعمة-الحسن-86110376d714.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.neamahalhassan/1.mp3"
+    },
+    {
+      "reciterName": "وائل الدسوقي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/وائل-الدسوقي-a35e82c55a03.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.waeldesouky/1.mp3"
+    },
+    {
+      "reciterName": "وائل رضوان قريشي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/وائل-رضوان-قريشي-9ded5db7881f.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.waelradwanqureshi/1.mp3"
+    },
+    {
+      "reciterName": "وليد إدريس المنيسي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/وليد-إدريس-المنيسي-a7c05f943ca4.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.waleedidreesalmaneese/1.mp3"
+    },
+    {
+      "reciterName": "وليد الشطي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/وليد-الشطي-0c64cb161c4a.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.walidalshatti/1.mp3"
+    },
+    {
+      "reciterName": "وليد الناهي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/وليد-الناهي-c32bb0344776.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.waleednaehi/1.mp3"
+    },
+    {
+      "reciterName": "وليد سمير علي عبد المجيد سرور",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/وليد-سمير-علي-عبد-المجيد-سرور-4b8a345e93e7.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.waleedsamiraliabdulmajidsorour/1.mp3"
+    },
+    {
+      "reciterName": "وليد فتحي بشتة",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/وليد-فتحي-بشتة-c6f6ada9fe54.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.walidfathibashta/1.mp3"
+    },
+    {
+      "reciterName": "ياسر سرحان الديب",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/ياسر-سرحان-الديب-9f6158076ae1.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.yassersarhaneldeeb/1.mp3"
+    },
+    {
+      "reciterName": "ياسر قريشي",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/ياسر-قريشي-4f1e41da57c8.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.yasserqureshi/1.mp3"
+    },
+    {
+      "reciterName": "ياسين الجزائري",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/ياسين-الجزائري-37dc6dc41062.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.yassenaljazairi/1.mp3"
+    },
+    {
+      "reciterName": "يحيى حوى",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/يحيى-حوى-b9efde168c7b.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.yahyahawwa/1.mp3"
+    },
+    {
+      "reciterName": "中文",
+      "file": "riwayah/حفص-عن-عاصم/مرتل/中文-2494a90c832c.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/zh.chinese/1.mp3"
+    },
+    {
+      "reciterName": "عبد الرشيد صوفي (شعبة عن عاصم)",
+      "file": "riwayah/شعبة-عن-عاصم/مرتل/عبد-الرشيد-صوفي-شعبة-عن-عاصم-03a570055acc.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdurrasheedsufishubahanasim/1.mp3"
+    },
+    {
+      "reciterName": "علي عبد الرحمن الحذيفي (قالون)",
+      "file": "riwayah/قالون-عن-نافع/مرتل/علي-عبد-الرحمن-الحذيفي-قالون-2a0c6a61cb93.json",
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.aliabdurrahmanalhuthaifyqaloon/1.mp3"
+    }
+  ]
+}
