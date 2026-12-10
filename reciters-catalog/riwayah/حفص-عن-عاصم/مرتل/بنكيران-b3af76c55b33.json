@@ -691,5 +691,8 @@
     }
   ],
   "id": "b3af76c55b33",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/بنكيران-b3af76c55b33.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/بنكيران-b3af76c55b33.json",
+  "isAudioTranslation": false,
+  "streamBlockedByHost": true,
+  "urlStatus": "blocked_host_or_translation"
 }

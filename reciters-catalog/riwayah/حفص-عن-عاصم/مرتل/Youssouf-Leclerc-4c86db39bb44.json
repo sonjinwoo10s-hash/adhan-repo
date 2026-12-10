@@ -692,6 +692,8 @@
   ],
   "id": "4c86db39bb44",
   "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/Youssouf-Leclerc-4c86db39bb44.json",
-  "urlStatus": "needs_own_source_403",
-  "lastCheckedCode": 403
+  "urlStatus": "blocked_host_or_translation",
+  "lastCheckedCode": 403,
+  "isAudioTranslation": true,
+  "streamBlockedByHost": true
 }

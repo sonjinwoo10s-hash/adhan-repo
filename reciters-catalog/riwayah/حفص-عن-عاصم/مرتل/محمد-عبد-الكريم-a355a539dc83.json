@@ -691,5 +691,8 @@
     }
   ],
   "id": "a355a539dc83",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/محمد-عبد-الكريم-a355a539dc83.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/محمد-عبد-الكريم-a355a539dc83.json",
+  "isAudioTranslation": false,
+  "streamBlockedByHost": true,
+  "urlStatus": "blocked_host_or_translation"
 }

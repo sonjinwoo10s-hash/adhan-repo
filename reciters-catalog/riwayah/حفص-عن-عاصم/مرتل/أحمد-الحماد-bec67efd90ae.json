@@ -691,5 +691,8 @@
     }
   ],
   "id": "bec67efd90ae",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/أحمد-الحماد-bec67efd90ae.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/أحمد-الحماد-bec67efd90ae.json",
+  "isAudioTranslation": false,
+  "streamBlockedByHost": true,
+  "urlStatus": "blocked_host_or_translation"
 }

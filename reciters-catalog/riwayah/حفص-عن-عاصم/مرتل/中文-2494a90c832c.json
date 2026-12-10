@@ -692,6 +692,8 @@
   ],
   "id": "2494a90c832c",
   "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/中文-2494a90c832c.json",
-  "urlStatus": "needs_own_source_403",
-  "lastCheckedCode": 403
+  "urlStatus": "blocked_host_or_translation",
+  "lastCheckedCode": 403,
+  "isAudioTranslation": true,
+  "streamBlockedByHost": true
 }

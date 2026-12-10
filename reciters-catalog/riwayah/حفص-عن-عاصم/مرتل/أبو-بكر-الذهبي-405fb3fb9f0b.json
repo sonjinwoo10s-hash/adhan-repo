@@ -691,5 +691,8 @@
     }
   ],
   "id": "405fb3fb9f0b",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/أبو-بكر-الذهبي-405fb3fb9f0b.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/أبو-بكر-الذهبي-405fb3fb9f0b.json",
+  "isAudioTranslation": false,
+  "streamBlockedByHost": true,
+  "urlStatus": "blocked_host_or_translation"
 }

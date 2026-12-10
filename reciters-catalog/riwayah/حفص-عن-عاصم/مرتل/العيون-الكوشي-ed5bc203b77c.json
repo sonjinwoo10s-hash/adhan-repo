@@ -691,5 +691,8 @@
     }
   ],
   "id": "ed5bc203b77c",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/العيون-الكوشي-ed5bc203b77c.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/العيون-الكوشي-ed5bc203b77c.json",
+  "isAudioTranslation": false,
+  "streamBlockedByHost": true,
+  "urlStatus": "blocked_host_or_translation"
 }

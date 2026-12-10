@@ -691,5 +691,8 @@
     }
   ],
   "id": "8fe1614b8db7",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/عبد-العزيز-الزهراني-8fe1614b8db7.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/عبد-العزيز-الزهراني-8fe1614b8db7.json",
+  "isAudioTranslation": false,
+  "streamBlockedByHost": true,
+  "urlStatus": "blocked_host_or_translation"
 }

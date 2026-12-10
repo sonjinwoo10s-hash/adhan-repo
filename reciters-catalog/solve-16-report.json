@@ -1,0 +1,795 @@
+{
+  "solvedAt": "2026-12-10T08:58:51.504870+00:00",
+  "fixedCount": 5,
+  "flaggedCount": 108,
+  "fixed": [
+    {
+      "reciterName": "عبد الباسط عبد الصمد (مجوَّد)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "newSurah1Url": "https://server7.mp3quran.net/basit/001.mp3"
+    },
+    {
+      "reciterName": "أبو بكر الشاطري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "newSurah1Url": "https://server11.mp3quran.net/shatri/001.mp3"
+    },
+    {
+      "reciterName": "عبد الباسط عبد الصمد المرتل",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "newSurah1Url": "https://server7.mp3quran.net/basit/001.mp3"
+    },
+    {
+      "reciterName": "عبد الباسط عبد الصمد (مرتَّل)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "newSurah1Url": "https://server7.mp3quran.net/basit/001.mp3"
+    },
+    {
+      "reciterName": "مشاري راشد العفاسي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "newSurah1Url": "https://server8.mp3quran.net/afs/001.mp3"
+    }
+  ],
+  "flagged": [
+    {
+      "reciterName": "عبد الرشيد صوفي (الدوري عن أبي عمرو)",
+      "riwayah": "الدوري عن أبي عمرو",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdurrasheedsufiaddoorianabiamr/1.mp3"
+    },
+    {
+      "reciterName": "عبد الرشيد صوفي (السوسي)",
+      "riwayah": "السوسي عن أبي عمرو",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdurrasheedsufisoosi/1.mp3"
+    },
+    {
+      "reciterName": "محمد صديق المنشاوي (مجوَّد)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مجود",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.muhammadsiddiqalminshawimujawwad/1.mp3"
+    },
+    {
+      "reciterName": "Diyanet Vakfı",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": true,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/tr.vakfi-audio/1.mp3"
+    },
+    {
+      "reciterName": "Hashim Tin Myint",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": true,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/my.hashimtinmyint/1.mp3"
+    },
+    {
+      "reciterName": "Ibrahim Walk",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": true,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/en.walk/1.mp3"
+    },
+    {
+      "reciterName": "Mishary Rashid Alafasy with Saheeh International translation (Ibrahim Walk)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": true,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/en.misharyrashidalafasyenglishtranslationsaheehibrahimwalk/1.mp3"
+    },
+    {
+      "reciterName": "Muhammad Ayyub with Muhsin Khan translation (Mikaal Waters)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": true,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/en.muhammadayyubenglishtranslationmuhsinkhanmikaalwaters/1.mp3"
+    },
+    {
+      "reciterName": "Sudais & Shuraym with Pickthall translation (Aslam Athar)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": true,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/en.sudaisandshuraymenglishtranslationpickthallaslamathar/1.mp3"
+    },
+    {
+      "reciterName": "Youssouf Leclerc",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": true,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/fr.leclerc/1.mp3"
+    },
+    {
+      "reciterName": "ar.oimaoqataris",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": true,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.oimaoqataris/1.mp3"
+    },
+    {
+      "reciterName": "Мухаммад Содик",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": true,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/uz.sodik-audio/1.mp3"
+    },
+    {
+      "reciterName": "Эльмир Кулиев (1MuslimApp)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": true,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ru.kuliev-audio/1.mp3"
+    },
+    {
+      "reciterName": "Эльмир Кулиев 2 (1MuslimApp)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": true,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ru.kuliev-audio-2/1.mp3"
+    },
+    {
+      "reciterName": "Қазақ - Халифа Алтайдың",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": true,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/kk.khalifahaltai-audio/1.mp3"
+    },
+    {
+      "reciterName": "أبو بكر الذهبي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abubakraldhabi/1.mp3"
+    },
+    {
+      "reciterName": "أبو عبد الله منير التونسي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abuabdullahmuniraltounsi/1.mp3"
+    },
+    {
+      "reciterName": "أحمد الحماد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.ahmedalhammad/1.mp3"
+    },
+    {
+      "reciterName": "أحمد العجمي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.ahmedalajmi/1.mp3"
+    },
+    {
+      "reciterName": "أحمد المصباحي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.ahmedalmisbahi/1.mp3"
+    },
+    {
+      "reciterName": "أحمد خضر الطرابلسي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.ahmadkhaderaltarabulsi/1.mp3"
+    },
+    {
+      "reciterName": "أحمد سليمان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.ahmadsulaiman/1.mp3"
+    },
+    {
+      "reciterName": "أحمد محمد سلامة",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.ahmedmohamedsalama/1.mp3"
+    },
+    {
+      "reciterName": "أسامة بن علي الغانم",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.osamabinalialghanim/1.mp3"
+    },
+    {
+      "reciterName": "أيمن سويد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.aymanswoaid/1.mp3"
+    },
+    {
+      "reciterName": "إلهان توك",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.ilhantok/1.mp3"
+    },
+    {
+      "reciterName": "الحسيني العزازي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.alhusaynialazazi/1.mp3"
+    },
+    {
+      "reciterName": "الحسيني العزازي (مع الأطفال)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.alhusaynialazazichildren/1.mp3"
+    },
+    {
+      "reciterName": "السديس والشريم (مع ترجمة نعيم سلطان)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.sudaisshuraymnaeemsultan/1.mp3"
+    },
+    {
+      "reciterName": "العبيكان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.obeikan/1.mp3"
+    },
+    {
+      "reciterName": "العيون الكوشي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.laayounelkouchi/1.mp3"
+    },
+    {
+      "reciterName": "الفاتح محمد الزبير",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.alfatehmuhammadzubair/1.mp3"
+    },
+    {
+      "reciterName": "القرآن الكريم مترجمًا بالفرنسية",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.lesaintcorantraduitenfrancais/1.mp3"
+    },
+    {
+      "reciterName": "باسل عبد الرحمن الراوي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.basselabdulrahmanraoui/1.mp3"
+    },
+    {
+      "reciterName": "بنكيران",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.benkirane/1.mp3"
+    },
+    {
+      "reciterName": "تامر إسلام",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.tamerislam/1.mp3"
+    },
+    {
+      "reciterName": "تركي عبيد المري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.turkiebeidalmarri/1.mp3"
+    },
+    {
+      "reciterName": "جزاع الصويلح",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.jazzaalswaileh/1.mp3"
+    },
+    {
+      "reciterName": "جمال شاكر عبد الله",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.jamalshakerabdullah/1.mp3"
+    },
+    {
+      "reciterName": "حاتم فريد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.hatemfarid/1.mp3"
+    },
+    {
+      "reciterName": "حسن هاشم",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.hasanhashem/1.mp3"
+    },
+    {
+      "reciterName": "حمد سنان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.hamadsinan/1.mp3"
+    },
+    {
+      "reciterName": "حمدي السيد طلبة سعد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.hamdyalsayedtolbasaad/1.mp3"
+    },
+    {
+      "reciterName": "خالد بركات",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.khaledbarakat/1.mp3"
+    },
+    {
+      "reciterName": "خالد عبد الكافي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.khalidabdulkafi/1.mp3"
+    },
+    {
+      "reciterName": "درويش فرج درويش العطار",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.darwishfarajdarwishalattar/1.mp3"
+    },
+    {
+      "reciterName": "سعيد الشعلان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.saidalshaalan/1.mp3"
+    },
+    {
+      "reciterName": "سمير بلعشية",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.samirbelaachya/1.mp3"
+    },
+    {
+      "reciterName": "شمشاد علی خان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ur.khan/1.mp3"
+    },
+    {
+      "reciterName": "شهريار پرهيزگار",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.shahriarparhizgar/1.mp3"
+    },
+    {
+      "reciterName": "شهریار پرهیزگار",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.parhizgar/1.mp3"
+    },
+    {
+      "reciterName": "صابر عبد الحكم",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.saberabdulhakam/1.mp3"
+    },
+    {
+      "reciterName": "صداقت علي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.sadaqatali/1.mp3"
+    },
+    {
+      "reciterName": "صلاح باعثمان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.salahbaothman/1.mp3"
+    },
+    {
+      "reciterName": "طارق عبد الغني دعوب",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.tareqabdulganidaawob/1.mp3"
+    },
+    {
+      "reciterName": "عبد الباري الثبيتي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulbariaththubaity/1.mp3"
+    },
+    {
+      "reciterName": "عبد الباري محمد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulbarimohammed/1.mp3"
+    },
+    {
+      "reciterName": "عبد الرشيد صوفي (أبو الحارث عن الكسائي)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdurrasheedsufiabialhaarithanalkasaaee/1.mp3"
+    },
+    {
+      "reciterName": "عبد العزيز الزهراني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulazizazzahrani/1.mp3"
+    },
+    {
+      "reciterName": "عبد الكريم الحازمي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulkareemalhazmi/1.mp3"
+    },
+    {
+      "reciterName": "عبد الله الخليفي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdullahkhulaifi/1.mp3"
+    },
+    {
+      "reciterName": "عبد الله المطرود",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdullahalmatrood/1.mp3"
+    },
+    {
+      "reciterName": "عبد الله بصفر",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdullahbasfar/1.mp3"
+    },
+    {
+      "reciterName": "عبد الله خياط",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdullahkhayat/1.mp3"
+    },
+    {
+      "reciterName": "عبد الله عواد الجهني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdullahawadaljuhani/1.mp3"
+    },
+    {
+      "reciterName": "عبد المحسن الحارثي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulmohsenalharthy/1.mp3"
+    },
+    {
+      "reciterName": "عبد المنعم عبد المبدئ",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulmunimabdulmubdi/1.mp3"
+    },
+    {
+      "reciterName": "عبد الودود حنيف",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulwadoodhaneef/1.mp3"
+    },
+    {
+      "reciterName": "عزت صبري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.ezzatsabri/1.mp3"
+    },
+    {
+      "reciterName": "عزيز عليلي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.azizalili/1.mp3"
+    },
+    {
+      "reciterName": "علي عبد الرحمن الحذيفي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.aliabdurrahmanalhuthaify/1.mp3"
+    },
+    {
+      "reciterName": "عماد المنصري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.emadalmansary/1.mp3"
+    },
+    {
+      "reciterName": "عمر القزابري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.omaralkazabri/1.mp3"
+    },
+    {
+      "reciterName": "فولادوند (با صدای هدایت‌فر)",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/fa.hedayatfarfooladvand/1.mp3"
+    },
+    {
+      "reciterName": "كامل",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.kamel/1.mp3"
+    },
+    {
+      "reciterName": "محمد أنور شحات",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.muhammadanwarshahat/1.mp3"
+    },
+    {
+      "reciterName": "محمد إسماعيل المقدم",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohammadismaeelalmuqaddim/1.mp3"
+    },
+    {
+      "reciterName": "محمد الجابري الحياني",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedaljaberyalheyani/1.mp3"
+    },
+    {
+      "reciterName": "محمد السبيل",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.muhammadalsubayyil/1.mp3"
+    },
+    {
+      "reciterName": "محمد العالم الدوكالي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.muhammadalaalimaldokali/1.mp3"
+    },
+    {
+      "reciterName": "محمد القنطاوي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedelkantaoui/1.mp3"
+    },
+    {
+      "reciterName": "محمد بن صالح أبو زيد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohammedbinsalehabuzaid/1.mp3"
+    },
+    {
+      "reciterName": "محمد حسان",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedhassan/1.mp3"
+    },
+    {
+      "reciterName": "محمد سليمان باتل",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.muhammadsulaimanpatel/1.mp3"
+    },
+    {
+      "reciterName": "محمد شعبان أبو قرن",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedshaabanabuqarn/1.mp3"
+    },
+    {
+      "reciterName": "محمد عبد الحكيم سعد العبد الله",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedabdelhakimsaadalabdullah/1.mp3"
+    },
+    {
+      "reciterName": "محمد عبد العزيز",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedabdelaziz/1.mp3"
+    },
+    {
+      "reciterName": "محمد عبد الكريم",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.muhammadabdulkareem/1.mp3"
+    },
+    {
+      "reciterName": "محمد معبد",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mohamedmaabad/1.mp3"
+    },
+    {
+      "reciterName": "محمود الشيمي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mahmoudelsheimy/1.mp3"
+    },
+    {
+      "reciterName": "محمود سعد درويش",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mahmoudsaaddarouich/1.mp3"
+    },
+    {
+      "reciterName": "محمود سيد الطيب",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mahmoudsayedeltayeb/1.mp3"
+    },
+    {
+      "reciterName": "مصطفى غربي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.mustaphagharbi/1.mp3"
+    },
+    {
+      "reciterName": "نعمة الحسن",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.neamahalhassan/1.mp3"
+    },
+    {
+      "reciterName": "وائل الدسوقي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.waeldesouky/1.mp3"
+    },
+    {
+      "reciterName": "وائل رضوان قريشي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.waelradwanqureshi/1.mp3"
+    },
+    {
+      "reciterName": "وليد إدريس المنيسي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.waleedidreesalmaneese/1.mp3"
+    },
+    {
+      "reciterName": "وليد الشطي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.walidalshatti/1.mp3"
+    },
+    {
+      "reciterName": "وليد الناهي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.waleednaehi/1.mp3"
+    },
+    {
+      "reciterName": "وليد سمير علي عبد المجيد سرور",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.waleedsamiraliabdulmajidsorour/1.mp3"
+    },
+    {
+      "reciterName": "وليد فتحي بشتة",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.walidfathibashta/1.mp3"
+    },
+    {
+      "reciterName": "ياسر سرحان الديب",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.yassersarhaneldeeb/1.mp3"
+    },
+    {
+      "reciterName": "ياسر قريشي",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.yasserqureshi/1.mp3"
+    },
+    {
+      "reciterName": "ياسين الجزائري",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.yassenaljazairi/1.mp3"
+    },
+    {
+      "reciterName": "يحيى حوى",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.yahyahawwa/1.mp3"
+    },
+    {
+      "reciterName": "中文",
+      "riwayah": "حفص عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": true,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/zh.chinese/1.mp3"
+    },
+    {
+      "reciterName": "عبد الرشيد صوفي (شعبة عن عاصم)",
+      "riwayah": "شعبة عن عاصم",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdurrasheedsufishubahanasim/1.mp3"
+    },
+    {
+      "reciterName": "علي عبد الرحمن الحذيفي (قالون)",
+      "riwayah": "قالون عن نافع",
+      "style": "مرتل",
+      "isAudioTranslation": false,
+      "oldUrl": "https://cdn.islamic.network/quran/audio-surah/128/ar.aliabdurrahmanalhuthaifyqaloon/1.mp3"
+    }
+  ]
+}

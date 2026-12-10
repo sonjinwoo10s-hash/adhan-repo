@@ -691,5 +691,8 @@
     }
   ],
   "id": "28c479052db3",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/السديس-والشريم-مع-ترجمة-نعيم-سلطان-28c479052db3.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/السديس-والشريم-مع-ترجمة-نعيم-سلطان-28c479052db3.json",
+  "isAudioTranslation": false,
+  "streamBlockedByHost": true,
+  "urlStatus": "blocked_host_or_translation"
 }

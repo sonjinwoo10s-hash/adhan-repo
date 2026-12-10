@@ -691,5 +691,8 @@
     }
   ],
   "id": "1a970a7ee56c",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/محمد-أنور-شحات-1a970a7ee56c.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/محمد-أنور-شحات-1a970a7ee56c.json",
+  "isAudioTranslation": false,
+  "streamBlockedByHost": true,
+  "urlStatus": "blocked_host_or_translation"
 }

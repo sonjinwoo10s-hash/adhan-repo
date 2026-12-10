@@ -691,5 +691,8 @@
     }
   ],
   "id": "c94aa88a1c42",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/إلهان-توك-c94aa88a1c42.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/إلهان-توك-c94aa88a1c42.json",
+  "isAudioTranslation": false,
+  "streamBlockedByHost": true,
+  "urlStatus": "blocked_host_or_translation"
 }

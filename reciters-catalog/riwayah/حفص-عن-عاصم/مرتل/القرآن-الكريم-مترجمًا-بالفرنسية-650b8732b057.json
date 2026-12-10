@@ -691,5 +691,8 @@
     }
   ],
   "id": "650b8732b057",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/القرآن-الكريم-مترجمًا-بالفرنسية-650b8732b057.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/القرآن-الكريم-مترجمًا-بالفرنسية-650b8732b057.json",
+  "isAudioTranslation": false,
+  "streamBlockedByHost": true,
+  "urlStatus": "blocked_host_or_translation"
 }

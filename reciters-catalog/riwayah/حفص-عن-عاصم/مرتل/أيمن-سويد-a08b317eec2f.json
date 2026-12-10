@@ -692,6 +692,8 @@
   ],
   "id": "a08b317eec2f",
   "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/أيمن-سويد-a08b317eec2f.json",
-  "urlStatus": "needs_own_source_403",
-  "lastCheckedCode": 403
+  "urlStatus": "blocked_host_or_translation",
+  "lastCheckedCode": 403,
+  "isAudioTranslation": false,
+  "streamBlockedByHost": true
 }

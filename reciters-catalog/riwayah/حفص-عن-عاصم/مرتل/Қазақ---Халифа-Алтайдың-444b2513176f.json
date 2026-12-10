@@ -692,6 +692,8 @@
   ],
   "id": "444b2513176f",
   "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/Қазақ---Халифа-Алтайдың-444b2513176f.json",
-  "urlStatus": "needs_own_source_403",
-  "lastCheckedCode": 403
+  "urlStatus": "blocked_host_or_translation",
+  "lastCheckedCode": 403,
+  "isAudioTranslation": true,
+  "streamBlockedByHost": true
 }

@@ -691,5 +691,8 @@
     }
   ],
   "id": "8e056ad2a253",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/aroimaoqataris-8e056ad2a253.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/aroimaoqataris-8e056ad2a253.json",
+  "isAudioTranslation": true,
+  "streamBlockedByHost": true,
+  "urlStatus": "blocked_host_or_translation"
 }

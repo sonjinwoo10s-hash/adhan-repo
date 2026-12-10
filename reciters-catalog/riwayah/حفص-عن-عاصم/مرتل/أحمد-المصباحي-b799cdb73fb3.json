@@ -691,5 +691,8 @@
     }
   ],
   "id": "b799cdb73fb3",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/أحمد-المصباحي-b799cdb73fb3.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/أحمد-المصباحي-b799cdb73fb3.json",
+  "isAudioTranslation": false,
+  "streamBlockedByHost": true,
+  "urlStatus": "blocked_host_or_translation"
 }

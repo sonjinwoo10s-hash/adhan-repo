@@ -691,5 +691,8 @@
     }
   ],
   "id": "d117a0d65c89",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/محمد-عبد-العزيز-d117a0d65c89.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/محمد-عبد-العزيز-d117a0d65c89.json",
+  "isAudioTranslation": false,
+  "streamBlockedByHost": true,
+  "urlStatus": "blocked_host_or_translation"
 }

@@ -691,5 +691,8 @@
     }
   ],
   "id": "815d07d11a2f",
-  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/الفاتح-محمد-الزبير-815d07d11a2f.json"
+  "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/الفاتح-محمد-الزبير-815d07d11a2f.json",
+  "isAudioTranslation": false,
+  "streamBlockedByHost": true,
+  "urlStatus": "blocked_host_or_translation"
 }

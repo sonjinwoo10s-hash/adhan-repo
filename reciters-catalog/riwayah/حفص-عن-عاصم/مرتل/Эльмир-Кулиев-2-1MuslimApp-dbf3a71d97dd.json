@@ -692,6 +692,8 @@
   ],
   "id": "dbf3a71d97dd",
   "catalogPath": "riwayah/حفص-عن-عاصم/مرتل/Эльмир-Кулиев-2-1MuslimApp-dbf3a71d97dd.json",
-  "urlStatus": "needs_own_source_403",
-  "lastCheckedCode": 403
+  "urlStatus": "blocked_host_or_translation",
+  "lastCheckedCode": 403,
+  "isAudioTranslation": true,
+  "streamBlockedByHost": true
 }
