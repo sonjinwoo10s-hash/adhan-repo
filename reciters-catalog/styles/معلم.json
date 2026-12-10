@@ -8,7 +8,8 @@
       "style": "معلم",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "c0cfb8b05956"
+      "id": "c0cfb8b05956",
+      "catalogPath": "riwayah/حفص-عن-عاصم/معلم/أيمن-رشدي-سويد-c0cfb8b05956.json"
     },
     {
       "reciterName": "الحسيني العزازي",
@@ -16,7 +17,8 @@
       "style": "معلم",
       "source": "mp3quran_ar",
       "tracksCount": 57,
-      "id": "436c1779f13c"
+      "id": "436c1779f13c",
+      "catalogPath": "riwayah/حفص-عن-عاصم/معلم/الحسيني-العزازي-436c1779f13c.json"
     },
     {
       "reciterName": "صابر عبدالحكم",
@@ -24,7 +26,8 @@
       "style": "معلم",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "2ecc01898616"
+      "id": "2ecc01898616",
+      "catalogPath": "riwayah/حفص-عن-عاصم/معلم/صابر-عبدالحكم-2ecc01898616.json"
     },
     {
       "reciterName": "عبدالبارئ محمد",
@@ -32,7 +35,8 @@
       "style": "معلم",
       "source": "mp3quran_ar",
       "tracksCount": 91,
-      "id": "a40b5d7c423f"
+      "id": "a40b5d7c423f",
+      "catalogPath": "riwayah/حفص-عن-عاصم/معلم/عبدالبارئ-محمد-a40b5d7c423f.json"
     },
     {
       "reciterName": "عبدالله الموسى",
@@ -40,7 +44,8 @@
       "style": "معلم",
       "source": "mp3quran_ar",
       "tracksCount": 38,
-      "id": "e3ee63572215"
+      "id": "e3ee63572215",
+      "catalogPath": "riwayah/حفص-عن-عاصم/معلم/عبدالله-الموسى-e3ee63572215.json"
     },
     {
       "reciterName": "ماهر المعيقلي",
@@ -48,7 +53,8 @@
       "style": "معلم",
       "source": "mp3quran_ar",
       "tracksCount": 38,
-      "id": "595b70f53115"
+      "id": "595b70f53115",
+      "catalogPath": "riwayah/حفص-عن-عاصم/معلم/ماهر-المعيقلي-595b70f53115.json"
     },
     {
       "reciterName": "محمد صديق المنشاوي",
@@ -56,7 +62,8 @@
       "style": "معلم",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "5729bcafbe11"
+      "id": "5729bcafbe11",
+      "catalogPath": "riwayah/حفص-عن-عاصم/معلم/محمد-صديق-المنشاوي-5729bcafbe11.json"
     }
   ]
 }

@@ -8,7 +8,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 19,
-      "id": "620a4b645afc"
+      "id": "620a4b645afc",
+      "catalogPath": "riwayah/السوسي-عن-أبي-عمرو/مرتل/أحمد-ديبان-620a4b645afc.json"
     },
     {
       "reciterName": "عبد الرشيد صوفي (السوسي)",
@@ -16,7 +17,8 @@
       "style": "مرتل",
       "source": "islamic_network_editions",
       "tracksCount": 114,
-      "id": "7879d087284c"
+      "id": "7879d087284c",
+      "catalogPath": "riwayah/السوسي-عن-أبي-عمرو/مرتل/عبد-الرشيد-صوفي-السوسي-7879d087284c.json"
     },
     {
       "reciterName": "عبدالرشيد صوفي",
@@ -24,7 +26,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "2f2b27762f5c"
+      "id": "2f2b27762f5c",
+      "catalogPath": "riwayah/السوسي-عن-أبي-عمرو/مرتل/عبدالرشيد-صوفي-2f2b27762f5c.json"
     }
   ]
 }

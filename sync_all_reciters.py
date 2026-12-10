@@ -4,10 +4,13 @@ import re
 import sys
 import urllib.error
 import urllib.request
+from datetime import datetime, timezone
 from pathlib import Path
 
 REPO_DIR = Path(sys.argv[1]).expanduser().resolve() if len(sys.argv) > 1 else Path.home() / "adhan-repo"
 OUT_DIR = REPO_DIR / "reciters-catalog"
+STATE_FILE = OUT_DIR / ".last_snapshot.json"
+REPORT_FILE = OUT_DIR / "sync-report.json"
 
 SOURCES = [
     {"name": "mp3quran_ar", "url": "https://www.mp3quran.net/api/v3/reciters?language=ar"},
@@ -258,15 +261,32 @@ def extract_records(source_name: str, payload):
     return records
 
 
+def load_previous_snapshot():
+    if not STATE_FILE.exists():
+        return {}
+    try:
+        with open(STATE_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            return data.get("entries", {}) if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
 def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    prev_entries = load_previous_snapshot()
+
     seen = {}
+    source_stats = {}
     fetched_sources = 0
 
-    def add_record(rec):
+    def add_record(rec, bucket_name):
         dedup_key = f"{normalize_name(rec['reciterName'])}||{normalize_name(rec['riwayah'])}||{normalize_name(rec['style'])}"
+        source_stats[bucket_name] = source_stats.get(bucket_name, 0) + 1
         if dedup_key not in seen:
-            rec["id"] = hashlib.sha1(dedup_key.encode("utf-8")).hexdigest()[:12]
+            rec_id = hashlib.sha1(dedup_key.encode("utf-8")).hexdigest()[:12]
+            rec["id"] = rec_id
+            rec["dedupKey"] = dedup_key
             seen[dedup_key] = rec
 
     for seed in SEED_RECITERS:
@@ -279,31 +299,102 @@ def main():
                 "source": seed["source"],
                 "tracksCount": len(tracks),
                 "tracks": tracks,
-            })
+            }, "curated_bridge")
 
     for src in SOURCES:
         try:
             data = fetch_json(src["url"])
             fetched_sources += 1
             for rec in extract_records(src["name"], data):
-                add_record(rec)
+                add_record(rec, src["name"])
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, Exception) as err:
-            print(f"[warn] {src['name']}: {err}")
+            print(f"[تحذير] المصدر '{src['name']}' لم يستجب: {err}")
 
     all_entries = sorted(seen.values(), key=lambda x: (x["riwayah"], x["style"], x["reciterName"]))
-    by_riwayah = {}
-    by_style = {}
+
+    added = []
+    modified = []
+    removed = []
+    current_snapshot = {}
+    created_files = 0
 
     for entry in all_entries:
         riw = entry["riwayah"]
         sty = entry["style"]
-        by_riwayah.setdefault(riw, []).append(entry)
-        by_style.setdefault(sty, []).append(entry)
+        key = entry["dedupKey"]
+        rel_path = f"riwayah/{slugify_ar(riw)}/{slugify_ar(sty)}/{slugify_ar(entry['reciterName'])}-{entry['id']}.json"
+        entry["catalogPath"] = rel_path
 
-        sty_dir = OUT_DIR / "riwayah" / slugify_ar(riw) / slugify_ar(sty)
-        sty_dir.mkdir(parents=True, exist_ok=True)
-        with open(sty_dir / f"{slugify_ar(entry['reciterName'])}-{entry['id']}.json", "w", encoding="utf-8") as f:
-            json.dump(entry, f, ensure_ascii=False, indent=2)
+        # بصمة مقارنة دقيقة لاكتشاف أي تعديل حقيقي
+        sig_payload = {
+            "reciterName": entry["reciterName"],
+            "riwayah": entry["riwayah"],
+            "style": entry["style"],
+            "source": entry["source"],
+            "tracksCount": entry["tracksCount"],
+            "firstAudio": entry["tracks"][0]["audioUrl"] if entry["tracks"] else "",
+            "catalogPath": rel_path,
+        }
+        sig = hashlib.sha1(json.dumps(sig_payload, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
+
+        current_snapshot[key] = {
+            "reciterName": entry["reciterName"],
+            "riwayah": entry["riwayah"],
+            "style": entry["style"],
+            "source": entry["source"],
+            "tracksCount": entry["tracksCount"],
+            "catalogPath": rel_path,
+            "sig": sig,
+        }
+
+        summary_item = {
+            "id": entry["id"],
+            "reciterName": entry["reciterName"],
+            "riwayah": entry["riwayah"],
+            "style": entry["style"],
+            "source": entry["source"],
+            "tracksCount": entry["tracksCount"],
+            "path": rel_path,
+        }
+
+        if key not in prev_entries:
+            added.append(summary_item)
+        else:
+            old = prev_entries[key]
+            if old.get("sig") != sig:
+                changes = []
+                if old.get("tracksCount") != entry["tracksCount"]:
+                    changes.append(f"عدد السور: {old.get('tracksCount')} -> {entry['tracksCount']}")
+                if old.get("source") != entry["source"]:
+                    changes.append(f"المصدر: {old.get('source')} -> {entry['source']}")
+                if old.get("catalogPath") != rel_path:
+                    changes.append(f"المسار: {old.get('catalogPath')} -> {rel_path}")
+                if not changes:
+                    changes.append("تحديث بيانات التلاوة أو الرابط")
+                summary_item["changes"] = changes
+                modified.append(summary_item)
+
+        file_path = OUT_DIR / rel_path
+        file_path.parent.mkdir(parents=True, exist_ok=True)
+        with open(file_path, "w", encoding="utf-8") as f:
+            json.dump({k: v for k, v in entry.items() if k != "dedupKey"}, f, ensure_ascii=False, indent=2)
+        created_files += 1
+
+    for old_key, old_val in prev_entries.items():
+        if old_key not in current_snapshot:
+            removed.append({
+                "reciterName": old_val.get("reciterName"),
+                "riwayah": old_val.get("riwayah"),
+                "style": old_val.get("style"),
+                "source": old_val.get("source"),
+                "path": old_val.get("catalogPath"),
+            })
+
+    by_riwayah = {}
+    by_style = {}
+    for entry in all_entries:
+        by_riwayah.setdefault(entry["riwayah"], []).append(entry)
+        by_style.setdefault(entry["style"], []).append(entry)
 
     for riw, items in by_riwayah.items():
         riw_path = OUT_DIR / "riwayah" / slugify_ar(riw) / "index.json"
@@ -312,7 +403,7 @@ def main():
             json.dump({
                 "riwayah": riw,
                 "count": len(items),
-                "reciters": [{k: v for k, v in item.items() if k != "tracks"} for item in items],
+                "reciters": [{k: v for k, v in item.items() if k not in ("tracks", "dedupKey")} for item in items],
             }, f, ensure_ascii=False, indent=2)
 
     style_dir = OUT_DIR / "styles"
@@ -322,22 +413,75 @@ def main():
             json.dump({
                 "style": sty,
                 "count": len(items),
-                "reciters": [{k: v for k, v in item.items() if k != "tracks"} for item in items],
+                "reciters": [{k: v for k, v in item.items() if k not in ("tracks", "dedupKey")} for item in items],
             }, f, ensure_ascii=False, indent=2)
 
+    master_index = {
+        "app": "Darb Al Muslim",
+        "version": "1.36",
+        "updatedAt": datetime.now(timezone.utc).isoformat(),
+        "sourcesConfigured": [s["name"] for s in SOURCES] + ["curated_bridge"],
+        "sourcesContacted": fetched_sources,
+        "totalEntries": len(all_entries),
+        "riwayat": {k: len(v) for k, v in by_riwayah.items()},
+        "styles": {k: len(v) for k, v in by_style.items()},
+        "reciters": [{k: v for k, v in item.items() if k not in ("tracks", "dedupKey")} for item in all_entries],
+    }
     with open(OUT_DIR / "master-index.json", "w", encoding="utf-8") as f:
-        json.dump({
-            "app": "Darb Al Muslim",
-            "version": "1.36",
-            "sourcesConfigured": [s["name"] for s in SOURCES] + ["curated_bridge"],
-            "sourcesContacted": fetched_sources,
-            "totalEntries": len(all_entries),
-            "riwayat": {k: len(v) for k, v in by_riwayah.items()},
-            "styles": {k: len(v) for k, v in by_style.items()},
-            "reciters": [{k: v for k, v in item.items() if k != "tracks"} for item in all_entries],
-        }, f, ensure_ascii=False, indent=2)
+        json.dump(master_index, f, ensure_ascii=False, indent=2)
 
-    print(f"Synced OK. Sources: {fetched_sources}/{len(SOURCES)}, Unique entries: {len(all_entries)}")
+    report = {
+        "generatedAt": datetime.now(timezone.utc).isoformat(),
+        "isFirstRun": len(prev_entries) == 0,
+        "sourcesContacted": f"{fetched_sources}/{len(SOURCES)}",
+        "sourceRecordsScanned": source_stats,
+        "previousEntriesCount": len(prev_entries),
+        "currentEntriesCount": len(all_entries),
+        "addedCount": len(added),
+        "modifiedCount": len(modified),
+        "removedCount": len(removed),
+        "reciterFilesWritten": created_files,
+        "riwayatCounts": {k: len(v) for k, v in by_riwayah.items()},
+        "stylesCounts": {k: len(v) for k, v in by_style.items()},
+        "added": added,
+        "modified": modified,
+        "removed": removed,
+    }
+    with open(REPORT_FILE, "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=2)
+
+    with open(STATE_FILE, "w", encoding="utf-8") as f:
+        json.dump({"updatedAt": report["generatedAt"], "entries": current_snapshot}, f, ensure_ascii=False)
+
+    print("\n================ تقرير مزامنة قاعدة القراء ================")
+    print(f"المصادر المستجيبة      : {fetched_sources}/{len(SOURCES)}")
+    print(f"إجمالي المدخلات الحالية: {len(all_entries)} (السابق: {len(prev_entries)})")
+    print(f"قراء/مدخلات جديدة مُضافة: {len(added)}")
+    print(f"قراء/مدخلات تم تعديلها  : {len(modified)}")
+    print(f"قراء/مدخلات محذوفة     : {len(removed)}")
+    print(f"ملفات القراء المكتوبة   : {created_files}")
+    print(f"حسب الرواية             : {master_index['riwayat']}")
+    print(f"حسب النوع              : {master_index['styles']}")
+
+    if added:
+        print("\n--- الجديد اللي انضاف ---")
+        for item in added[:25]:
+            print(f"  + {item['reciterName']} | {item['riwayah']} | {item['style']} ({item['tracksCount']} سورة)")
+        if len(added) > 25:
+            print(f"  ... وباقي {len(added) - 25} مدخل مسجلين في sync-report.json")
+
+    if modified:
+        print("\n--- اللي اتعدل ---")
+        for item in modified[:25]:
+            print(f"  ~ {item['reciterName']} | {item['riwayah']} | {item['style']} -> {', '.join(item['changes'])}")
+
+    if removed:
+        print("\n--- اللي اختفى/اتشال ---")
+        for item in removed[:25]:
+            print(f"  - {item['reciterName']} | {item['riwayah']} | {item['style']}")
+
+    print(f"\nتفاصيل التقرير كاملة محفوظة في: {REPORT_FILE}")
+    print("==========================================================\n")
 
 
 if __name__ == "__main__":

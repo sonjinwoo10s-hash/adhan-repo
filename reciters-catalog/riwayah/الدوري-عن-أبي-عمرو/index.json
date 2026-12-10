@@ -8,7 +8,8 @@
       "style": "مجود",
       "source": "mp3quran_en",
       "tracksCount": 114,
-      "id": "e7361376dc26"
+      "id": "e7361376dc26",
+      "catalogPath": "riwayah/الدوري-عن-أبي-عمرو/مجود/Saber-Abdulhakm-e7361376dc26.json"
     },
     {
       "reciterName": "صابر عبدالحكم",
@@ -16,7 +17,8 @@
       "style": "مجود",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "e9fcad0d4c93"
+      "id": "e9fcad0d4c93",
+      "catalogPath": "riwayah/الدوري-عن-أبي-عمرو/مجود/صابر-عبدالحكم-e9fcad0d4c93.json"
     },
     {
       "reciterName": "Saber Abdulhakm",
@@ -24,7 +26,8 @@
       "style": "مرتل",
       "source": "mp3quran_en",
       "tracksCount": 114,
-      "id": "baf30cf86e19"
+      "id": "baf30cf86e19",
+      "catalogPath": "riwayah/الدوري-عن-أبي-عمرو/مرتل/Saber-Abdulhakm-baf30cf86e19.json"
     },
     {
       "reciterName": "أحمد ديبان",
@@ -32,7 +35,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 13,
-      "id": "6e9f76720d5c"
+      "id": "6e9f76720d5c",
+      "catalogPath": "riwayah/الدوري-عن-أبي-عمرو/مرتل/أحمد-ديبان-6e9f76720d5c.json"
     },
     {
       "reciterName": "الفاتح محمد الزبير",
@@ -40,7 +44,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "d65d2d884384"
+      "id": "d65d2d884384",
+      "catalogPath": "riwayah/الدوري-عن-أبي-عمرو/مرتل/الفاتح-محمد-الزبير-d65d2d884384.json"
     },
     {
       "reciterName": "صابر عبدالحكم",
@@ -48,7 +53,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "591e0aaa74e2"
+      "id": "591e0aaa74e2",
+      "catalogPath": "riwayah/الدوري-عن-أبي-عمرو/مرتل/صابر-عبدالحكم-591e0aaa74e2.json"
     },
     {
       "reciterName": "عبد الرشيد صوفي (الدوري عن أبي عمرو)",
@@ -56,7 +62,8 @@
       "style": "مرتل",
       "source": "islamic_network_editions",
       "tracksCount": 114,
-      "id": "0a13e73e7fa4"
+      "id": "0a13e73e7fa4",
+      "catalogPath": "riwayah/الدوري-عن-أبي-عمرو/مرتل/عبد-الرشيد-صوفي-الدوري-عن-أبي-عمرو-0a13e73e7fa4.json"
     },
     {
       "reciterName": "عكاشة كميني",
@@ -64,7 +71,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 38,
-      "id": "bd83e9c40532"
+      "id": "bd83e9c40532",
+      "catalogPath": "riwayah/الدوري-عن-أبي-عمرو/مرتل/عكاشة-كميني-bd83e9c40532.json"
     },
     {
       "reciterName": "محمد عبدالحكيم سعيد العبدالله",
@@ -72,7 +80,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "8d272e60560a"
+      "id": "8d272e60560a",
+      "catalogPath": "riwayah/الدوري-عن-أبي-عمرو/مرتل/محمد-عبدالحكيم-سعيد-العبدالله-8d272e60560a.json"
     },
     {
       "reciterName": "محمود الشيمي",
@@ -80,7 +89,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "45541f9c9ffc"
+      "id": "45541f9c9ffc",
+      "catalogPath": "riwayah/الدوري-عن-أبي-عمرو/مرتل/محمود-الشيمي-45541f9c9ffc.json"
     },
     {
       "reciterName": "محمود خليل الحصري",
@@ -88,7 +98,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "f138c3bd0c4e"
+      "id": "f138c3bd0c4e",
+      "catalogPath": "riwayah/الدوري-عن-أبي-عمرو/مرتل/محمود-خليل-الحصري-f138c3bd0c4e.json"
     },
     {
       "reciterName": "مشاري العفاسي",
@@ -96,7 +107,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 6,
-      "id": "e3fef948d034"
+      "id": "e3fef948d034",
+      "catalogPath": "riwayah/الدوري-عن-أبي-عمرو/مرتل/مشاري-العفاسي-e3fef948d034.json"
     },
     {
       "reciterName": "مفتاح السلطني",
@@ -104,7 +116,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "7006e918556a"
+      "id": "7006e918556a",
+      "catalogPath": "riwayah/الدوري-عن-أبي-عمرو/مرتل/مفتاح-السلطني-7006e918556a.json"
     },
     {
       "reciterName": "نورين محمد صديق",
@@ -112,7 +125,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "25a3d0ad3ec0"
+      "id": "25a3d0ad3ec0",
+      "catalogPath": "riwayah/الدوري-عن-أبي-عمرو/مرتل/نورين-محمد-صديق-25a3d0ad3ec0.json"
     }
   ]
 }

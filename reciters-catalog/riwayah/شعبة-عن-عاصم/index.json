@@ -8,7 +8,8 @@
       "style": "مجود",
       "source": "mp3quran_en",
       "tracksCount": 114,
-      "id": "e96db3f6a77e"
+      "id": "e96db3f6a77e",
+      "catalogPath": "riwayah/شعبة-عن-عاصم/مجود/Saber-Abdulhakm-e96db3f6a77e.json"
     },
     {
       "reciterName": "صابر عبدالحكم",
@@ -16,7 +17,8 @@
       "style": "مجود",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "30972fa0fb1a"
+      "id": "30972fa0fb1a",
+      "catalogPath": "riwayah/شعبة-عن-عاصم/مجود/صابر-عبدالحكم-30972fa0fb1a.json"
     },
     {
       "reciterName": "أحمد ديبان",
@@ -24,7 +26,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "95b21a79b2d0"
+      "id": "95b21a79b2d0",
+      "catalogPath": "riwayah/شعبة-عن-عاصم/مرتل/أحمد-ديبان-95b21a79b2d0.json"
     },
     {
       "reciterName": "عبد الرشيد صوفي (شعبة عن عاصم)",
@@ -32,7 +35,8 @@
       "style": "مرتل",
       "source": "islamic_network_editions",
       "tracksCount": 114,
-      "id": "03a570055acc"
+      "id": "03a570055acc",
+      "catalogPath": "riwayah/شعبة-عن-عاصم/مرتل/عبد-الرشيد-صوفي-شعبة-عن-عاصم-03a570055acc.json"
     },
     {
       "reciterName": "علي بن عبدالرحمن الحذيفي",
@@ -40,7 +44,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "5b88e712a0aa"
+      "id": "5b88e712a0aa",
+      "catalogPath": "riwayah/شعبة-عن-عاصم/مرتل/علي-بن-عبدالرحمن-الحذيفي-5b88e712a0aa.json"
     },
     {
       "reciterName": "مفتاح السلطني",
@@ -48,7 +53,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 77,
-      "id": "45de1afc9463"
+      "id": "45de1afc9463",
+      "catalogPath": "riwayah/شعبة-عن-عاصم/مرتل/مفتاح-السلطني-45de1afc9463.json"
     }
   ]
 }

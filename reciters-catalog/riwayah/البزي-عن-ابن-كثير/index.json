@@ -8,7 +8,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "dc4e964e05da"
+      "id": "dc4e964e05da",
+      "catalogPath": "riwayah/البزي-عن-ابن-كثير/مرتل/أحمد-ديبان-dc4e964e05da.json"
     },
     {
       "reciterName": "عكاشة كميني",
@@ -16,7 +17,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "1b4647ab4c85"
+      "id": "1b4647ab4c85",
+      "catalogPath": "riwayah/البزي-عن-ابن-كثير/مرتل/عكاشة-كميني-1b4647ab4c85.json"
     },
     {
       "reciterName": "محمد عبدالحكيم سعيد العبدالله",
@@ -24,7 +26,8 @@
       "style": "مرتل",
       "source": "mp3quran_ar",
       "tracksCount": 114,
-      "id": "92dc67f4be55"
+      "id": "92dc67f4be55",
+      "catalogPath": "riwayah/البزي-عن-ابن-كثير/مرتل/محمد-عبدالحكيم-سعيد-العبدالله-92dc67f4be55.json"
     }
   ]
 }
