@@ -1,0 +1,91 @@
+{
+  "total_before": 1118,
+  "working_after": 1106,
+  "removed_broken": 12,
+  "removed_items": [
+    {
+      "id": "mz_1",
+      "name": "Azan 10",
+      "url": "https://www.islamcan.com/audio/adhan/azan10.mp3",
+      "status": null,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "id": "mz_2",
+      "name": "Azan 11",
+      "url": "https://www.islamcan.com/audio/adhan/azan11.mp3",
+      "status": null,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "id": "mz_3",
+      "name": "Azan 12",
+      "url": "https://www.islamcan.com/audio/adhan/azan12.mp3",
+      "status": null,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "id": "mz_4",
+      "name": "Azan 13",
+      "url": "https://www.islamcan.com/audio/adhan/azan13.mp3",
+      "status": null,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "id": "mz_5",
+      "name": "Azan 14",
+      "url": "https://www.islamcan.com/audio/adhan/azan14.mp3",
+      "status": null,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "id": "mz_6",
+      "name": "Azan 15",
+      "url": "https://www.islamcan.com/audio/adhan/azan15.mp3",
+      "status": null,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "id": "mz_7",
+      "name": "Azan 16",
+      "url": "https://www.islamcan.com/audio/adhan/azan16.mp3",
+      "status": null,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "id": "mz_8",
+      "name": "Azan 17",
+      "url": "https://www.islamcan.com/audio/adhan/azan17.mp3",
+      "status": null,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "id": "mz_9",
+      "name": "Azan 18",
+      "url": "https://www.islamcan.com/audio/adhan/azan18.mp3",
+      "status": null,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "id": "mz_10",
+      "name": "Azan 19",
+      "url": "https://www.islamcan.com/audio/adhan/azan19.mp3",
+      "status": null,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "id": "mz_11",
+      "name": "Azan 20",
+      "url": "https://www.islamcan.com/audio/adhan/azan20.mp3",
+      "status": null,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "id": "mz_12",
+      "name": "Azan 21",
+      "url": "https://www.islamcan.com/audio/adhan/azan21.mp3",
+      "status": null,
+      "error": "Remote end closed connection without response"
+    }
+  ]
+}
