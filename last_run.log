@@ -1,0 +1,47 @@
+[تحذير] المصدر 'globalquran_reciters' لم يستجب: HTTP Error 404: Not Found
+
+================ تقرير مزامنة قاعدة القراء ================
+المصادر المستجيبة      : 4/5
+إجمالي المدخلات الحالية: 671 (السابق: 671)
+قراء/مدخلات جديدة مُضافة: 0
+قراء/مدخلات تم تعديلها  : 0
+قراء/مدخلات محذوفة     : 0
+ملفات القراء المكتوبة   : 671
+حسب الرواية             : {'البزي عن ابن كثير': 3, 'الدوري عن أبي عمرو': 14, 'السوسي عن أبي عمرو': 3, 'حفص عن عاصم': 581, 'شعبة عن عاصم': 6, 'قالون عن نافع': 29, 'قنبل عن ابن كثير': 1, 'ورش عن نافع': 34}
+حسب النوع              : {'مرتل': 637, 'مجود': 27, 'معلم': 7}
+
+تفاصيل التقرير كاملة محفوظة في: /data/data/com.termux/files/home/adhan-repo/reciters-catalog/sync-report.json
+==========================================================
+
+
+================ تقرير فحص وإصلاح روابط 404 (بدون خلط أصوات) ================
+إجمالي ملفات القراء المفحوصة : 671
+روابط سليمة مباشرة           : 653
+روابط تم إصلاحها لنفس القارئ : 2
+قراء يحتاجون رابطاً خاصاً بهم (محفوظون بلا حذف): 16
+
+--- القراء اللي اتصلحت روابطهم بنفس صوتهم ---
+  [OK] محمد صديق المنشاوي (المجود) | حفص عن عاصم | مجود -> https://cdn.mp3quran.net/audio/muhammad-minshawi/r2
+  [OK] محمود خليل الحصري (المجود) | حفص عن عاصم | مجود -> https://cdn.mp3quran.net/audio/mahmoud-husary/r2
+
+--- القراء اللي محتاجين رابط خاص بيهم (محفوظون ولم يُحذفوا) ---
+  [404/ERR 403] Diyanet Vakfı | حفص عن عاصم | مرتل | https://cdn.islamic.network/quran/audio-surah/128/tr.vakfi-audio/1.mp3
+  [404/ERR 403] Hashim Tin Myint | حفص عن عاصم | مرتل | https://cdn.islamic.network/quran/audio-surah/128/my.hashimtinmyint/1.mp3
+  [404/ERR 403] Ibrahim Walk | حفص عن عاصم | مرتل | https://cdn.islamic.network/quran/audio-surah/128/en.walk/1.mp3
+  [404/ERR 403] Мухаммад Содик | حفص عن عاصم | مرتل | https://cdn.islamic.network/quran/audio-surah/128/uz.sodik-audio/1.mp3
+  [404/ERR 403] Youssouf Leclerc | حفص عن عاصم | مرتل | https://cdn.islamic.network/quran/audio-surah/128/fr.leclerc/1.mp3
+  [404/ERR 403] Эльмир Кулиев (1MuslimApp) | حفص عن عاصم | مرتل | https://cdn.islamic.network/quran/audio-surah/128/ru.kuliev-audio/1.mp3
+  [404/ERR 403] أبو بكر الشاطري | حفص عن عاصم | مرتل | https://cdn.islamic.network/quran/audio-surah/128/ar.shaatree/1.mp3
+  [404/ERR 403] Эльмир Кулиев 2 (1MuslimApp) | حفص عن عاصم | مرتل | https://cdn.islamic.network/quran/audio-surah/128/ru.kuliev-audio-2/1.mp3
+  [404/ERR 403] Қазақ - Халифа Алтайдың | حفص عن عاصم | مرتل | https://cdn.islamic.network/quran/audio-surah/128/kk.khalifahaltai-audio/1.mp3
+  [404/ERR 403] أيمن سويد | حفص عن عاصم | مرتل | https://cdn.islamic.network/quran/audio-surah/128/ar.aymanswoaid/1.mp3
+  [404/ERR 403] شمشاد علی خان | حفص عن عاصم | مرتل | https://cdn.islamic.network/quran/audio-surah/128/ur.khan/1.mp3
+  [404/ERR 403] شهریار پرهیزگار | حفص عن عاصم | مرتل | https://cdn.islamic.network/quran/audio-surah/128/ar.parhizgar/1.mp3
+  [404/ERR 403] عبد الباسط عبد الصمد (مرتَّل) | حفص عن عاصم | مرتل | https://cdn.islamic.network/quran/audio-surah/128/ar.abdulbasitmurattal-surah/1.mp3
+  [404/ERR 403] فولادوند (با صدای هدایت‌فر) | حفص عن عاصم | مرتل | https://cdn.islamic.network/quran/audio-surah/128/fa.hedayatfarfooladvand/1.mp3
+  [404/ERR 403] مشاري راشد العفاسي | حفص عن عاصم | مرتل | https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy-surah/1.mp3
+  [404/ERR 403] 中文 | حفص عن عاصم | مرتل | https://cdn.islamic.network/quran/audio-surah/128/zh.chinese/1.mp3
+
+تفاصيل التقرير الكاملة محفوظة في: /data/data/com.termux/files/home/adhan-repo/reciters-catalog/fix-404-report.json
+===========================================================================
+
